@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-28",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "totals": {
+    "like": 3,
+    "reply": 0,
+    "repost": 0,
+    "analyzed": 3,
+    "failed": 0,
+    "drafted": 0,
+    "interactions": 3
+  },
+  "actions": {
+    "like": [
+      {
+        "post_id": "2123812041265664219",
+        "author": "deowasd",
+        "text": "Comprando todo para despachar las primeras gorras wasd 2da edicion. Vamooo https://t.co/jPOLsUoUr1",
+        "post_url": "https://x.com/deowasd/status/2123812041265664219",
+        "action_url": "https://x.com/deowasd/status/2123812041265664219",
+        "completed_at": "03:07:48",
+        "reply_text": null
+      },
+      {
+        "post_id": "2125605504168665446",
+        "author": "playrust",
+        "text": "I need you, and I miss you. 🫶☢️🔫 https://t.co/hYSPACVpJt",
+        "post_url": "https://x.com/playrust/status/2125605504168665446",
+        "action_url": "https://x.com/playrust/status/2125605504168665446",
+        "completed_at": "03:07:47",
+        "reply_text": null
+      },
+      {
+        "post_id": "2126445754596118536",
+        "author": "nazegamingtv",
+        "text": "YA EN DIRECTO PASATE A SALUDARME!!! NUEVO RETO! https://t.co/Z0lu8DX092",
+        "post_url": "https://x.com/nazegamingtv/status/2126445754596118536",
+        "action_url": "https://x.com/nazegamingtv/status/2126445754596118536",
+        "completed_at": "03:07:46",
+        "reply_text": null
+      }
+    ],
+    "reply": [],
+    "repost": []
+  }
+}
