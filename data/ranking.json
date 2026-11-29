@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-11-28T10:09:10.499638+00:00",
+  "analyzed_at": "2026-11-29T06:09:31.991705+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
@@ -29,14 +29,6 @@
       "reason": "Es una publicación oficial de Facepunch anunciando los premios de la comunidad organizados por Keeno_Rust, lo cual es muy relevante para creadores y la comunidad de Rust."
     },
     {
-      "post_id": "2124880604751614018",
-      "score": 90,
-      "category": "official_news",
-      "priority": "high",
-      "recommended_action": "repost",
-      "reason": "Es una noticia oficial directa de @playrust sobre una expansión de fauna con adición de aves y un devblog, contenido vital para la comunidad de Rust."
-    },
-    {
       "post_id": "2118412551943831955",
       "score": 85,
       "category": "official_news",
@@ -59,6 +51,14 @@
       "priority": "high",
       "recommended_action": "reply",
       "reason": "Trata sobre un cambio potencialmente polémico o importante en las mecánicas de personalización y monetización del juego, ideal para generar debate con la comunidad."
+    },
+    {
+      "post_id": "2126692618708901902",
+      "score": 85,
+      "category": "official_news",
+      "priority": "high",
+      "recommended_action": "repost",
+      "reason": "Es una comunicación oficial de la cuenta principal de Rust (playrust) sobre sus canales y novedades, altamente relevante para mantener a la comunidad informada."
     },
     {
       "post_id": "2125243074519421256",
@@ -107,6 +107,14 @@
       "priority": "medium",
       "recommended_action": "ignore",
       "reason": "Anuncio de wipe de servidores de RustSpain. Es relevante para jugadores hispanohablantes, pero para CalaveraGaming como creador de contenido no aporta material para debate o análisis profundo."
+    },
+    {
+      "post_id": "2126623131796136447",
+      "score": 65,
+      "category": "creator",
+      "priority": "medium",
+      "recommended_action": "reply",
+      "reason": "Involucra a un creador de contenido relevante (dedreviil) mostrando intenciones de jugar Rust, lo que abre una gran oportunidad de interacción para CalaveraGaming."
     },
     {
       "post_id": "2118410685184950683",
@@ -275,14 +283,6 @@
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "La publicación es un RT sobre merchandising de gorras de otro creador (deowasd) sin relación alguna con el juego Rust ni con contenido de gaming."
-    },
-    {
-      "post_id": "2122346745656955188",
-      "score": 10,
-      "category": "other",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "La publicación trata sobre el lanzamiento de GTA y la comunidad de consolas/PC. No tiene relación directa con Rust, por lo que no es relevante para el público objetivo de CalaveraGaming."
     },
     {
       "post_id": "2123133376588841322",

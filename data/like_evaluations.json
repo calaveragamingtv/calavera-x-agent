@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28T10:09:12.631938+00:00",
-  "total": 115,
+  "updated_at": "2026-11-29T06:09:33.497278+00:00",
+  "total": 117,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -806,6 +806,20 @@
       "score": 80,
       "category": "gaming",
       "reason": "La publicación anuncia el lanzamiento de la segunda edición de merchandising de un creador, representando una buena oportunidad para generar relaciones e interacciones dentro de la comunidad de streaming."
+    },
+    "2126692618708901902": {
+      "post_id": "2126692618708901902",
+      "should_like": true,
+      "score": 85,
+      "category": "rust",
+      "reason": "Es una publicación oficial del juego Rust que aporta valor informativo al invitar a la comunidad a mantenerse actualizada con novedades y contenido oficial."
+    },
+    "2126623131796136447": {
+      "post_id": "2126623131796136447",
+      "should_like": false,
+      "score": 60,
+      "category": "gaming",
+      "reason": "Se trata de un retuit genérico sin suficiente contenido desarrollado, valor informativo o interacción genuina más allá de la mención al juego."
     }
   }
 }

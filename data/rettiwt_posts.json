@@ -10,8 +10,8 @@
     "created_at": "2026-09-23T19:04:01.000Z",
     "replies": 76,
     "reposts": 123,
-    "likes": 1236,
-    "views": 380390,
+    "likes": 1238,
+    "views": 381816,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -31,7 +31,7 @@
     "replies": 5,
     "reposts": 8,
     "likes": 119,
-    "views": 23843,
+    "views": 23855,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -107,7 +107,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 4,
-    "views": 2001,
+    "views": 2009,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -127,7 +127,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 7,
-    "views": 1632,
+    "views": 1640,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -145,7 +145,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 4,
-    "views": 1624,
+    "views": 1632,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -166,7 +166,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 1,
-    "views": 1307,
+    "views": 1314,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -186,7 +186,7 @@
     "replies": 2,
     "reposts": 2,
     "likes": 13,
-    "views": 1410,
+    "views": 1413,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -206,7 +206,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 8,
-    "views": 375,
+    "views": 415,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -224,7 +224,7 @@
     "replies": 0,
     "reposts": 18,
     "likes": 0,
-    "views": 12,
+    "views": 13,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -241,8 +241,8 @@
     "created_at": "2026-11-26T14:59:24.000Z",
     "replies": 0,
     "reposts": 0,
-    "likes": 4,
-    "views": 240,
+    "likes": 5,
+    "views": 253,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -262,11 +262,31 @@
     "replies": 3,
     "reposts": 0,
     "likes": 8,
-    "views": 888,
+    "views": 896,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
         "account_type": "server"
+      }
+    ]
+  },
+  {
+    "id": "2126692618708901902",
+    "author_id": "1542707718",
+    "text": "Keep up to date with Rust beyond the island. 📲☢️🏝️\n\nFollow us across our socials for the latest news, updates and community content. https://t.co/yLvaZrtzUm",
+    "url": "https://x.com/playrust/status/2126692618708901902",
+    "expanded_urls": [
+      "https://twitter.com/playrust/status/2126692618708901902"
+    ],
+    "created_at": "2026-11-28T15:00:06.000Z",
+    "replies": 5,
+    "reposts": 3,
+    "likes": 78,
+    "views": 10842,
+    "monitored_by": [
+      {
+        "account_id": "1542707718",
+        "account_type": "official"
       }
     ]
   },
@@ -279,10 +299,10 @@
       "https://rust.facepunch.com/staging"
     ],
     "created_at": "2026-11-26T15:00:19.000Z",
-    "replies": 111,
+    "replies": 117,
     "reposts": 18,
-    "likes": 351,
-    "views": 85975,
+    "likes": 357,
+    "views": 88731,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -300,7 +320,7 @@
     "replies": 2,
     "reposts": 6,
     "likes": 64,
-    "views": 12741,
+    "views": 13143,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -317,10 +337,10 @@
       "https://twitter.com/playrust/status/2125605504168665446"
     ],
     "created_at": "2026-11-25T15:00:18.000Z",
-    "replies": 32,
+    "replies": 33,
     "reposts": 92,
-    "likes": 1191,
-    "views": 61343,
+    "likes": 1193,
+    "views": 62191,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -341,28 +361,7 @@
     "replies": 4,
     "reposts": 6,
     "likes": 86,
-    "views": 13262,
-    "monitored_by": [
-      {
-        "account_id": "1542707718",
-        "account_type": "official"
-      }
-    ]
-  },
-  {
-    "id": "2124880604751614018",
-    "author_id": "1542707718",
-    "text": "Flocks of birds have been added to a minor wildlife expansion. Crow and Seagull flocks will fly across the map, looking for things that interest them. 🦆☢️🦅\n\nRead more on our DevBlog: https://t.co/h9bGJRqWUi https://t.co/zGUQePGFQf",
-    "url": "https://x.com/playrust/status/2124880604751614018",
-    "expanded_urls": [
-      "https://rust.facepunch.com/news/printed_and_polished",
-      "https://twitter.com/playrust/status/2124880604751614018"
-    ],
-    "created_at": "2026-11-23T14:59:49.000Z",
-    "replies": 15,
-    "reposts": 8,
-    "likes": 138,
-    "views": 14467,
+    "views": 13500,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -402,7 +401,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 17,
-    "views": 584,
+    "views": 591,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -423,7 +422,7 @@
     "replies": 1,
     "reposts": 1,
     "likes": 25,
-    "views": 802,
+    "views": 936,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -441,7 +440,7 @@
     "replies": 30,
     "reposts": 4,
     "likes": 74,
-    "views": 11720,
+    "views": 11728,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -470,6 +469,24 @@
     ]
   },
   {
+    "id": "2126623131796136447",
+    "author_id": "3085086228",
+    "text": "RT @dedreviil: Se me antojó un Rust…",
+    "url": "https://x.com/Karinios0/status/2126623131796136447",
+    "expanded_urls": [],
+    "created_at": "2026-11-28T10:24:00.000Z",
+    "replies": 0,
+    "reposts": 13,
+    "likes": 0,
+    "views": 0,
+    "monitored_by": [
+      {
+        "account_id": "3085086228",
+        "account_type": "streamer"
+      }
+    ]
+  },
+  {
     "id": "2124958480494936210",
     "author_id": "3085086228",
     "text": "Primeras 100 horas en @ROBRUNGame \nNot bad 🔫🔫🔫 https://t.co/X5lpHUq7tE",
@@ -481,7 +498,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 3,
-    "views": 170,
+    "views": 174,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -517,7 +534,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 3,
-    "views": 346,
+    "views": 348,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -544,24 +561,6 @@
     ]
   },
   {
-    "id": "2122346745656955188",
-    "author_id": "3085086228",
-    "text": "Veo a muchos llorando pq el @GTAlphaintel @RockstarGames sale nose cuantas horas antes en Nueva Zelanda, diciendo que es injusto que nose que que nose cuanto, yo no vi a nadie quejarse de que salga nose cuanto tiempo despues en PC dejando a afuera a gran parte del publico que no puede comprarse una PS5 solo para jugarlo. Doble moral 4ever",
-    "url": "https://x.com/Karinios0/status/2122346745656955188",
-    "expanded_urls": [],
-    "created_at": "2026-11-16T15:11:10.000Z",
-    "replies": 0,
-    "reposts": 0,
-    "likes": 8,
-    "views": 594,
-    "monitored_by": [
-      {
-        "account_id": "3085086228",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
     "id": "2125620385370837109",
     "author_id": "736974333424369664",
     "text": "ESTAMOS ON 🔴\n\nPues arrancamos con el vicio...\n\nhttps://t.co/6f3pAsoWWB",
@@ -573,7 +572,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 23,
-    "views": 1897,
+    "views": 1947,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -593,7 +592,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 22,
-    "views": 1490,
+    "views": 1519,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -613,7 +612,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 18,
-    "views": 1738,
+    "views": 1749,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -633,7 +632,7 @@
     "replies": 1,
     "reposts": 2,
     "likes": 30,
-    "views": 1997,
+    "views": 2007,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -653,7 +652,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 36,
-    "views": 1896,
+    "views": 1904,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -694,7 +693,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 3,
-    "views": 119,
+    "views": 139,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -714,7 +713,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 2,
-    "views": 242,
+    "views": 289,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -734,7 +733,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 3,
-    "views": 349,
+    "views": 351,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -752,7 +751,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 0,
-    "views": 52,
+    "views": 53,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
