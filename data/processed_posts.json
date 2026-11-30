@@ -63,7 +63,7 @@
         }
       },
       "likes": 1238,
-      "views": 382582,
+      "views": 382709,
       "replies": 76,
       "reposts": 123
     },
@@ -134,7 +134,7 @@
         }
       },
       "likes": 119,
-      "views": 23875,
+      "views": 23877,
       "replies": 5,
       "reposts": 8
     },
@@ -696,7 +696,7 @@
         }
       },
       "likes": 4,
-      "views": 2015,
+      "views": 2018,
       "replies": 0,
       "reposts": 0
     },
@@ -762,7 +762,7 @@
         }
       },
       "likes": 7,
-      "views": 1646,
+      "views": 1649,
       "replies": 0,
       "reposts": 1
     },
@@ -822,7 +822,7 @@
         }
       },
       "likes": 4,
-      "views": 1638,
+      "views": 1641,
       "replies": 0,
       "reposts": 0
     },
@@ -889,7 +889,7 @@
         }
       },
       "likes": 1,
-      "views": 1321,
+      "views": 1324,
       "replies": 0,
       "reposts": 0
     },
@@ -1263,7 +1263,7 @@
         }
       },
       "likes": 13,
-      "views": 1416,
+      "views": 1418,
       "replies": 2,
       "reposts": 2
     },
@@ -4419,7 +4419,7 @@
         }
       },
       "likes": 25,
-      "views": 965,
+      "views": 973,
       "replies": 1,
       "reposts": 1
     },
@@ -4545,7 +4545,7 @@
         }
       },
       "likes": 36,
-      "views": 1908,
+      "views": 1910,
       "replies": 0,
       "reposts": 2
     },
@@ -5376,7 +5376,7 @@
         }
       },
       "likes": 30,
-      "views": 2015,
+      "views": 2018,
       "replies": 1,
       "reposts": 2
     },
@@ -5711,7 +5711,7 @@
         }
       },
       "likes": 17,
-      "views": 602,
+      "views": 606,
       "replies": 1,
       "reposts": 0
     },
@@ -5777,7 +5777,7 @@
         }
       },
       "likes": 18,
-      "views": 1767,
+      "views": 1773,
       "replies": 0,
       "reposts": 0
     },
@@ -6443,7 +6443,7 @@
         }
       },
       "likes": 3,
-      "views": 179,
+      "views": 180,
       "replies": 0,
       "reposts": 0
     },
@@ -6514,7 +6514,7 @@
         }
       },
       "likes": 86,
-      "views": 13724,
+      "views": 13781,
       "replies": 4,
       "reposts": 6
     },
@@ -6580,7 +6580,7 @@
         }
       },
       "likes": 22,
-      "views": 1550,
+      "views": 1556,
       "replies": 0,
       "reposts": 1
     },
@@ -6709,8 +6709,8 @@
           "payload": null
         }
       },
-      "likes": 0,
-      "views": 54,
+      "likes": 1,
+      "views": 55,
       "replies": 1,
       "reposts": 0
     },
@@ -6777,7 +6777,7 @@
         }
       },
       "likes": 8,
-      "views": 904,
+      "views": 911,
       "replies": 3,
       "reposts": 0
     },
@@ -6845,7 +6845,7 @@
         }
       },
       "likes": 64,
-      "views": 13520,
+      "views": 13591,
       "replies": 2,
       "reposts": 6
     },
@@ -6916,7 +6916,7 @@
         }
       },
       "likes": 1192,
-      "views": 62926,
+      "views": 63131,
       "replies": 33,
       "reposts": 92
     },
@@ -6982,7 +6982,7 @@
         }
       },
       "likes": 23,
-      "views": 1992,
+      "views": 2003,
       "replies": 0,
       "reposts": 2
     },
@@ -7042,7 +7042,7 @@
         }
       },
       "likes": 5,
-      "views": 256,
+      "views": 260,
       "replies": 0,
       "reposts": 0
     },
@@ -7111,8 +7111,8 @@
           }
         }
       },
-      "likes": 360,
-      "views": 93631,
+      "likes": 362,
+      "views": 94556,
       "replies": 124,
       "reposts": 18
     },
@@ -7178,7 +7178,7 @@
         }
       },
       "likes": 8,
-      "views": 422,
+      "views": 425,
       "replies": 0,
       "reposts": 0
     },
@@ -7242,7 +7242,7 @@
         }
       },
       "likes": 0,
-      "views": 13,
+      "views": 14,
       "replies": 0,
       "reposts": 18
     },
@@ -7509,8 +7509,8 @@
           }
         }
       },
-      "likes": 109,
-      "views": 15178,
+      "likes": 112,
+      "views": 15945,
       "replies": 11,
       "reposts": 6
     },
@@ -7636,9 +7636,74 @@
           "payload": null
         }
       },
-      "likes": 1,
-      "views": 206,
-      "replies": 0,
+      "likes": 4,
+      "views": 360,
+      "replies": 1,
+      "reposts": 0
+    },
+    "2127384956565655638": {
+      "id": "2127384956565655638",
+      "author_id": "1262844103814983688",
+      "text": "Rust o RobRUN?",
+      "url": "https://x.com/deowasd/status/2127384956565655638",
+      "created_at": "2026-11-30T12:51:13.000Z",
+      "expanded_urls": [],
+      "monitored_by": [
+        {
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-11-30T14:07:34.491962+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2127384956565655638",
+          "score": 45,
+          "category": "discussion",
+          "priority": "medium",
+          "recommended_action": "reply",
+          "reason": "Es una pregunta corta que compara Rust con otro juego, lo cual abre la posibilidad de debatir en los comentarios y aportar una opinión propia como creador enfocado en Rust."
+        },
+        "completed_at": "2026-11-30T14:07:35.421015+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-11-30T14:07:37.202244+00:00",
+          "completed_at": "2026-11-30T14:07:38.132561+00:00",
+          "error": null,
+          "external_id": "2127404186476360158",
+          "payload": {
+            "post_id": "2127384956565655638",
+            "reply_text": "Depende si querés farmear 12 horas o farmear bronca jajaja",
+            "mode": "live",
+            "stage": "completed"
+          }
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 5,
+      "views": 461,
+      "replies": 5,
       "reposts": 0
     }
   }

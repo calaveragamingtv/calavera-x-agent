@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-11-30T06:09:28.392504+00:00",
+  "analyzed_at": "2026-11-30T14:07:35.430381+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
@@ -77,14 +77,6 @@
       "reason": "Anuncio de un nuevo sistema de clanes en la web hispana de Rust. Útil para la comunidad hispanohablante."
     },
     {
-      "post_id": "2122425875320774778",
-      "score": 75,
-      "category": "discussion",
-      "priority": "high",
-      "recommended_action": "reply",
-      "reason": "Plantea un debate profundo sobre el estado actual de Rust, la experiencia de juego y la caída de jugadores. Como creador enfocado en Rust, CalaveraGaming tiene la oportunidad perfecta para aportar su propia perspectiva y generar conversación."
-    },
-    {
       "post_id": "2118402970886836645",
       "score": 68,
       "category": "creator",
@@ -139,6 +131,14 @@
       "priority": "medium",
       "recommended_action": "reply",
       "reason": "Publicación oficial de Rust con un enfoque general de comunidad, útil para interactuar de forma casual con la audiencia pero sin información técnica o de novedades."
+    },
+    {
+      "post_id": "2127384956565655638",
+      "score": 45,
+      "category": "discussion",
+      "priority": "medium",
+      "recommended_action": "reply",
+      "reason": "Es una pregunta corta que compara Rust con otro juego, lo cual abre la posibilidad de debatir en los comentarios y aportar una opinión propia como creador enfocado en Rust."
     },
     {
       "post_id": "2124507119705530638",

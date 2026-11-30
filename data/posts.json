@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "updated_at": "2026-11-30T06:09:27.372414+00:00",
+  "updated_at": "2026-11-30T14:07:34.486812+00:00",
   "total": 39,
   "posts": [
     {
@@ -15,7 +15,7 @@
       "replies": 76,
       "reposts": 123,
       "likes": 1238,
-      "views": 382582,
+      "views": 382709,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -35,7 +35,7 @@
       "replies": 5,
       "reposts": 8,
       "likes": 119,
-      "views": 23875,
+      "views": 23877,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -111,7 +111,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 4,
-      "views": 2015,
+      "views": 2018,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -131,7 +131,7 @@
       "replies": 0,
       "reposts": 1,
       "likes": 7,
-      "views": 1646,
+      "views": 1649,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -149,7 +149,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 4,
-      "views": 1638,
+      "views": 1641,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -170,7 +170,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 1,
-      "views": 1321,
+      "views": 1324,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -190,7 +190,7 @@
       "replies": 2,
       "reposts": 2,
       "likes": 13,
-      "views": 1416,
+      "views": 1418,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -210,7 +210,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 8,
-      "views": 422,
+      "views": 425,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -228,7 +228,7 @@
       "replies": 0,
       "reposts": 18,
       "likes": 0,
-      "views": 13,
+      "views": 14,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -246,7 +246,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 5,
-      "views": 256,
+      "views": 260,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -266,7 +266,7 @@
       "replies": 3,
       "reposts": 0,
       "likes": 8,
-      "views": 904,
+      "views": 911,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -285,8 +285,8 @@
       "created_at": "2026-11-28T15:00:06.000Z",
       "replies": 11,
       "reposts": 6,
-      "likes": 109,
-      "views": 15178,
+      "likes": 112,
+      "views": 15945,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -305,8 +305,8 @@
       "created_at": "2026-11-26T15:00:19.000Z",
       "replies": 124,
       "reposts": 18,
-      "likes": 360,
-      "views": 93631,
+      "likes": 362,
+      "views": 94556,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -324,7 +324,7 @@
       "replies": 2,
       "reposts": 6,
       "likes": 64,
-      "views": 13520,
+      "views": 13591,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -344,7 +344,7 @@
       "replies": 33,
       "reposts": 92,
       "likes": 1192,
-      "views": 62926,
+      "views": 63131,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -365,11 +365,29 @@
       "replies": 4,
       "reposts": 6,
       "likes": 86,
-      "views": 13724,
+      "views": 13781,
       "monitored_by": [
         {
           "account_id": "1542707718",
           "account_type": "official"
+        }
+      ]
+    },
+    {
+      "id": "2127384956565655638",
+      "author_id": "1262844103814983688",
+      "text": "Rust o RobRUN?",
+      "url": "https://x.com/deowasd/status/2127384956565655638",
+      "expanded_urls": [],
+      "created_at": "2026-11-30T12:51:13.000Z",
+      "replies": 5,
+      "reposts": 0,
+      "likes": 5,
+      "views": 461,
+      "monitored_by": [
+        {
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
         }
       ]
     },
@@ -382,10 +400,10 @@
         "https://twitter.com/deowasd/status/2127215102239580299"
       ],
       "created_at": "2026-11-30T01:36:16.000Z",
-      "replies": 0,
+      "replies": 1,
       "reposts": 0,
-      "likes": 1,
-      "views": 206,
+      "likes": 4,
+      "views": 360,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -425,7 +443,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 17,
-      "views": 602,
+      "views": 606,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -446,25 +464,7 @@
       "replies": 1,
       "reposts": 1,
       "likes": 25,
-      "views": 965,
-      "monitored_by": [
-        {
-          "account_id": "1262844103814983688",
-          "account_type": "streamer"
-        }
-      ]
-    },
-    {
-      "id": "2122425875320774778",
-      "author_id": "1262844103814983688",
-      "text": "El Rust esta cada vez mas complicado en cuanto a experiencia de juego, toda la gente con la que hablo concuerda en que no estan disfrutandolo y estan todos jugando RobRun, WoW forever y otros juegos. Eso sumado a todos los streamers que vienen quejandose del juego y de las updates. Muere el Rust? hoy 90k players y sigue bajando",
-      "url": "https://x.com/deowasd/status/2122425875320774778",
-      "expanded_urls": [],
-      "created_at": "2026-11-16T20:25:36.000Z",
-      "replies": 30,
-      "reposts": 4,
-      "likes": 74,
-      "views": 11738,
+      "views": 973,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -502,7 +502,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 3,
-      "views": 179,
+      "views": 180,
       "monitored_by": [
         {
           "account_id": "3085086228",
@@ -576,7 +576,7 @@
       "replies": 0,
       "reposts": 2,
       "likes": 23,
-      "views": 1992,
+      "views": 2003,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -596,7 +596,7 @@
       "replies": 0,
       "reposts": 1,
       "likes": 22,
-      "views": 1550,
+      "views": 1556,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -616,7 +616,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 18,
-      "views": 1767,
+      "views": 1773,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -636,7 +636,7 @@
       "replies": 1,
       "reposts": 2,
       "likes": 30,
-      "views": 2015,
+      "views": 2018,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -656,7 +656,7 @@
       "replies": 0,
       "reposts": 2,
       "likes": 36,
-      "views": 1908,
+      "views": 1910,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -754,8 +754,8 @@
       "created_at": "2026-11-25T00:19:45.000Z",
       "replies": 1,
       "reposts": 0,
-      "likes": 0,
-      "views": 54,
+      "likes": 1,
+      "views": 55,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
