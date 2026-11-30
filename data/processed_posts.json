@@ -63,7 +63,7 @@
         }
       },
       "likes": 1238,
-      "views": 381985,
+      "views": 382582,
       "replies": 76,
       "reposts": 123
     },
@@ -134,7 +134,7 @@
         }
       },
       "likes": 119,
-      "views": 23860,
+      "views": 23875,
       "replies": 5,
       "reposts": 8
     },
@@ -696,7 +696,7 @@
         }
       },
       "likes": 4,
-      "views": 2011,
+      "views": 2015,
       "replies": 0,
       "reposts": 0
     },
@@ -762,7 +762,7 @@
         }
       },
       "likes": 7,
-      "views": 1642,
+      "views": 1646,
       "replies": 0,
       "reposts": 1
     },
@@ -822,7 +822,7 @@
         }
       },
       "likes": 4,
-      "views": 1634,
+      "views": 1638,
       "replies": 0,
       "reposts": 0
     },
@@ -889,7 +889,7 @@
         }
       },
       "likes": 1,
-      "views": 1316,
+      "views": 1321,
       "replies": 0,
       "reposts": 0
     },
@@ -1263,7 +1263,7 @@
         }
       },
       "likes": 13,
-      "views": 1413,
+      "views": 1416,
       "replies": 2,
       "reposts": 2
     },
@@ -3824,7 +3824,7 @@
         }
       },
       "likes": 74,
-      "views": 11728,
+      "views": 11738,
       "replies": 30,
       "reposts": 4
     },
@@ -4419,7 +4419,7 @@
         }
       },
       "likes": 25,
-      "views": 938,
+      "views": 965,
       "replies": 1,
       "reposts": 1
     },
@@ -4479,7 +4479,7 @@
         }
       },
       "likes": 3,
-      "views": 348,
+      "views": 352,
       "replies": 0,
       "reposts": 0
     },
@@ -4545,7 +4545,7 @@
         }
       },
       "likes": 36,
-      "views": 1904,
+      "views": 1908,
       "replies": 0,
       "reposts": 2
     },
@@ -5376,7 +5376,7 @@
         }
       },
       "likes": 30,
-      "views": 2007,
+      "views": 2015,
       "replies": 1,
       "reposts": 2
     },
@@ -5711,7 +5711,7 @@
         }
       },
       "likes": 17,
-      "views": 591,
+      "views": 602,
       "replies": 1,
       "reposts": 0
     },
@@ -5777,7 +5777,7 @@
         }
       },
       "likes": 18,
-      "views": 1749,
+      "views": 1767,
       "replies": 0,
       "reposts": 0
     },
@@ -6443,7 +6443,7 @@
         }
       },
       "likes": 3,
-      "views": 175,
+      "views": 179,
       "replies": 0,
       "reposts": 0
     },
@@ -6514,7 +6514,7 @@
         }
       },
       "likes": 86,
-      "views": 13536,
+      "views": 13724,
       "replies": 4,
       "reposts": 6
     },
@@ -6580,7 +6580,7 @@
         }
       },
       "likes": 22,
-      "views": 1519,
+      "views": 1550,
       "replies": 0,
       "reposts": 1
     },
@@ -6678,13 +6678,17 @@
       },
       "actions": {
         "like": {
-          "status": "not_started",
-          "attempts": 0,
-          "last_attempt_at": null,
-          "completed_at": null,
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-11-30T06:09:29.273031+00:00",
+          "completed_at": "2026-11-30T06:09:30.321368+00:00",
           "error": null,
-          "external_id": null,
-          "payload": null
+          "external_id": "2125383906727715064",
+          "payload": {
+            "post_id": "2125383906727715064",
+            "mode": "live",
+            "stage": "completed"
+          }
         },
         "reply": {
           "status": "not_started",
@@ -6706,7 +6710,7 @@
         }
       },
       "likes": 0,
-      "views": 53,
+      "views": 54,
       "replies": 1,
       "reposts": 0
     },
@@ -6773,7 +6777,7 @@
         }
       },
       "likes": 8,
-      "views": 897,
+      "views": 904,
       "replies": 3,
       "reposts": 0
     },
@@ -6841,7 +6845,7 @@
         }
       },
       "likes": 64,
-      "views": 13203,
+      "views": 13520,
       "replies": 2,
       "reposts": 6
     },
@@ -6911,8 +6915,8 @@
           "payload": null
         }
       },
-      "likes": 1194,
-      "views": 62298,
+      "likes": 1192,
+      "views": 62926,
       "replies": 33,
       "reposts": 92
     },
@@ -6978,7 +6982,7 @@
         }
       },
       "likes": 23,
-      "views": 1947,
+      "views": 1992,
       "replies": 0,
       "reposts": 2
     },
@@ -7038,7 +7042,7 @@
         }
       },
       "likes": 5,
-      "views": 253,
+      "views": 256,
       "replies": 0,
       "reposts": 0
     },
@@ -7107,9 +7111,9 @@
           }
         }
       },
-      "likes": 358,
-      "views": 89001,
-      "replies": 119,
+      "likes": 360,
+      "views": 93631,
+      "replies": 124,
       "reposts": 18
     },
     "2126096394037653830": {
@@ -7174,7 +7178,7 @@
         }
       },
       "likes": 8,
-      "views": 415,
+      "views": 422,
       "replies": 0,
       "reposts": 0
     },
@@ -7304,7 +7308,7 @@
         }
       },
       "likes": 3,
-      "views": 141,
+      "views": 147,
       "replies": 0,
       "reposts": 0
     },
@@ -7370,7 +7374,7 @@
         }
       },
       "likes": 3,
-      "views": 290,
+      "views": 300,
       "replies": 0,
       "reposts": 0
     },
@@ -7505,10 +7509,10 @@
           }
         }
       },
-      "likes": 86,
-      "views": 11637,
-      "replies": 6,
-      "reposts": 4
+      "likes": 109,
+      "views": 15178,
+      "replies": 11,
+      "reposts": 6
     },
     "2126623131796136447": {
       "id": "2126623131796136447",
@@ -7574,6 +7578,68 @@
       "views": 0,
       "replies": 0,
       "reposts": 13
+    },
+    "2127215102239580299": {
+      "id": "2127215102239580299",
+      "author_id": "1262844103814983688",
+      "text": "Fin de GTA6, esperamos el online. https://t.co/uCjjO5E9D1",
+      "url": "https://x.com/deowasd/status/2127215102239580299",
+      "created_at": "2026-11-30T01:36:16.000Z",
+      "expanded_urls": [
+        "https://twitter.com/deowasd/status/2127215102239580299"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-11-30T06:09:27.376469+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2127215102239580299",
+          "score": 0,
+          "category": "other",
+          "priority": "low",
+          "recommended_action": "ignore",
+          "reason": "La publicación trata sobre GTA 6 y no guarda ninguna relación con Rust, por lo que no aporta valor para el contenido de CalaveraGaming."
+        },
+        "completed_at": "2026-11-30T06:09:28.385169+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 1,
+      "views": 206,
+      "replies": 0,
+      "reposts": 0
     }
   }
 }

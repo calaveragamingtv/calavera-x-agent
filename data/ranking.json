@@ -1,7 +1,7 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-11-29T10:07:51.340533+00:00",
-  "model": null,
+  "analyzed_at": "2026-11-30T06:09:28.392504+00:00",
+  "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
     {
@@ -221,14 +221,6 @@
       "reason": "Aviso genérico de inicio de directo sin especificar si juega Rust ni aportar valor temático."
     },
     {
-      "post_id": "2122321197698265391",
-      "score": 15,
-      "category": "other",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "La publicación no menciona el juego Rust ni aporta contenido relevante para la comunidad especializada, tratándose de una consulta genérica sobre una solicitud de amistad."
-    },
-    {
       "post_id": "2124958480494936210",
       "score": 15,
       "category": "other",
@@ -307,6 +299,14 @@
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Celebración de seguidores de otro creador antiguo y sin conexión con Rust."
+    },
+    {
+      "post_id": "2127215102239580299",
+      "score": 0,
+      "category": "other",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "La publicación trata sobre GTA 6 y no guarda ninguna relación con Rust, por lo que no aporta valor para el contenido de CalaveraGaming."
     },
     {
       "post_id": "2126437697740804260",

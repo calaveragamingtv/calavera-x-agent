@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29T06:09:33.497278+00:00",
-  "total": 117,
+  "updated_at": "2026-11-30T06:09:29.262973+00:00",
+  "total": 118,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -820,6 +820,13 @@
       "score": 60,
       "category": "gaming",
       "reason": "Se trata de un retuit genérico sin suficiente contenido desarrollado, valor informativo o interacción genuina más allá de la mención al juego."
+    },
+    "2127215102239580299": {
+      "post_id": "2127215102239580299",
+      "should_like": false,
+      "score": 50,
+      "category": "gaming",
+      "reason": "La publicación es un comentario genérico sobre un videojuego sin aportar suficiente información, humor u originalidad para justificar un Like."
     }
   }
 }
