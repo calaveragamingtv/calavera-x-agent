@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-29",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "totals": {
+    "like": 2,
+    "reply": 1,
+    "repost": 1,
+    "analyzed": 2,
+    "failed": 0,
+    "drafted": 0,
+    "interactions": 4
+  },
+  "actions": {
+    "like": [
+      {
+        "post_id": "2126437697740804260",
+        "author": "nazegamingtv",
+        "text": "Pase 50 DIAS en ROBLOX GTA 6! 😱 (POBRE a RICO) https://t.co/MnA1PlWQ9E vía @YouTube",
+        "post_url": "https://x.com/nazegamingtv/status/2126437697740804260",
+        "action_url": "https://x.com/nazegamingtv/status/2126437697740804260",
+        "completed_at": "03:09:36",
+        "reply_text": null
+      },
+      {
+        "post_id": "2126692618708901902",
+        "author": "playrust",
+        "text": "Keep up to date with Rust beyond the island. 📲☢️🏝️\n\nFollow us across our socials for the latest news, updates and community content. https://t.co/yLvaZrtzUm",
+        "post_url": "https://x.com/playrust/status/2126692618708901902",
+        "action_url": "https://x.com/playrust/status/2126692618708901902",
+        "completed_at": "03:09:37",
+        "reply_text": null
+      }
+    ],
+    "reply": [
+      {
+        "post_id": "2126623131796136447",
+        "author": "Karinios0",
+        "text": "RT @dedreviil: Se me antojó un Rust…",
+        "post_url": "https://x.com/Karinios0/status/2126623131796136447",
+        "action_url": "https://x.com/i/status/2126921490889318826",
+        "completed_at": "03:09:34",
+        "reply_text": "Se viene wipe con sufrimiento asegurado jajaja"
+      }
+    ],
+    "repost": [
+      {
+        "post_id": "2126692618708901902",
+        "author": "playrust",
+        "text": "Keep up to date with Rust beyond the island. 📲☢️🏝️\n\nFollow us across our socials for the latest news, updates and community content. https://t.co/yLvaZrtzUm",
+        "post_url": "https://x.com/playrust/status/2126692618708901902",
+        "action_url": "https://x.com/playrust/status/2126692618708901902",
+        "completed_at": "03:09:35",
+        "reply_text": null
+      }
+    ]
+  }
+}
