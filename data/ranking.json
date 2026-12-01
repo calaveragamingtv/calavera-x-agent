@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-01T10:05:54.681707+00:00",
+  "analyzed_at": "2026-12-01T14:09:52.643515+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
@@ -173,6 +173,14 @@
       "reason": "Aunque menciona un juego o servidor alternativo ('Rob Run'), no es el juego Rust oficial ni aporta información relevante para la comunidad específica de Rust."
     },
     {
+      "post_id": "2127751326943805749",
+      "score": 35,
+      "category": "creator",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "Es la promoción de un directo de otro creador (Nazegamingtv) haciendo contenido variado o roleplay, pero no aporta información relevante sobre Rust ni genera una oportunidad clara de interacción directa para CalaveraGaming."
+    },
+    {
       "post_id": "2102836402421387646",
       "score": 30,
       "category": "event",
@@ -283,14 +291,6 @@
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Aviso de directo de Project Zomboid, fuera de la temática de Rust."
-    },
-    {
-      "post_id": "2125346890665591212",
-      "score": 10,
-      "category": "creator",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Promoción de un video de YouTube sobre GTA VI. Totalmente ajeno a la temática de Rust de CalaveraGaming."
     },
     {
       "post_id": "2089795544361124249",

@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "updated_at": "2026-12-01T10:05:51.676225+00:00",
+  "updated_at": "2026-12-01T14:09:51.375338+00:00",
   "total": 39,
   "posts": [
     {
@@ -15,7 +15,7 @@
       "replies": 76,
       "reposts": 123,
       "likes": 1237,
-      "views": 382987,
+      "views": 383046,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -35,7 +35,7 @@
       "replies": 5,
       "reposts": 8,
       "likes": 119,
-      "views": 23886,
+      "views": 23896,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -111,7 +111,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 4,
-      "views": 2021,
+      "views": 2024,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -131,7 +131,7 @@
       "replies": 0,
       "reposts": 1,
       "likes": 7,
-      "views": 1652,
+      "views": 1655,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -149,7 +149,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 4,
-      "views": 1643,
+      "views": 1646,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -170,7 +170,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 1,
-      "views": 1326,
+      "views": 1329,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -190,7 +190,7 @@
       "replies": 2,
       "reposts": 2,
       "likes": 13,
-      "views": 1425,
+      "views": 2987,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -205,10 +205,10 @@
       "url": "https://x.com/RustSpain_com/status/2127697461221175713",
       "expanded_urls": [],
       "created_at": "2026-12-01T09:33:00.000Z",
-      "replies": 1,
-      "reposts": 2,
-      "likes": 3,
-      "views": 398,
+      "replies": 31,
+      "reposts": 12,
+      "likes": 118,
+      "views": 52556,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -228,7 +228,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 8,
-      "views": 432,
+      "views": 739,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -264,7 +264,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 5,
-      "views": 264,
+      "views": 490,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -282,10 +282,10 @@
         "https://twitter.com/playrust/status/2127417317805932595"
       ],
       "created_at": "2026-11-30T14:59:48.000Z",
-      "replies": 6,
-      "reposts": 5,
-      "likes": 95,
-      "views": 13341,
+      "replies": 7,
+      "reposts": 6,
+      "likes": 100,
+      "views": 14580,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -305,7 +305,7 @@
       "replies": 12,
       "reposts": 7,
       "likes": 113,
-      "views": 16888,
+      "views": 17092,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -322,10 +322,10 @@
         "https://rust.facepunch.com/staging"
       ],
       "created_at": "2026-11-26T15:00:19.000Z",
-      "replies": 124,
+      "replies": 125,
       "reposts": 17,
       "likes": 363,
-      "views": 95932,
+      "views": 96322,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -343,7 +343,7 @@
       "replies": 2,
       "reposts": 6,
       "likes": 64,
-      "views": 13843,
+      "views": 13938,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -362,8 +362,8 @@
       "created_at": "2026-11-25T15:00:18.000Z",
       "replies": 33,
       "reposts": 92,
-      "likes": 1194,
-      "views": 63694,
+      "likes": 1195,
+      "views": 63856,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -381,7 +381,7 @@
       "replies": 17,
       "reposts": 0,
       "likes": 34,
-      "views": 4941,
+      "views": 5127,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -401,7 +401,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 5,
-      "views": 625,
+      "views": 631,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -441,7 +441,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 17,
-      "views": 619,
+      "views": 622,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -462,7 +462,7 @@
       "replies": 1,
       "reposts": 1,
       "likes": 25,
-      "views": 982,
+      "views": 984,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -481,8 +481,8 @@
       "created_at": "2026-12-01T02:21:14.000Z",
       "replies": 0,
       "reposts": 0,
-      "likes": 1,
-      "views": 291,
+      "likes": 2,
+      "views": 390,
       "monitored_by": [
         {
           "account_id": "3085086228",
@@ -497,10 +497,10 @@
       "url": "https://x.com/Karinios0/status/2127588363301523766",
       "expanded_urls": [],
       "created_at": "2026-12-01T02:19:29.000Z",
-      "replies": 2,
+      "replies": 3,
       "reposts": 0,
-      "likes": 20,
-      "views": 4946,
+      "likes": 27,
+      "views": 8095,
       "monitored_by": [
         {
           "account_id": "3085086228",
@@ -516,7 +516,7 @@
       "expanded_urls": [],
       "created_at": "2026-12-01T02:14:07.000Z",
       "replies": 0,
-      "reposts": 59,
+      "reposts": 62,
       "likes": 0,
       "views": 0,
       "monitored_by": [
@@ -574,7 +574,7 @@
       "replies": 0,
       "reposts": 2,
       "likes": 23,
-      "views": 2041,
+      "views": 2045,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -594,7 +594,7 @@
       "replies": 0,
       "reposts": 1,
       "likes": 22,
-      "views": 1582,
+      "views": 1583,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -614,7 +614,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 18,
-      "views": 1786,
+      "views": 1787,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -634,7 +634,7 @@
       "replies": 1,
       "reposts": 2,
       "likes": 30,
-      "views": 2025,
+      "views": 2026,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -654,7 +654,7 @@
       "replies": 0,
       "reposts": 2,
       "likes": 36,
-      "views": 1912,
+      "views": 1913,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -675,7 +675,27 @@
       "replies": 15,
       "reposts": 7,
       "likes": 106,
-      "views": 2490,
+      "views": 2491,
+      "monitored_by": [
+        {
+          "account_id": "792712514429673472",
+          "account_type": "streamer"
+        }
+      ]
+    },
+    {
+      "id": "2127751326943805749",
+      "author_id": "792712514429673472",
+      "text": "EXTENSIBLE DIARIO Y ROB RUN OTRA VEZ!!! DIRECTO LEGENDARIO https://t.co/Z0lu8DXxYA",
+      "url": "https://x.com/nazegamingtv/status/2127751326943805749",
+      "expanded_urls": [
+        "https://kick.com/naze"
+      ],
+      "created_at": "2026-12-01T13:07:02.000Z",
+      "replies": 0,
+      "reposts": 0,
+      "likes": 1,
+      "views": 132,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -694,8 +714,8 @@
       "created_at": "2026-11-30T23:36:22.000Z",
       "replies": 0,
       "reposts": 0,
-      "likes": 7,
-      "views": 238,
+      "likes": 8,
+      "views": 255,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -736,26 +756,6 @@
       "reposts": 0,
       "likes": 3,
       "views": 301,
-      "monitored_by": [
-        {
-          "account_id": "792712514429673472",
-          "account_type": "streamer"
-        }
-      ]
-    },
-    {
-      "id": "2125346890665591212",
-      "author_id": "792712514429673472",
-      "text": "Hice la EXPLOSIÓN MÁS GRANDE de GTA VI !! | (Grand Theft Auto 6) https://t.co/vaGxEweJuf vía @YouTube \n\nDenle amor que le meti mucha edicion &lt;3",
-      "url": "https://x.com/nazegamingtv/status/2125346890665591212",
-      "expanded_urls": [
-        "https://www.youtube.com/watch?si=uDUUBR8kzjjnF_Bn&v=h0Zp1XKWyaI&feature=youtu.be"
-      ],
-      "created_at": "2026-11-24T21:52:40.000Z",
-      "replies": 1,
-      "reposts": 0,
-      "likes": 3,
-      "views": 352,
       "monitored_by": [
         {
           "account_id": "792712514429673472",

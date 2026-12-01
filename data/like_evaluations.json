@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01T10:05:58.917074+00:00",
-  "total": 126,
+  "updated_at": "2026-12-01T14:09:54.946284+00:00",
+  "total": 127,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -883,6 +883,13 @@
       "score": 50,
       "category": "other",
       "reason": "Es un repost que no aporta contenido original ni cuenta con los elementos necesarios para alcanzar el umbral de aprobación."
+    },
+    "2127751326943805749": {
+      "post_id": "2127751326943805749",
+      "should_like": true,
+      "score": 95,
+      "category": "kick",
+      "reason": "La publicación incluye un enlace válido a la plataforma Kick, cumpliendo con la prioridad de enlaces a plataformas de contenido para generar relaciones con creadores."
     }
   }
 }
