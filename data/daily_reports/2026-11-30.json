@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-30",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "totals": {
+    "like": 1,
+    "reply": 1,
+    "repost": 0,
+    "analyzed": 2,
+    "failed": 0,
+    "drafted": 0,
+    "interactions": 2
+  },
+  "actions": {
+    "like": [
+      {
+        "post_id": "2125383906727715064",
+        "author": "nazegamingtv",
+        "text": "ultimamente se me esta haciendo complicado el crear contenido, siempre me gusto ver los youtubers old school que le meten edicion a los videos, se jugaban la partida a las risas y la subian para entretener, sin filtros… no digo que eso sea lo que esta bien solo que realmente siempre intente hacer eso, lo que a mi me gusta, pero ultimamente siento que los mensajes que recibo no son mas que pidiendo otra cosa, ni siquiera diciendo algo sobre el video, si gustó o almenos dejando una critica, como si mi video fuera algo mas y talvez lo es, se que hay problemas peores, pero cada uno tiene sus problemas y este es mi mundo y lo que me hace feliz desde siempre, subir videos para entretener, por eso nose por cuanto tiempo pueda seguir asi, voy a replantearme si lo que estoy haciendo es lo correcto o si yo estoy tomando un mal camino:)",
+        "post_url": "https://x.com/nazegamingtv/status/2125383906727715064",
+        "action_url": "https://x.com/nazegamingtv/status/2125383906727715064",
+        "completed_at": "03:09:30",
+        "reply_text": null
+      }
+    ],
+    "reply": [
+      {
+        "post_id": "2127384956565655638",
+        "author": "deowasd",
+        "text": "Rust o RobRUN?",
+        "post_url": "https://x.com/deowasd/status/2127384956565655638",
+        "action_url": "https://x.com/i/status/2127404186476360158",
+        "completed_at": "11:07:38",
+        "reply_text": "Depende si querés farmear 12 horas o farmear bronca jajaja"
+      }
+    ],
+    "repost": []
+  }
+}
