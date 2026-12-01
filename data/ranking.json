@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-11-30T14:07:35.430381+00:00",
+  "analyzed_at": "2026-12-01T10:05:54.681707+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
@@ -19,6 +19,14 @@
       "priority": "high",
       "recommended_action": "reply",
       "reason": "Presentación de la nueva arma Uzi con una mecánica única de culata. Excelente oportunidad para opinar sobre el meta de armas en Rust."
+    },
+    {
+      "post_id": "2127697461221175713",
+      "score": 90,
+      "category": "community",
+      "priority": "high",
+      "recommended_action": "reply",
+      "reason": "Publicación muy importante sobre la realidad económica y los desafíos de mantener una de las comunidades de Rust más grandes de habla hispana (RustSpain). Ofrece una gran oportunidad para un creador de contenido de Rust para debatir, aportar apoyo o dar su perspectiva sobre el estado de los servidores en la comunidad hispanohablante."
     },
     {
       "post_id": "2125674865952706858",
@@ -45,14 +53,6 @@
       "reason": "Es un retweet de la cuenta oficial de PlayRust que aborda un tema crucial y de gran interés para toda la comunidad: los planes de personalización y cambio de personaje en el juego."
     },
     {
-      "post_id": "2125662120574648789",
-      "score": 85,
-      "category": "official_news",
-      "priority": "high",
-      "recommended_action": "reply",
-      "reason": "Trata sobre un cambio potencialmente polémico o importante en las mecánicas de personalización y monetización del juego, ideal para generar debate con la comunidad."
-    },
-    {
       "post_id": "2126692618708901902",
       "score": 85,
       "category": "official_news",
@@ -61,20 +61,20 @@
       "reason": "Es una comunicación oficial de la cuenta principal de Rust (playrust) sobre sus canales y novedades, altamente relevante para mantener a la comunidad informada."
     },
     {
-      "post_id": "2125243074519421256",
-      "score": 85,
-      "category": "official_news",
-      "priority": "high",
-      "recommended_action": "repost",
-      "reason": "Anuncio oficial de Facepunch sobre la salida del soundtrack original de Rust en vinilo. Es una gran noticia para la comunidad y una excelente oportunidad para que CalaveraGaming comparta el contenido oficial en su perfil."
-    },
-    {
       "post_id": "2109216353228083538",
       "score": 78,
       "category": "community",
       "priority": "high",
       "recommended_action": "reply",
       "reason": "Anuncio de un nuevo sistema de clanes en la web hispana de Rust. Útil para la comunidad hispanohablante."
+    },
+    {
+      "post_id": "2127417317805932595",
+      "score": 75,
+      "category": "official_news",
+      "priority": "high",
+      "recommended_action": "repost",
+      "reason": "Anuncio oficial de la cuenta principal de Rust (playrust) sobre merchandising oficial (desk mats). Es relevante para la marca y la comunidad, ideal para compartir en el perfil de CalaveraGaming."
     },
     {
       "post_id": "2118402970886836645",
@@ -141,22 +141,6 @@
       "reason": "Es una pregunta corta que compara Rust con otro juego, lo cual abre la posibilidad de debatir en los comentarios y aportar una opinión propia como creador enfocado en Rust."
     },
     {
-      "post_id": "2124507119705530638",
-      "score": 45,
-      "category": "discussion",
-      "priority": "medium",
-      "recommended_action": "ignore",
-      "reason": "Toca el tema problemático de los cheaters y menciona a un creador de contenido, pero al ser un retweet con texto limitado y enfocado en otro juego o queja general, ofrece poco valor estratégico para una respuesta directa de CalaveraGaming."
-    },
-    {
-      "post_id": "2122430497468920267",
-      "score": 45,
-      "category": "discussion",
-      "priority": "medium",
-      "recommended_action": "ignore",
-      "reason": "Es un retweet del post de debate sobre el estado de Rust. Al ser una copia del mismo tema y con menor interacción original, no aporta valor adicional frente al tweet principal."
-    },
-    {
       "post_id": "2107596052765299159",
       "score": 40,
       "category": "creator",
@@ -181,12 +165,12 @@
       "reason": "Merch de otro creador de contenido sin relación directa con la temática específica de Rust."
     },
     {
-      "post_id": "2125383906727715064",
+      "post_id": "2127588363301523766",
       "score": 35,
-      "category": "community",
+      "category": "other",
       "priority": "low",
       "recommended_action": "ignore",
-      "reason": "Reflexión personal de un creador de contenido sobre las dificultades de hacer videos, sin relación directa con Rust ni temas relevantes para el canal."
+      "reason": "Aunque menciona un juego o servidor alternativo ('Rob Run'), no es el juego Rust oficial ni aporta información relevante para la comunidad específica de Rust."
     },
     {
       "post_id": "2102836402421387646",
@@ -197,12 +181,28 @@
       "reason": "Anuncio del evento Rust Isles por Abe."
     },
     {
+      "post_id": "2127547314621272451",
+      "score": 30,
+      "category": "creator",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "Es la promoción de un directo de un creador sobre 'Rob Run'. Sin relación directa con Rust."
+    },
+    {
       "post_id": "2119206284591591697",
       "score": 28,
       "category": "other",
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Retweet genérico sin contexto claro en el texto."
+    },
+    {
+      "post_id": "2127476262474035595",
+      "score": 25,
+      "category": "gameplay",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "Menciona 'Rust' vagamente solo como comparación nostálgica para hablar de otro proyecto, con bajo impacto para el enfoque del canal."
     },
     {
       "post_id": "2125620385370837109",
@@ -213,28 +213,28 @@
       "reason": "Es un aviso de directo genérico de otro creador sin especificar detalles que aporten valor directo a CalaveraGaming."
     },
     {
+      "post_id": "2127588804697727188",
+      "score": 20,
+      "category": "other",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "Contenido genérico o de otro juego sin relevancia directa para Rust."
+    },
+    {
+      "post_id": "2127587014593654826",
+      "score": 20,
+      "category": "other",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "Queja sobre servidores caídos de otro juego ('Rob Run'), sin relación con Rust."
+    },
+    {
       "post_id": "2123829221814313138",
       "score": 20,
       "category": "creator",
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Aviso genérico de inicio de directo sin especificar si juega Rust ni aportar valor temático."
-    },
-    {
-      "post_id": "2124958480494936210",
-      "score": 15,
-      "category": "other",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Menciona otro juego diferente (@ROBRUNGame) y no tiene relación directa con Rust."
-    },
-    {
-      "post_id": "2123026617874141412",
-      "score": 15,
-      "category": "community",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Mensaje críptico o sin contexto claro aplicable a Rust."
     },
     {
       "post_id": "2125252424843600081",

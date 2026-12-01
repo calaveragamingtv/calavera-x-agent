@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30T14:07:37.198906+00:00",
-  "total": 119,
+  "updated_at": "2026-12-01T10:05:58.917074+00:00",
+  "total": 126,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -834,6 +834,55 @@
       "score": 60,
       "category": "gaming",
       "reason": "La publicación hace una breve comparación sobre juegos pero carece de profundidad, desarrollo o valor suficiente para alcanzar el umbral de aprobación."
+    },
+    "2127588804697727188": {
+      "post_id": "2127588804697727188",
+      "should_like": true,
+      "score": 95,
+      "category": "kick",
+      "reason": "La publicación contiene un enlace válido a Kick, cumpliendo con la prioridad establecida para plataformas de contenido en streaming."
+    },
+    "2127547314621272451": {
+      "post_id": "2127547314621272451",
+      "should_like": true,
+      "score": 90,
+      "category": "kick",
+      "reason": "La publicación incluye un enlace válido a Kick, cumpliendo directamente con la prioridad establecida para plataformas de contenido de streaming."
+    },
+    "2127697461221175713": {
+      "post_id": "2127697461221175713",
+      "should_like": true,
+      "score": 85,
+      "category": "rust",
+      "reason": "La publicación ofrece una perspectiva muy sincera, detallada y valiosa sobre los costos y la realidad económica de mantener una comunidad de Rust, generando un debate constructivo y relevante para la comunidad de gaming."
+    },
+    "2127417317805932595": {
+      "post_id": "2127417317805932595",
+      "should_like": true,
+      "score": 80,
+      "category": "gaming",
+      "reason": "Contenido oficial de Rust que presenta una colaboración y productos interesantes para la comunidad, aportando valor estético y coleccionable."
+    },
+    "2127588363301523766": {
+      "post_id": "2127588363301523766",
+      "should_like": true,
+      "score": 75,
+      "category": "humor",
+      "reason": "Publicación humorística y creativa redactada en forma de comunicado oficial sobre la situación de los servidores, ideal para generar interacción dentro de la comunidad."
+    },
+    "2127587014593654826": {
+      "post_id": "2127587014593654826",
+      "should_like": false,
+      "score": 50,
+      "category": "other",
+      "reason": "Es un repost genérico que carece de valor original suficiente para justificar un Like de manera independiente."
+    },
+    "2127476262474035595": {
+      "post_id": "2127476262474035595",
+      "should_like": false,
+      "score": 50,
+      "category": "other",
+      "reason": "Es un repost que no aporta contenido original ni cuenta con los elementos necesarios para alcanzar el umbral de aprobación."
     }
   }
 }
