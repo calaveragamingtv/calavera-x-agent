@@ -63,7 +63,7 @@
         }
       },
       "likes": 1237,
-      "views": 383046,
+      "views": 383477,
       "replies": 76,
       "reposts": 123
     },
@@ -134,7 +134,7 @@
         }
       },
       "likes": 119,
-      "views": 23896,
+      "views": 23928,
       "replies": 5,
       "reposts": 8
     },
@@ -696,7 +696,7 @@
         }
       },
       "likes": 4,
-      "views": 2024,
+      "views": 2058,
       "replies": 0,
       "reposts": 0
     },
@@ -762,7 +762,7 @@
         }
       },
       "likes": 7,
-      "views": 1655,
+      "views": 1687,
       "replies": 0,
       "reposts": 1
     },
@@ -822,7 +822,7 @@
         }
       },
       "likes": 4,
-      "views": 1646,
+      "views": 1668,
       "replies": 0,
       "reposts": 0
     },
@@ -889,7 +889,7 @@
         }
       },
       "likes": 1,
-      "views": 1329,
+      "views": 1348,
       "replies": 0,
       "reposts": 0
     },
@@ -1262,8 +1262,8 @@
           "payload": null
         }
       },
-      "likes": 13,
-      "views": 2987,
+      "likes": 15,
+      "views": 4653,
       "replies": 2,
       "reposts": 2
     },
@@ -4419,7 +4419,7 @@
         }
       },
       "likes": 25,
-      "views": 984,
+      "views": 989,
       "replies": 1,
       "reposts": 1
     },
@@ -4545,7 +4545,7 @@
         }
       },
       "likes": 36,
-      "views": 1913,
+      "views": 1930,
       "replies": 0,
       "reposts": 2
     },
@@ -4812,7 +4812,6 @@
       "url": "https://x.com/nazegamingtv/status/2089795544361124249",
       "created_at": "2026-08-18T19:24:18.000Z",
       "expanded_urls": [
-        "https://www.youtube.com/watch?v=3vhPLtW0-tU",
         "https://twitter.com/nazegamingtv/status/2089795544361124249"
       ],
       "monitored_by": [
@@ -4868,7 +4867,7 @@
         }
       },
       "likes": 106,
-      "views": 2491,
+      "views": 2562,
       "replies": 15,
       "reposts": 7
     },
@@ -5376,7 +5375,7 @@
         }
       },
       "likes": 30,
-      "views": 2026,
+      "views": 2045,
       "replies": 1,
       "reposts": 2
     },
@@ -5711,7 +5710,7 @@
         }
       },
       "likes": 17,
-      "views": 622,
+      "views": 629,
       "replies": 1,
       "reposts": 0
     },
@@ -5777,7 +5776,7 @@
         }
       },
       "likes": 18,
-      "views": 1787,
+      "views": 1815,
       "replies": 0,
       "reposts": 0
     },
@@ -6580,7 +6579,7 @@
         }
       },
       "likes": 22,
-      "views": 1583,
+      "views": 1623,
       "replies": 0,
       "reposts": 1
     },
@@ -6845,7 +6844,7 @@
         }
       },
       "likes": 64,
-      "views": 13938,
+      "views": 14365,
       "replies": 2,
       "reposts": 6
     },
@@ -6982,7 +6981,7 @@
         }
       },
       "likes": 23,
-      "views": 2045,
+      "views": 2099,
       "replies": 0,
       "reposts": 2
     },
@@ -7112,7 +7111,7 @@
         }
       },
       "likes": 363,
-      "views": 96322,
+      "views": 97572,
       "replies": 125,
       "reposts": 17
     },
@@ -7509,8 +7508,8 @@
           }
         }
       },
-      "likes": 113,
-      "views": 17092,
+      "likes": 114,
+      "views": 18088,
       "replies": 12,
       "reposts": 7
     },
@@ -7637,7 +7636,7 @@
         }
       },
       "likes": 5,
-      "views": 631,
+      "views": 655,
       "replies": 1,
       "reposts": 0
     },
@@ -7701,9 +7700,9 @@
           "payload": null
         }
       },
-      "likes": 34,
-      "views": 5127,
-      "replies": 17,
+      "likes": 36,
+      "views": 5474,
+      "replies": 18,
       "reposts": 0
     },
     "2127697461221175713": {
@@ -7770,10 +7769,10 @@
           "payload": null
         }
       },
-      "likes": 118,
-      "views": 52556,
-      "replies": 31,
-      "reposts": 12
+      "likes": 202,
+      "views": 114487,
+      "replies": 65,
+      "reposts": 21
     },
     "2127417317805932595": {
       "id": "2127417317805932595",
@@ -7837,9 +7836,9 @@
           }
         }
       },
-      "likes": 100,
-      "views": 14580,
-      "replies": 7,
+      "likes": 105,
+      "views": 17477,
+      "replies": 9,
       "reposts": 6
     },
     "2127588804697727188": {
@@ -7903,8 +7902,8 @@
           "payload": null
         }
       },
-      "likes": 2,
-      "views": 390,
+      "likes": 3,
+      "views": 432,
       "replies": 0,
       "reposts": 0
     },
@@ -7963,10 +7962,10 @@
           "payload": null
         }
       },
-      "likes": 27,
-      "views": 8095,
-      "replies": 3,
-      "reposts": 0
+      "likes": 38,
+      "views": 11937,
+      "replies": 4,
+      "reposts": 2
     },
     "2127587014593654826": {
       "id": "2127587014593654826",
@@ -8026,7 +8025,7 @@
       "likes": 0,
       "views": 0,
       "replies": 0,
-      "reposts": 62
+      "reposts": 72
     },
     "2127476262474035595": {
       "id": "2127476262474035595",
@@ -8086,7 +8085,7 @@
       "likes": 0,
       "views": 0,
       "replies": 0,
-      "reposts": 4
+      "reposts": 5
     },
     "2127547314621272451": {
       "id": "2127547314621272451",
@@ -8149,8 +8148,8 @@
           "payload": null
         }
       },
-      "likes": 8,
-      "views": 255,
+      "likes": 9,
+      "views": 337,
       "replies": 0,
       "reposts": 0
     },
@@ -8184,6 +8183,415 @@
       },
       "actions": {
         "like": {
+          "status": "drafted",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": {
+            "post_id": "2127751326943805749",
+            "reason": "platform_link",
+            "score": 95,
+            "category": "kick",
+            "evaluation_reason": "La publicación incluye un enlace válido a la plataforma Kick, cumpliendo con la prioridad de enlaces a plataformas de contenido para generar relaciones con creadores.",
+            "generated_at": "2026-12-02T14:10:01.128454+00:00",
+            "stage": "drafted"
+          }
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 2,
+      "views": 293,
+      "replies": 0,
+      "reposts": 0
+    },
+    "2128022489804480659": {
+      "id": "2128022489804480659",
+      "author_id": "779120759000137728",
+      "text": "🗺️Todos los mapas ahora en votación para el Full Wipe de este Jueves con la Update. ¡Entra y vota antes que cerremos las votaciones! https://t.co/IgXeXkpb4d\n\nSe ha reducido el tamaño de los mapas en:\nVanilla Main y Mondays: 4000 -> 3800\nVanilla Trio Mondays: 3800 -> 3600\n\nTambién estrenaremos nuevo servidor, lo encontrarás en la sección de comunidad:\n- RustSpain Vanilla Monthly (3800), adaptaremos el tamaño del mapa el próximo mes según el POP.\n\nMás info: https://t.co/H04EVz2Ul9",
+      "url": "https://x.com/RustSpain_com/status/2128022489804480659",
+      "created_at": "2026-12-02T07:04:32.000Z",
+      "expanded_urls": [
+        "https://rustspain.com/vote",
+        "https://rustspain.com/servers/monthly"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "779120759000137728",
+          "account_type": "server"
+        }
+      ],
+      "first_seen_at": "2026-12-02T14:09:55.187488+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2128022489804480659",
+          "score": 85,
+          "category": "event",
+          "priority": "high",
+          "recommended_action": "reply",
+          "reason": "Información relevante de RustSpain sobre votaciones de mapas, reducción de tamaño para el Full Wipe y apertura de un nuevo servidor, ideal para interactuar aportando contexto de la comunidad hispanohablante."
+        },
+        "completed_at": "2026-12-02T14:09:57.507371+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "drafted",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": {
+            "post_id": "2128022489804480659",
+            "reason": "interesting_post",
+            "score": 85,
+            "category": "rust",
+            "evaluation_reason": "La publicación aporta información relevante y útil para la comunidad de Rust sobre mapas, servidores y la próxima actualización.",
+            "generated_at": "2026-12-02T14:10:01.143165+00:00",
+            "stage": "drafted"
+          }
+        },
+        "reply": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-02T14:10:01.150468+00:00",
+          "completed_at": "2026-12-02T14:10:01.908483+00:00",
+          "error": null,
+          "external_id": "2128129565239513400",
+          "payload": {
+            "post_id": "2128022489804480659",
+            "reply_text": "Esas 200 tablitas menos en el Main se van a notar lindo en los roams jajaja, buen cambio para mantener el pvp más concentrado.",
+            "mode": "live",
+            "stage": "completed"
+          }
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 3,
+      "views": 548,
+      "replies": 0,
+      "reposts": 2
+    },
+    "2127986655965409631": {
+      "id": "2127986655965409631",
+      "author_id": "779120759000137728",
+      "text": "RT @playrust: The 'Skin Deep' update goes live Thursday at 19:00 GMT / 14:00 EST! ✒️☢️🙋‍♂️\n\nThis month's patch features:\n- Tattooing\n- Upda…",
+      "url": "https://x.com/RustSpain_com/status/2127986655965409631",
+      "created_at": "2026-12-02T04:42:09.000Z",
+      "expanded_urls": [],
+      "monitored_by": [
+        {
+          "account_id": "779120759000137728",
+          "account_type": "server"
+        }
+      ],
+      "first_seen_at": "2026-12-02T14:09:55.187500+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2127986655965409631",
+          "score": 90,
+          "category": "update",
+          "priority": "high",
+          "recommended_action": "repost",
+          "reason": "Retweet de la cuenta de RustSpain anunciando la misma actualización oficial de PlayRust, ideal para amplificar información local de servidores en español."
+        },
+        "completed_at": "2026-12-02T14:09:57.515846+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "unknown",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-02T14:10:03.464995+00:00",
+          "completed_at": null,
+          "error": "Unknown error",
+          "external_id": null,
+          "payload": {
+            "post_id": "2127986655965409631",
+            "mode": "live",
+            "stage": "unknown"
+          }
+        }
+      },
+      "likes": 0,
+      "views": 12,
+      "replies": 0,
+      "reposts": 13
+    },
+    "2127984486138912788": {
+      "id": "2127984486138912788",
+      "author_id": "779120759000137728",
+      "text": "RT @MaxJames3d: Little bit of environment practice seen as I haven't done a render in a while!!\n\nCommissions are open! DM me on Discord (ma…",
+      "url": "https://x.com/RustSpain_com/status/2127984486138912788",
+      "created_at": "2026-12-02T04:33:32.000Z",
+      "expanded_urls": [],
+      "monitored_by": [
+        {
+          "account_id": "779120759000137728",
+          "account_type": "server"
+        }
+      ],
+      "first_seen_at": "2026-12-02T14:09:55.187506+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2127984486138912788",
+          "score": 15,
+          "category": "other",
+          "priority": "low",
+          "recommended_action": "ignore",
+          "reason": "Práctica de entorno y comisiones de diseño 3D genéricas sin relación directa con Rust ni impacto en la comunidad."
+        },
+        "completed_at": "2026-12-02T14:09:57.523325+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 0,
+      "views": 17,
+      "replies": 0,
+      "reposts": 1
+    },
+    "2127779708225892723": {
+      "id": "2127779708225892723",
+      "author_id": "1542707718",
+      "text": "The 'Skin Deep' update goes live Thursday at 19:00 GMT / 14:00 EST! ✒️☢️🙋‍♂️\n\nThis month's patch features:\n- Tattooing\n- Updated rain wetness\n- Tech Tree reshuffle\n- Optimisations and much more! https://t.co/AFjw7LdzJE",
+      "url": "https://x.com/playrust/status/2127779708225892723",
+      "created_at": "2026-12-01T14:59:49.000Z",
+      "expanded_urls": [
+        "https://twitter.com/playrust/status/2127779708225892723"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "1542707718",
+          "account_type": "official"
+        }
+      ],
+      "first_seen_at": "2026-12-02T14:09:55.187520+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2127779708225892723",
+          "score": 95,
+          "category": "official_news",
+          "priority": "high",
+          "recommended_action": "repost",
+          "reason": "Es la noticia oficial de PlayRust sobre la nueva actualización 'Skin Deep', detallando características clave como tatuajes, cambios en la lluvia, el árbol tecnológico y optimizaciones. Es vital para un creador de contenido de Rust."
+        },
+        "completed_at": "2026-12-02T14:09:57.530694+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "drafted",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": {
+            "post_id": "2127779708225892723",
+            "reason": "interesting_post",
+            "score": 88,
+            "category": "rust",
+            "evaluation_reason": "Anuncio oficial de la nueva actualización 'Skin Deep' de Rust con detalles muy esperados por la comunidad, aportando gran valor informativo.",
+            "generated_at": "2026-12-02T14:10:01.136021+00:00",
+            "stage": "drafted"
+          }
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-02T14:10:02.697059+00:00",
+          "completed_at": "2026-12-02T14:10:03.382032+00:00",
+          "error": null,
+          "external_id": "2127779708225892723",
+          "payload": {
+            "post_id": "2127779708225892723",
+            "mode": "live",
+            "stage": "completed"
+          }
+        }
+      },
+      "likes": 354,
+      "views": 45771,
+      "replies": 52,
+      "reposts": 13
+    },
+    "2127917862371098760": {
+      "id": "2127917862371098760",
+      "author_id": "3085086228",
+      "text": "RT @PanpotsTV: Me gustaria que todos los STREAMERS y JUGADORES de Rust que vean este post contestaran de manera honesta y dieran su opinion…",
+      "url": "https://x.com/Karinios0/status/2127917862371098760",
+      "created_at": "2026-12-02T00:08:47.000Z",
+      "expanded_urls": [],
+      "monitored_by": [
+        {
+          "account_id": "3085086228",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-02T14:09:55.187556+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2127917862371098760",
+          "score": 65,
+          "category": "discussion",
+          "priority": "medium",
+          "recommended_action": "reply",
+          "reason": "Invita a streamers y jugadores de Rust a debatir y dar su opinión de manera honesta, lo que presenta una gran oportunidad para generar conversación y aportar la visión propia como creador."
+        },
+        "completed_at": "2026-12-02T14:09:57.538069+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-02T14:10:01.916467+00:00",
+          "completed_at": "2026-12-02T14:10:02.688993+00:00",
+          "error": null,
+          "external_id": "2128129568490061912",
+          "payload": {
+            "post_id": "2127917862371098760",
+            "reply_text": "Se armó debate. ¿Cuál es el tema al final o hay que entrar al tweet original para ver la pregunta?",
+            "mode": "live",
+            "stage": "completed"
+          }
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 0,
+      "views": 0,
+      "replies": 0,
+      "reposts": 10
+    },
+    "2127930602745667817": {
+      "id": "2127930602745667817",
+      "author_id": "792712514429673472",
+      "text": "LLEGANDO A 100 RUNS EN ROB RUN!!! ENTRA FACHA! https://t.co/Z0lu8DX092",
+      "url": "https://x.com/nazegamingtv/status/2127930602745667817",
+      "created_at": "2026-12-02T00:59:25.000Z",
+      "expanded_urls": [
+        "https://kick.com/naze"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "792712514429673472",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-02T14:09:55.187594+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2127930602745667817",
+          "score": 25,
+          "category": "gameplay",
+          "priority": "low",
+          "recommended_action": "ignore",
+          "reason": "Promoción de directo de otro juego o modo ajeno al foco principal de Rust ('Rob Run'), por lo que no aporta valor al nicho."
+        },
+        "completed_at": "2026-12-02T14:09:57.693082+00:00"
+      },
+      "actions": {
+        "like": {
           "status": "not_started",
           "attempts": 0,
           "last_attempt_at": null,
@@ -8212,8 +8620,70 @@
         }
       },
       "likes": 1,
-      "views": 132,
+      "views": 213,
       "replies": 0,
+      "reposts": 0
+    },
+    "2127912923561648272": {
+      "id": "2127912923561648272",
+      "author_id": "792712514429673472",
+      "text": "nexus diselooo @NexxuzHD 🦖 https://t.co/3Tb8vJz5ng",
+      "url": "https://x.com/nazegamingtv/status/2127912923561648272",
+      "created_at": "2026-12-01T23:49:10.000Z",
+      "expanded_urls": [
+        "https://twitter.com/nazegamingtv/status/2127912923561648272"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "792712514429673472",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-02T14:09:55.187598+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2127912923561648272",
+          "score": 35,
+          "category": "creator",
+          "priority": "low",
+          "recommended_action": "ignore",
+          "reason": "Mención a otro creador (NexxuzHD) con contenido gráfico o de meme, pero con escasa relevancia informativa o de participación directa para CalaveraGaming."
+        },
+        "completed_at": "2026-12-02T14:09:57.713014+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 119,
+      "views": 2018,
+      "replies": 3,
       "reposts": 0
     }
   }
