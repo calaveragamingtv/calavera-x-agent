@@ -63,7 +63,7 @@
         }
       },
       "likes": 1237,
-      "views": 383477,
+      "views": 383553,
       "replies": 76,
       "reposts": 123
     },
@@ -134,7 +134,7 @@
         }
       },
       "likes": 119,
-      "views": 23928,
+      "views": 23930,
       "replies": 5,
       "reposts": 8
     },
@@ -696,7 +696,7 @@
         }
       },
       "likes": 4,
-      "views": 2058,
+      "views": 2062,
       "replies": 0,
       "reposts": 0
     },
@@ -762,7 +762,7 @@
         }
       },
       "likes": 7,
-      "views": 1687,
+      "views": 1691,
       "replies": 0,
       "reposts": 1
     },
@@ -822,7 +822,7 @@
         }
       },
       "likes": 4,
-      "views": 1668,
+      "views": 1669,
       "replies": 0,
       "reposts": 0
     },
@@ -889,7 +889,7 @@
         }
       },
       "likes": 1,
-      "views": 1348,
+      "views": 1349,
       "replies": 0,
       "reposts": 0
     },
@@ -1263,7 +1263,7 @@
         }
       },
       "likes": 15,
-      "views": 4653,
+      "views": 4661,
       "replies": 2,
       "reposts": 2
     },
@@ -4419,7 +4419,7 @@
         }
       },
       "likes": 25,
-      "views": 989,
+      "views": 990,
       "replies": 1,
       "reposts": 1
     },
@@ -4545,7 +4545,7 @@
         }
       },
       "likes": 36,
-      "views": 1930,
+      "views": 1932,
       "replies": 0,
       "reposts": 2
     },
@@ -4867,7 +4867,7 @@
         }
       },
       "likes": 106,
-      "views": 2562,
+      "views": 2571,
       "replies": 15,
       "reposts": 7
     },
@@ -5375,7 +5375,7 @@
         }
       },
       "likes": 30,
-      "views": 2045,
+      "views": 2047,
       "replies": 1,
       "reposts": 2
     },
@@ -5710,7 +5710,7 @@
         }
       },
       "likes": 17,
-      "views": 629,
+      "views": 630,
       "replies": 1,
       "reposts": 0
     },
@@ -5776,7 +5776,7 @@
         }
       },
       "likes": 18,
-      "views": 1815,
+      "views": 1819,
       "replies": 0,
       "reposts": 0
     },
@@ -6579,7 +6579,7 @@
         }
       },
       "likes": 22,
-      "views": 1623,
+      "views": 1630,
       "replies": 0,
       "reposts": 1
     },
@@ -6844,7 +6844,7 @@
         }
       },
       "likes": 64,
-      "views": 14365,
+      "views": 14424,
       "replies": 2,
       "reposts": 6
     },
@@ -6981,7 +6981,7 @@
         }
       },
       "likes": 23,
-      "views": 2099,
+      "views": 2106,
       "replies": 0,
       "reposts": 2
     },
@@ -7110,8 +7110,8 @@
           }
         }
       },
-      "likes": 363,
-      "views": 97572,
+      "likes": 364,
+      "views": 97866,
       "replies": 125,
       "reposts": 17
     },
@@ -7509,7 +7509,7 @@
         }
       },
       "likes": 114,
-      "views": 18088,
+      "views": 18247,
       "replies": 12,
       "reposts": 7
     },
@@ -7636,7 +7636,7 @@
         }
       },
       "likes": 5,
-      "views": 655,
+      "views": 656,
       "replies": 1,
       "reposts": 0
     },
@@ -7701,7 +7701,7 @@
         }
       },
       "likes": 36,
-      "views": 5474,
+      "views": 5493,
       "replies": 18,
       "reposts": 0
     },
@@ -7769,9 +7769,9 @@
           "payload": null
         }
       },
-      "likes": 202,
-      "views": 114487,
-      "replies": 65,
+      "likes": 204,
+      "views": 115072,
+      "replies": 66,
       "reposts": 21
     },
     "2127417317805932595": {
@@ -7837,7 +7837,7 @@
         }
       },
       "likes": 105,
-      "views": 17477,
+      "views": 17737,
       "replies": 9,
       "reposts": 6
     },
@@ -7903,7 +7903,7 @@
         }
       },
       "likes": 3,
-      "views": 432,
+      "views": 440,
       "replies": 0,
       "reposts": 0
     },
@@ -7963,7 +7963,7 @@
         }
       },
       "likes": 38,
-      "views": 11937,
+      "views": 11983,
       "replies": 4,
       "reposts": 2
     },
@@ -8149,7 +8149,7 @@
         }
       },
       "likes": 9,
-      "views": 337,
+      "views": 341,
       "replies": 0,
       "reposts": 0
     },
@@ -8183,20 +8183,16 @@
       },
       "actions": {
         "like": {
-          "status": "drafted",
-          "attempts": 0,
-          "last_attempt_at": null,
-          "completed_at": null,
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-02T18:14:14.418005+00:00",
+          "completed_at": "2026-12-02T18:14:15.467613+00:00",
           "error": null,
-          "external_id": null,
+          "external_id": "2127751326943805749",
           "payload": {
             "post_id": "2127751326943805749",
-            "reason": "platform_link",
-            "score": 95,
-            "category": "kick",
-            "evaluation_reason": "La publicación incluye un enlace válido a la plataforma Kick, cumpliendo con la prioridad de enlaces a plataformas de contenido para generar relaciones con creadores.",
-            "generated_at": "2026-12-02T14:10:01.128454+00:00",
-            "stage": "drafted"
+            "mode": "live",
+            "stage": "completed"
           }
         },
         "reply": {
@@ -8219,7 +8215,7 @@
         }
       },
       "likes": 2,
-      "views": 293,
+      "views": 297,
       "replies": 0,
       "reposts": 0
     },
@@ -8254,20 +8250,16 @@
       },
       "actions": {
         "like": {
-          "status": "drafted",
-          "attempts": 0,
-          "last_attempt_at": null,
-          "completed_at": null,
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-02T18:14:16.509757+00:00",
+          "completed_at": "2026-12-02T18:14:17.616636+00:00",
           "error": null,
-          "external_id": null,
+          "external_id": "2128022489804480659",
           "payload": {
             "post_id": "2128022489804480659",
-            "reason": "interesting_post",
-            "score": 85,
-            "category": "rust",
-            "evaluation_reason": "La publicación aporta información relevante y útil para la comunidad de Rust sobre mapas, servidores y la próxima actualización.",
-            "generated_at": "2026-12-02T14:10:01.143165+00:00",
-            "stage": "drafted"
+            "mode": "live",
+            "stage": "completed"
           }
         },
         "reply": {
@@ -8294,10 +8286,10 @@
           "payload": null
         }
       },
-      "likes": 3,
-      "views": 548,
-      "replies": 0,
-      "reposts": 2
+      "likes": 4,
+      "views": 735,
+      "replies": 1,
+      "reposts": 3
     },
     "2127986655965409631": {
       "id": "2127986655965409631",
@@ -8361,7 +8353,7 @@
       "likes": 0,
       "views": 12,
       "replies": 0,
-      "reposts": 13
+      "reposts": 14
     },
     "2127984486138912788": {
       "id": "2127984486138912788",
@@ -8453,20 +8445,16 @@
       },
       "actions": {
         "like": {
-          "status": "drafted",
-          "attempts": 0,
-          "last_attempt_at": null,
-          "completed_at": null,
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-02T18:14:15.477408+00:00",
+          "completed_at": "2026-12-02T18:14:16.500000+00:00",
           "error": null,
-          "external_id": null,
+          "external_id": "2127779708225892723",
           "payload": {
             "post_id": "2127779708225892723",
-            "reason": "interesting_post",
-            "score": 88,
-            "category": "rust",
-            "evaluation_reason": "Anuncio oficial de la nueva actualización 'Skin Deep' de Rust con detalles muy esperados por la comunidad, aportando gran valor informativo.",
-            "generated_at": "2026-12-02T14:10:01.136021+00:00",
-            "stage": "drafted"
+            "mode": "live",
+            "stage": "completed"
           }
         },
         "reply": {
@@ -8492,10 +8480,10 @@
           }
         }
       },
-      "likes": 354,
-      "views": 45771,
-      "replies": 52,
-      "reposts": 13
+      "likes": 365,
+      "views": 48820,
+      "replies": 59,
+      "reposts": 14
     },
     "2127917862371098760": {
       "id": "2127917862371098760",
@@ -8620,7 +8608,7 @@
         }
       },
       "likes": 1,
-      "views": 213,
+      "views": 225,
       "replies": 0,
       "reposts": 0
     },
@@ -8681,8 +8669,8 @@
           "payload": null
         }
       },
-      "likes": 119,
-      "views": 2018,
+      "likes": 133,
+      "views": 2425,
       "replies": 3,
       "reposts": 0
     }

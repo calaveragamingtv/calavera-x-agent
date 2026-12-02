@@ -11,7 +11,7 @@
     "replies": 76,
     "reposts": 123,
     "likes": 1237,
-    "views": 383477,
+    "views": 383553,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -31,7 +31,7 @@
     "replies": 5,
     "reposts": 8,
     "likes": 119,
-    "views": 23928,
+    "views": 23930,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -107,7 +107,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 4,
-    "views": 2058,
+    "views": 2062,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -127,7 +127,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 7,
-    "views": 1687,
+    "views": 1691,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -145,7 +145,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 4,
-    "views": 1668,
+    "views": 1669,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -166,7 +166,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 1,
-    "views": 1348,
+    "views": 1349,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -186,7 +186,7 @@
     "replies": 2,
     "reposts": 2,
     "likes": 15,
-    "views": 4653,
+    "views": 4661,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -204,10 +204,10 @@
       "https://rustspain.com/servers/monthly"
     ],
     "created_at": "2026-12-02T07:04:32.000Z",
-    "replies": 0,
-    "reposts": 2,
-    "likes": 3,
-    "views": 548,
+    "replies": 1,
+    "reposts": 3,
+    "likes": 4,
+    "views": 735,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -223,7 +223,7 @@
     "expanded_urls": [],
     "created_at": "2026-12-02T04:42:09.000Z",
     "replies": 0,
-    "reposts": 13,
+    "reposts": 14,
     "likes": 0,
     "views": 12,
     "monitored_by": [
@@ -258,10 +258,10 @@
     "url": "https://x.com/RustSpain_com/status/2127697461221175713",
     "expanded_urls": [],
     "created_at": "2026-12-01T09:33:00.000Z",
-    "replies": 65,
+    "replies": 66,
     "reposts": 21,
-    "likes": 202,
-    "views": 114487,
+    "likes": 204,
+    "views": 115072,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -278,10 +278,10 @@
       "https://twitter.com/playrust/status/2127779708225892723"
     ],
     "created_at": "2026-12-01T14:59:49.000Z",
-    "replies": 52,
-    "reposts": 13,
-    "likes": 354,
-    "views": 45771,
+    "replies": 59,
+    "reposts": 14,
+    "likes": 365,
+    "views": 48820,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -302,7 +302,7 @@
     "replies": 9,
     "reposts": 6,
     "likes": 105,
-    "views": 17477,
+    "views": 17737,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -322,7 +322,7 @@
     "replies": 12,
     "reposts": 7,
     "likes": 114,
-    "views": 18088,
+    "views": 18247,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -341,8 +341,8 @@
     "created_at": "2026-11-26T15:00:19.000Z",
     "replies": 125,
     "reposts": 17,
-    "likes": 363,
-    "views": 97572,
+    "likes": 364,
+    "views": 97866,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -360,7 +360,7 @@
     "replies": 2,
     "reposts": 6,
     "likes": 64,
-    "views": 14365,
+    "views": 14424,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -378,7 +378,7 @@
     "replies": 18,
     "reposts": 0,
     "likes": 36,
-    "views": 5474,
+    "views": 5493,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -398,7 +398,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 5,
-    "views": 655,
+    "views": 656,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -438,7 +438,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 17,
-    "views": 629,
+    "views": 630,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -459,7 +459,7 @@
     "replies": 1,
     "reposts": 1,
     "likes": 25,
-    "views": 989,
+    "views": 990,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -497,7 +497,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 3,
-    "views": 432,
+    "views": 440,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -515,7 +515,7 @@
     "replies": 4,
     "reposts": 2,
     "likes": 38,
-    "views": 11937,
+    "views": 11983,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -571,7 +571,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 23,
-    "views": 2099,
+    "views": 2106,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -591,7 +591,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 22,
-    "views": 1623,
+    "views": 1630,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -611,7 +611,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 18,
-    "views": 1815,
+    "views": 1819,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -631,7 +631,7 @@
     "replies": 1,
     "reposts": 2,
     "likes": 30,
-    "views": 2045,
+    "views": 2047,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -651,7 +651,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 36,
-    "views": 1930,
+    "views": 1932,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -671,7 +671,7 @@
     "replies": 15,
     "reposts": 7,
     "likes": 106,
-    "views": 2562,
+    "views": 2571,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -691,7 +691,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 1,
-    "views": 213,
+    "views": 225,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -710,8 +710,8 @@
     "created_at": "2026-12-01T23:49:10.000Z",
     "replies": 3,
     "reposts": 0,
-    "likes": 119,
-    "views": 2018,
+    "likes": 133,
+    "views": 2425,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -731,7 +731,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 2,
-    "views": 293,
+    "views": 297,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -751,7 +751,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 9,
-    "views": 337,
+    "views": 341,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
