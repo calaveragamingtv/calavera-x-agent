@@ -10,8 +10,8 @@
     "created_at": "2026-09-23T19:04:01.000Z",
     "replies": 76,
     "reposts": 123,
-    "likes": 1237,
-    "views": 383758,
+    "likes": 1238,
+    "views": 383942,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -31,7 +31,7 @@
     "replies": 5,
     "reposts": 8,
     "likes": 119,
-    "views": 23940,
+    "views": 23953,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -78,6 +78,48 @@
     ]
   },
   {
+    "id": "2128549837696102767",
+    "author_id": "2508236846",
+    "text": "Our update stream is live! https://t.co/sy7FqY4fD0 https://t.co/gJR1ZsyhD2",
+    "url": "https://x.com/Rustafied/status/2128549837696102767",
+    "expanded_urls": [
+      "https://www.twitch.tv/rustafied",
+      "https://twitter.com/Rustafied/status/2128549837696102767"
+    ],
+    "created_at": "2026-12-03T18:00:02.000Z",
+    "replies": 0,
+    "reposts": 0,
+    "likes": 1,
+    "views": 383,
+    "monitored_by": [
+      {
+        "account_id": "2508236846",
+        "account_type": "server"
+      }
+    ]
+  },
+  {
+    "id": "2128514829275341175",
+    "author_id": "2508236846",
+    "text": "Update time! https://t.co/p86nnIPH7z https://t.co/uaphe6yjQf",
+    "url": "https://x.com/Rustafied/status/2128514829275341175",
+    "expanded_urls": [
+      "https://www.rustafied.com/updates/2026/12/3/update-time",
+      "https://twitter.com/Rustafied/status/2128514829275341175"
+    ],
+    "created_at": "2026-12-03T15:40:55.000Z",
+    "replies": 0,
+    "reposts": 1,
+    "likes": 26,
+    "views": 4834,
+    "monitored_by": [
+      {
+        "account_id": "2508236846",
+        "account_type": "server"
+      }
+    ]
+  },
+  {
     "id": "2119206284591591697",
     "author_id": "2508236846",
     "text": "RT @TheNotoriousRIN: Results are in and it's looking very good! https://t.co/2OTxHP9dAV",
@@ -107,7 +149,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 4,
-    "views": 2075,
+    "views": 2124,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -127,46 +169,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 7,
-    "views": 1704,
-    "monitored_by": [
-      {
-        "account_id": "2508236846",
-        "account_type": "server"
-      }
-    ]
-  },
-  {
-    "id": "2118410685184950683",
-    "author_id": "2508236846",
-    "text": "The server update just hit. Client and devblog expected shortly!",
-    "url": "https://x.com/Rustafied/status/2118410685184950683",
-    "expanded_urls": [],
-    "created_at": "2026-11-05T18:30:40.000Z",
-    "replies": 0,
-    "reposts": 0,
-    "likes": 4,
-    "views": 1679,
-    "monitored_by": [
-      {
-        "account_id": "2508236846",
-        "account_type": "server"
-      }
-    ]
-  },
-  {
-    "id": "2118402970886836645",
-    "author_id": "2508236846",
-    "text": "Our update stream is live! https://t.co/sy7FqY4fD0 https://t.co/nAqaEazbFW",
-    "url": "https://x.com/Rustafied/status/2118402970886836645",
-    "expanded_urls": [
-      "https://www.twitch.tv/rustafied",
-      "https://twitter.com/Rustafied/status/2118402970886836645"
-    ],
-    "created_at": "2026-11-05T18:00:00.000Z",
-    "replies": 0,
-    "reposts": 0,
-    "likes": 1,
-    "views": 1359,
+    "views": 1750,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -186,7 +189,28 @@
     "replies": 2,
     "reposts": 2,
     "likes": 15,
-    "views": 4687,
+    "views": 4699,
+    "monitored_by": [
+      {
+        "account_id": "779120759000137728",
+        "account_type": "server"
+      }
+    ]
+  },
+  {
+    "id": "2128528341032423516",
+    "author_id": "779120759000137728",
+    "text": "Ya estamos en directo en Twitch y Kick con nuestro PRE-WIPE mensual. Entra que vemos todas las novedades que trae Rust este Diciembre.\n\nhttps://t.co/7uapTNINKx\nhttps://t.co/cTqyq4jJ6U",
+    "url": "https://x.com/RustSpain_com/status/2128528341032423516",
+    "expanded_urls": [
+      "https://www.twitch.tv/rustspain",
+      "https://kick.com/rustspain"
+    ],
+    "created_at": "2026-12-03T16:34:37.000Z",
+    "replies": 0,
+    "reposts": 1,
+    "likes": 2,
+    "views": 284,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -202,7 +226,7 @@
     "expanded_urls": [],
     "created_at": "2026-12-02T18:51:38.000Z",
     "replies": 0,
-    "reposts": 4,
+    "reposts": 5,
     "likes": 0,
     "views": 0,
     "monitored_by": [
@@ -223,9 +247,9 @@
     ],
     "created_at": "2026-12-02T07:04:32.000Z",
     "replies": 1,
-    "reposts": 4,
-    "likes": 5,
-    "views": 1018,
+    "reposts": 5,
+    "likes": 6,
+    "views": 1094,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -241,27 +265,9 @@
     "expanded_urls": [],
     "created_at": "2026-12-02T04:42:09.000Z",
     "replies": 0,
-    "reposts": 16,
+    "reposts": 17,
     "likes": 0,
-    "views": 12,
-    "monitored_by": [
-      {
-        "account_id": "779120759000137728",
-        "account_type": "server"
-      }
-    ]
-  },
-  {
-    "id": "2127984486138912788",
-    "author_id": "779120759000137728",
-    "text": "RT @MaxJames3d: Little bit of environment practice seen as I haven't done a render in a while!!\n\nCommissions are open! DM me on Discord (ma…",
-    "url": "https://x.com/RustSpain_com/status/2127984486138912788",
-    "expanded_urls": [],
-    "created_at": "2026-12-02T04:33:32.000Z",
-    "replies": 0,
-    "reposts": 1,
-    "likes": 0,
-    "views": 17,
+    "views": 13,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -278,10 +284,10 @@
       "https://twitter.com/playrust/status/2127779708225892723"
     ],
     "created_at": "2026-12-01T14:59:49.000Z",
-    "replies": 64,
-    "reposts": 16,
-    "likes": 395,
-    "views": 55441,
+    "replies": 72,
+    "reposts": 17,
+    "likes": 418,
+    "views": 60245,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -302,7 +308,7 @@
     "replies": 9,
     "reposts": 6,
     "likes": 105,
-    "views": 18478,
+    "views": 19175,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -322,7 +328,7 @@
     "replies": 12,
     "reposts": 7,
     "likes": 114,
-    "views": 18632,
+    "views": 19045,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -339,10 +345,10 @@
       "https://rust.facepunch.com/staging"
     ],
     "created_at": "2026-11-26T15:00:19.000Z",
-    "replies": 126,
+    "replies": 125,
     "reposts": 17,
     "likes": 364,
-    "views": 98495,
+    "views": 99131,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -360,11 +366,49 @@
     "replies": 2,
     "reposts": 6,
     "likes": 64,
-    "views": 14583,
+    "views": 14749,
     "monitored_by": [
       {
         "account_id": "1542707718",
         "account_type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2128503044442632518",
+    "author_id": "1262844103814983688",
+    "text": "Sale un nuevo server de Rust en LATAM https://t.co/SGQjE6WCiE APOYO #savingrust",
+    "url": "https://x.com/deowasd/status/2128503044442632518",
+    "expanded_urls": [
+      "https://discord.com/invite/fZS2rH7KH"
+    ],
+    "created_at": "2026-12-03T14:54:06.000Z",
+    "replies": 0,
+    "reposts": 1,
+    "likes": 3,
+    "views": 294,
+    "monitored_by": [
+      {
+        "account_id": "1262844103814983688",
+        "account_type": "streamer"
+      }
+    ]
+  },
+  {
+    "id": "2128378793811149006",
+    "author_id": "1262844103814983688",
+    "text": "Se viene Wipe TRYHARD de RUST #SAVINGRUST",
+    "url": "https://x.com/deowasd/status/2128378793811149006",
+    "expanded_urls": [],
+    "created_at": "2026-12-03T06:40:22.000Z",
+    "replies": 0,
+    "reposts": 1,
+    "likes": 10,
+    "views": 483,
+    "monitored_by": [
+      {
+        "account_id": "1262844103814983688",
+        "account_type": "streamer"
       }
     ]
   },
@@ -378,7 +422,7 @@
     "replies": 18,
     "reposts": 0,
     "likes": 36,
-    "views": 5525,
+    "views": 5564,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -398,7 +442,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 5,
-    "views": 667,
+    "views": 685,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -427,42 +471,19 @@
     ]
   },
   {
-    "id": "2123812041265664219",
-    "author_id": "1262844103814983688",
-    "text": "Comprando todo para despachar las primeras gorras wasd 2da edicion. Vamooo https://t.co/jPOLsUoUr1",
-    "url": "https://x.com/deowasd/status/2123812041265664219",
-    "expanded_urls": [
-      "https://twitter.com/deowasd/status/2123812041265664219"
-    ],
-    "created_at": "2026-11-20T16:13:43.000Z",
-    "replies": 1,
-    "reposts": 0,
-    "likes": 17,
-    "views": 637,
-    "monitored_by": [
-      {
-        "account_id": "1262844103814983688",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
-    "id": "2123055492486549924",
-    "author_id": "1262844103814983688",
-    "text": "LLEGARON las gorras 2da edicion, WASD mas grande y color VERDE. Quedaron sacadas https://t.co/dhanRPuDkZ https://t.co/4tOF2JVmsh",
-    "url": "https://x.com/deowasd/status/2123055492486549924",
-    "expanded_urls": [
-      "https://www.mercadolibre.com.ar/gorra-wasd-gaming-2da-edicion-original--pad-de-regalo/up/MLAU5963199402",
-      "https://twitter.com/deowasd/status/2123055492486549924"
-    ],
-    "created_at": "2026-11-18T14:07:28.000Z",
-    "replies": 1,
+    "id": "2128495372263653666",
+    "author_id": "3085086228",
+    "text": "RT @deowasd: Se viene Wipe TRYHARD de RUST #SAVINGRUST",
+    "url": "https://x.com/Karinios0/status/2128495372263653666",
+    "expanded_urls": [],
+    "created_at": "2026-12-03T14:23:36.000Z",
+    "replies": 0,
     "reposts": 1,
-    "likes": 25,
-    "views": 995,
+    "likes": 0,
+    "views": 0,
     "monitored_by": [
       {
-        "account_id": "1262844103814983688",
+        "account_id": "3085086228",
         "account_type": "streamer"
       }
     ]
@@ -479,7 +500,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 0,
-    "views": 57,
+    "views": 80,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -495,7 +516,7 @@
     "expanded_urls": [],
     "created_at": "2026-12-02T00:08:47.000Z",
     "replies": 0,
-    "reposts": 10,
+    "reposts": 11,
     "likes": 0,
     "views": 0,
     "monitored_by": [
@@ -535,25 +556,7 @@
     "replies": 4,
     "reposts": 2,
     "likes": 38,
-    "views": 12064,
-    "monitored_by": [
-      {
-        "account_id": "3085086228",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
-    "id": "2127587014593654826",
-    "author_id": "3085086228",
-    "text": "RT @ivankodcerro: Ha pasado otro minuto sin Rob Run y siento que mi alma ha abandonado el cuerpo. Ya no tengo una noción del tiempo, los dí…",
-    "url": "https://x.com/Karinios0/status/2127587014593654826",
-    "expanded_urls": [],
-    "created_at": "2026-12-01T02:14:07.000Z",
-    "replies": 0,
-    "reposts": 73,
-    "likes": 0,
-    "views": 0,
+    "views": 12097,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -573,7 +576,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 23,
-    "views": 2133,
+    "views": 2171,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -593,7 +596,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 22,
-    "views": 1648,
+    "views": 1676,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -613,7 +616,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 18,
-    "views": 1832,
+    "views": 1853,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -633,7 +636,7 @@
     "replies": 1,
     "reposts": 2,
     "likes": 30,
-    "views": 2057,
+    "views": 2066,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -653,7 +656,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 36,
-    "views": 1938,
+    "views": 1942,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -662,19 +665,18 @@
     ]
   },
   {
-    "id": "2089795544361124249",
+    "id": "2128538291838615984",
     "author_id": "792712514429673472",
-    "text": "CUMPLI MI SUEÑO, 100.000 GRACIAS &lt;3\nhttps://t.co/Di3LuRkayf https://t.co/N9ISUbfiOJ",
-    "url": "https://x.com/nazegamingtv/status/2089795544361124249",
+    "text": "De NOOB a PRO en ROB RUN después de 100 RUNS 😱 https://t.co/6kmnGbexP9 vía @YouTube",
+    "url": "https://x.com/nazegamingtv/status/2128538291838615984",
     "expanded_urls": [
-      "https://www.youtube.com/watch?v=3vhPLtW0-tU",
-      "https://twitter.com/nazegamingtv/status/2089795544361124249"
+      "https://www.youtube.com/watch?si=s-sqUOuDmVQhFbPI&v=iIiXQsVS9gw&feature=youtu.be"
     ],
-    "created_at": "2026-08-18T19:24:18.000Z",
-    "replies": 15,
-    "reposts": 7,
-    "likes": 106,
-    "views": 2581,
+    "created_at": "2026-12-03T17:14:09.000Z",
+    "replies": 0,
+    "reposts": 0,
+    "likes": 2,
+    "views": 77,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -693,8 +695,8 @@
     "created_at": "2026-12-02T00:59:25.000Z",
     "replies": 0,
     "reposts": 0,
-    "likes": 1,
-    "views": 249,
+    "likes": 2,
+    "views": 263,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -713,8 +715,8 @@
     "created_at": "2026-12-01T23:49:10.000Z",
     "replies": 3,
     "reposts": 0,
-    "likes": 153,
-    "views": 3135,
+    "likes": 168,
+    "views": 3472,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -734,7 +736,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 3,
-    "views": 311,
+    "views": 320,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -754,7 +756,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 9,
-    "views": 349,
+    "views": 354,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
