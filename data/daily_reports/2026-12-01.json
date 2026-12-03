@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-01",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "totals": {
+    "like": 3,
+    "reply": 1,
+    "repost": 1,
+    "analyzed": 8,
+    "failed": 0,
+    "drafted": 0,
+    "interactions": 5
+  },
+  "actions": {
+    "like": [
+      {
+        "post_id": "2127697461221175713",
+        "author": "RustSpain_com",
+        "text": "Soy ninco90, uno de los propietarios de RustSpain. Quiero ser claro: Los números no salen.\n\nAunque nadie me lo haya pedido y a sabiendas de que este tipo de tema suele ser tabú o al menos interno.\n\nMi mayor preocupación hasta Septiembre era ver que pasaba en Febrero de 2027 con RustSpain, ya que se me acaba la cuota reducida de autónomo (88€) y se elevaría entorno unos 350 - 400€ (no sé muy bien en que tramo, pero aumentaría considerablemente).\n\nEn los dos últimos meses los ingresos de RustSpain han sido básicamente y por muy poco los gastos laborales que tengo, sin incluir vida personal: Alquiler, Gas, Luz, Agua, comida. Los personales he podido cubrirlo con lo que gano vendiendo plugins (donde tengo algo de dinero acumulado afortunadamente), con CobaltMaps (poca cosa de momento), así como lo que se ingresa cada dos meses con Twitch, que ya te adelanto que es ridículo pero oye algo es algo y sobre todo, con la ayuda de mi novia.\n\nDicho esto, para Diciembre, se han ajustado algunas cosas, como cancelar un server dedicado (265€ menos), reducir el plan de Codex (que uso para trabajar, 100€ menos aprox) y cancelar algunas IP para ajustar aún más las cosas.\n\nSin embargo esta es la realidad, estamos a día 1 y esto es lo que está por venir una vez ajustado todo. Y sinceramente está jodida la cosa. Veremos a ver como avanza Diciembre, que normalmente todos los años junto a Enero suelen ser los mejores meses económicamente hablando, pero tal y como está la situación estoy bastante intranquilo y dándole vueltas a todo.\n\nAhora mismo tengo unos 700€ (De esas cifras, más o menos 388 € es IVA recibido de estos dos últimos meses, así que restemos...). ¿Qué quiero decir con esto? Que tocará retirar dinero de mis plugins (si el mismo que uso para mi vida personal) para ir cubriendo gastos y veamos como avanza el mes en cuanto ventas de salto de cola, porque tal y como están las cosas, si no hay POP, no hay cola, sin cola, no hay ingresos en RustSpain, no tenemos publicidad, ni recibimos dinero por otras vías.\n\nSi alguien le interesa ayudar económicamente anunciando su empresa o algún proyecto suyo podríamos ver como darle cabida. Por supuesto cualquier compra que se haga en la web de la tienda se agradece un montón.\n\nUno de los problemas principales que veo es que si en estos meses tan malos las cuentas no cuadran con 88€ de cuota de autónomo, menos va a cuadrar a partir de Febrero cuando tenga que pagar 350€ o 400€ todos los meses...\n\nAhora llegado hasta aquí, quiero preguntarte:\n¿Qué harías tú? ¿Te hacías una idea de lo que cuesta hacer funcionar una comunidad? ¿Crees que con el nuevo servidor Vanilla Mensual que vamos abrir ayudará en algo?\n\nYo no quiero tirar la toalla, después de tantos años de esfuerzo, trabajo, intentando levantar esta comunidad. Pero como me dijo mi compañero, me va a tocar actualizar el currículum y trabajar de lo que sea.\n\nPD: Por cierto de los 3 nodos (servers) que nos queda,  el de Tempest y el de GameServerKing son servidores propios, que quiere decir, que en el momento de cancelarlos tengo que pagar para que lo desmonten y el envío de Londres a España. Por lo que casi que sale mejor intentar pagarlos un mes más que pagar el desmontaje de cada uno.\n\nComparto el desglose de los gastos (laborales) actuales, tras los ajustes realizados.",
+        "post_url": "https://x.com/RustSpain_com/status/2127697461221175713",
+        "action_url": "https://x.com/RustSpain_com/status/2127697461221175713",
+        "completed_at": "07:06:03",
+        "reply_text": null
+      },
+      {
+        "post_id": "2127588804697727188",
+        "author": "Karinios0",
+        "text": "https://t.co/rmBU3ZbvjU HERMOSA JUGADA DE TUNG TUNG SAHUR",
+        "post_url": "https://x.com/Karinios0/status/2127588804697727188",
+        "action_url": "https://x.com/Karinios0/status/2127588804697727188",
+        "completed_at": "07:06:01",
+        "reply_text": null
+      },
+      {
+        "post_id": "2127547314621272451",
+        "author": "nazegamingtv",
+        "text": "EXTENSIBLE DIARIO Y ROB RUN POR PRIMERA VEZ!!! DIRECTO LEGENDARIO https://t.co/Z0lu8DX092",
+        "post_url": "https://x.com/nazegamingtv/status/2127547314621272451",
+        "action_url": "https://x.com/nazegamingtv/status/2127547314621272451",
+        "completed_at": "07:06:02",
+        "reply_text": null
+      }
+    ],
+    "reply": [
+      {
+        "post_id": "2127697461221175713",
+        "author": "RustSpain_com",
+        "text": "Soy ninco90, uno de los propietarios de RustSpain. Quiero ser claro: Los números no salen.\n\nAunque nadie me lo haya pedido y a sabiendas de que este tipo de tema suele ser tabú o al menos interno.\n\nMi mayor preocupación hasta Septiembre era ver que pasaba en Febrero de 2027 con RustSpain, ya que se me acaba la cuota reducida de autónomo (88€) y se elevaría entorno unos 350 - 400€ (no sé muy bien en que tramo, pero aumentaría considerablemente).\n\nEn los dos últimos meses los ingresos de RustSpain han sido básicamente y por muy poco los gastos laborales que tengo, sin incluir vida personal: Alquiler, Gas, Luz, Agua, comida. Los personales he podido cubrirlo con lo que gano vendiendo plugins (donde tengo algo de dinero acumulado afortunadamente), con CobaltMaps (poca cosa de momento), así como lo que se ingresa cada dos meses con Twitch, que ya te adelanto que es ridículo pero oye algo es algo y sobre todo, con la ayuda de mi novia.\n\nDicho esto, para Diciembre, se han ajustado algunas cosas, como cancelar un server dedicado (265€ menos), reducir el plan de Codex (que uso para trabajar, 100€ menos aprox) y cancelar algunas IP para ajustar aún más las cosas.\n\nSin embargo esta es la realidad, estamos a día 1 y esto es lo que está por venir una vez ajustado todo. Y sinceramente está jodida la cosa. Veremos a ver como avanza Diciembre, que normalmente todos los años junto a Enero suelen ser los mejores meses económicamente hablando, pero tal y como está la situación estoy bastante intranquilo y dándole vueltas a todo.\n\nAhora mismo tengo unos 700€ (De esas cifras, más o menos 388 € es IVA recibido de estos dos últimos meses, así que restemos...). ¿Qué quiero decir con esto? Que tocará retirar dinero de mis plugins (si el mismo que uso para mi vida personal) para ir cubriendo gastos y veamos como avanza el mes en cuanto ventas de salto de cola, porque tal y como están las cosas, si no hay POP, no hay cola, sin cola, no hay ingresos en RustSpain, no tenemos publicidad, ni recibimos dinero por otras vías.\n\nSi alguien le interesa ayudar económicamente anunciando su empresa o algún proyecto suyo podríamos ver como darle cabida. Por supuesto cualquier compra que se haga en la web de la tienda se agradece un montón.\n\nUno de los problemas principales que veo es que si en estos meses tan malos las cuentas no cuadran con 88€ de cuota de autónomo, menos va a cuadrar a partir de Febrero cuando tenga que pagar 350€ o 400€ todos los meses...\n\nAhora llegado hasta aquí, quiero preguntarte:\n¿Qué harías tú? ¿Te hacías una idea de lo que cuesta hacer funcionar una comunidad? ¿Crees que con el nuevo servidor Vanilla Mensual que vamos abrir ayudará en algo?\n\nYo no quiero tirar la toalla, después de tantos años de esfuerzo, trabajo, intentando levantar esta comunidad. Pero como me dijo mi compañero, me va a tocar actualizar el currículum y trabajar de lo que sea.\n\nPD: Por cierto de los 3 nodos (servers) que nos queda,  el de Tempest y el de GameServerKing son servidores propios, que quiere decir, que en el momento de cancelarlos tengo que pagar para que lo desmonten y el envío de Londres a España. Por lo que casi que sale mejor intentar pagarlos un mes más que pagar el desmontaje de cada uno.\n\nComparto el desglose de los gastos (laborales) actuales, tras los ajustes realizados.",
+        "post_url": "https://x.com/RustSpain_com/status/2127697461221175713",
+        "action_url": "https://x.com/i/status/2127705763351306596",
+        "completed_at": "07:05:59",
+        "reply_text": "Qué bajón leer esto, Ninco. Mantener una comu grande en España con los costos de autónomos y servidores es remar en dulce de leche. Ojalá el mensual nuevo empuje y se acomode un poco el panorama, se nota el laburo que hay atrás de tantos años."
+      }
+    ],
+    "repost": [
+      {
+        "post_id": "2127417317805932595",
+        "author": "playrust",
+        "text": "The Official Rust X @epicdeskshop Collection. 🖥️☢️🖼️\n\nLevel up your setup with these exclusive, limited-edition Rust-themed desk mats. Secure yours before they sell out!\n\nhttps://t.co/LOWWWV1D33 https://t.co/IFKRR8Y80M",
+        "post_url": "https://x.com/playrust/status/2127417317805932595",
+        "action_url": "https://x.com/playrust/status/2127417317805932595",
+        "completed_at": "07:06:00",
+        "reply_text": null
+      }
+    ]
+  }
+}
