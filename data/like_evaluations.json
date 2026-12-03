@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-02T14:10:01.124628+00:00",
-  "total": 134,
+  "updated_at": "2026-12-03T06:05:16.717530+00:00",
+  "total": 136,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -939,6 +939,20 @@
       "score": 45,
       "category": "rust",
       "reason": "Es un retweet incompleto que invita a una opinión pero no ofrece contenido directo, contexto ni valor suficiente por sí mismo."
+    },
+    "2128200434087055755": {
+      "post_id": "2128200434087055755",
+      "should_like": true,
+      "score": 80,
+      "category": "rust",
+      "reason": "La publicación aporta información relevante y útil para la comunidad de Rust al anunciar la votación de mapas para el próximo Full Wipe."
+    },
+    "2128292863343513852": {
+      "post_id": "2128292863343513852",
+      "should_like": false,
+      "score": 50,
+      "category": "other",
+      "reason": "El contenido es demasiado críptico y personal, sin aportar suficiente valor genuino ni oportunidades claras de interacción general."
     }
   }
 }

@@ -11,7 +11,7 @@
     "replies": 76,
     "reposts": 123,
     "likes": 1237,
-    "views": 383553,
+    "views": 383758,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -31,7 +31,7 @@
     "replies": 5,
     "reposts": 8,
     "likes": 119,
-    "views": 23930,
+    "views": 23940,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -107,7 +107,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 4,
-    "views": 2062,
+    "views": 2075,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -127,7 +127,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 7,
-    "views": 1691,
+    "views": 1704,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -145,7 +145,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 4,
-    "views": 1669,
+    "views": 1679,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -166,7 +166,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 1,
-    "views": 1349,
+    "views": 1359,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -186,7 +186,25 @@
     "replies": 2,
     "reposts": 2,
     "likes": 15,
-    "views": 4661,
+    "views": 4687,
+    "monitored_by": [
+      {
+        "account_id": "779120759000137728",
+        "account_type": "server"
+      }
+    ]
+  },
+  {
+    "id": "2128200434087055755",
+    "author_id": "779120759000137728",
+    "text": "RT @RustSpain_com: 🗺️Todos los mapas ahora en votación para el Full Wipe de este Jueves con la Update. ¡Entra y vota antes que cerremos las…",
+    "url": "https://x.com/RustSpain_com/status/2128200434087055755",
+    "expanded_urls": [],
+    "created_at": "2026-12-02T18:51:38.000Z",
+    "replies": 0,
+    "reposts": 4,
+    "likes": 0,
+    "views": 0,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -205,9 +223,9 @@
     ],
     "created_at": "2026-12-02T07:04:32.000Z",
     "replies": 1,
-    "reposts": 3,
-    "likes": 4,
-    "views": 735,
+    "reposts": 4,
+    "likes": 5,
+    "views": 1018,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -223,7 +241,7 @@
     "expanded_urls": [],
     "created_at": "2026-12-02T04:42:09.000Z",
     "replies": 0,
-    "reposts": 14,
+    "reposts": 16,
     "likes": 0,
     "views": 12,
     "monitored_by": [
@@ -252,24 +270,6 @@
     ]
   },
   {
-    "id": "2127697461221175713",
-    "author_id": "779120759000137728",
-    "text": "Soy ninco90, uno de los propietarios de RustSpain. Quiero ser claro: Los números no salen.\n\nAunque nadie me lo haya pedido y a sabiendas de que este tipo de tema suele ser tabú o al menos interno.\n\nMi mayor preocupación hasta Septiembre era ver que pasaba en Febrero de 2027 con RustSpain, ya que se me acaba la cuota reducida de autónomo (88€) y se elevaría entorno unos 350 - 400€ (no sé muy bien en que tramo, pero aumentaría considerablemente).\n\nEn los dos últimos meses los ingresos de RustSpain han sido básicamente y por muy poco los gastos laborales que tengo, sin incluir vida personal: Alquiler, Gas, Luz, Agua, comida. Los personales he podido cubrirlo con lo que gano vendiendo plugins (donde tengo algo de dinero acumulado afortunadamente), con CobaltMaps (poca cosa de momento), así como lo que se ingresa cada dos meses con Twitch, que ya te adelanto que es ridículo pero oye algo es algo y sobre todo, con la ayuda de mi novia.\n\nDicho esto, para Diciembre, se han ajustado algunas cosas, como cancelar un server dedicado (265€ menos), reducir el plan de Codex (que uso para trabajar, 100€ menos aprox) y cancelar algunas IP para ajustar aún más las cosas.\n\nSin embargo esta es la realidad, estamos a día 1 y esto es lo que está por venir una vez ajustado todo. Y sinceramente está jodida la cosa. Veremos a ver como avanza Diciembre, que normalmente todos los años junto a Enero suelen ser los mejores meses económicamente hablando, pero tal y como está la situación estoy bastante intranquilo y dándole vueltas a todo.\n\nAhora mismo tengo unos 700€ (De esas cifras, más o menos 388 € es IVA recibido de estos dos últimos meses, así que restemos...). ¿Qué quiero decir con esto? Que tocará retirar dinero de mis plugins (si el mismo que uso para mi vida personal) para ir cubriendo gastos y veamos como avanza el mes en cuanto ventas de salto de cola, porque tal y como están las cosas, si no hay POP, no hay cola, sin cola, no hay ingresos en RustSpain, no tenemos publicidad, ni recibimos dinero por otras vías.\n\nSi alguien le interesa ayudar económicamente anunciando su empresa o algún proyecto suyo podríamos ver como darle cabida. Por supuesto cualquier compra que se haga en la web de la tienda se agradece un montón.\n\nUno de los problemas principales que veo es que si en estos meses tan malos las cuentas no cuadran con 88€ de cuota de autónomo, menos va a cuadrar a partir de Febrero cuando tenga que pagar 350€ o 400€ todos los meses...\n\nAhora llegado hasta aquí, quiero preguntarte:\n¿Qué harías tú? ¿Te hacías una idea de lo que cuesta hacer funcionar una comunidad? ¿Crees que con el nuevo servidor Vanilla Mensual que vamos abrir ayudará en algo?\n\nYo no quiero tirar la toalla, después de tantos años de esfuerzo, trabajo, intentando levantar esta comunidad. Pero como me dijo mi compañero, me va a tocar actualizar el currículum y trabajar de lo que sea.\n\nPD: Por cierto de los 3 nodos (servers) que nos queda,  el de Tempest y el de GameServerKing son servidores propios, que quiere decir, que en el momento de cancelarlos tengo que pagar para que lo desmonten y el envío de Londres a España. Por lo que casi que sale mejor intentar pagarlos un mes más que pagar el desmontaje de cada uno.\n\nComparto el desglose de los gastos (laborales) actuales, tras los ajustes realizados.",
-    "url": "https://x.com/RustSpain_com/status/2127697461221175713",
-    "expanded_urls": [],
-    "created_at": "2026-12-01T09:33:00.000Z",
-    "replies": 66,
-    "reposts": 21,
-    "likes": 204,
-    "views": 115072,
-    "monitored_by": [
-      {
-        "account_id": "779120759000137728",
-        "account_type": "server"
-      }
-    ]
-  },
-  {
     "id": "2127779708225892723",
     "author_id": "1542707718",
     "text": "The 'Skin Deep' update goes live Thursday at 19:00 GMT / 14:00 EST! ✒️☢️🙋‍♂️\n\nThis month's patch features:\n- Tattooing\n- Updated rain wetness\n- Tech Tree reshuffle\n- Optimisations and much more! https://t.co/AFjw7LdzJE",
@@ -278,10 +278,10 @@
       "https://twitter.com/playrust/status/2127779708225892723"
     ],
     "created_at": "2026-12-01T14:59:49.000Z",
-    "replies": 59,
-    "reposts": 14,
-    "likes": 365,
-    "views": 48820,
+    "replies": 64,
+    "reposts": 16,
+    "likes": 395,
+    "views": 55441,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -302,7 +302,7 @@
     "replies": 9,
     "reposts": 6,
     "likes": 105,
-    "views": 17737,
+    "views": 18478,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -322,7 +322,7 @@
     "replies": 12,
     "reposts": 7,
     "likes": 114,
-    "views": 18247,
+    "views": 18632,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -339,10 +339,10 @@
       "https://rust.facepunch.com/staging"
     ],
     "created_at": "2026-11-26T15:00:19.000Z",
-    "replies": 125,
+    "replies": 126,
     "reposts": 17,
     "likes": 364,
-    "views": 97866,
+    "views": 98495,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -360,7 +360,7 @@
     "replies": 2,
     "reposts": 6,
     "likes": 64,
-    "views": 14424,
+    "views": 14583,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -378,7 +378,7 @@
     "replies": 18,
     "reposts": 0,
     "likes": 36,
-    "views": 5493,
+    "views": 5525,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -398,7 +398,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 5,
-    "views": 656,
+    "views": 667,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -438,7 +438,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 17,
-    "views": 630,
+    "views": 637,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -459,10 +459,30 @@
     "replies": 1,
     "reposts": 1,
     "likes": 25,
-    "views": 990,
+    "views": 995,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
+        "account_type": "streamer"
+      }
+    ]
+  },
+  {
+    "id": "2128292863343513852",
+    "author_id": "3085086228",
+    "text": "Algo hiciste en mi wacho @kidknak ❤️‍🩹 https://t.co/BXYVuexjtK",
+    "url": "https://x.com/Karinios0/status/2128292863343513852",
+    "expanded_urls": [
+      "https://twitter.com/Karinios0/status/2128292863343513852"
+    ],
+    "created_at": "2026-12-03T00:58:55.000Z",
+    "replies": 0,
+    "reposts": 0,
+    "likes": 0,
+    "views": 57,
+    "monitored_by": [
+      {
+        "account_id": "3085086228",
         "account_type": "streamer"
       }
     ]
@@ -497,7 +517,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 3,
-    "views": 440,
+    "views": 449,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -515,7 +535,7 @@
     "replies": 4,
     "reposts": 2,
     "likes": 38,
-    "views": 11983,
+    "views": 12064,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -531,25 +551,7 @@
     "expanded_urls": [],
     "created_at": "2026-12-01T02:14:07.000Z",
     "replies": 0,
-    "reposts": 72,
-    "likes": 0,
-    "views": 0,
-    "monitored_by": [
-      {
-        "account_id": "3085086228",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
-    "id": "2127476262474035595",
-    "author_id": "3085086228",
-    "text": "RT @_M2cG: Rob Run vibes del antiguo Rust cuando la gente no cuidaba vacas y salia a matarse hasta quedarse sin armas, le faltan cosas toda…",
-    "url": "https://x.com/Karinios0/status/2127476262474035595",
-    "expanded_urls": [],
-    "created_at": "2026-11-30T18:54:02.000Z",
-    "replies": 0,
-    "reposts": 5,
+    "reposts": 73,
     "likes": 0,
     "views": 0,
     "monitored_by": [
@@ -571,7 +573,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 23,
-    "views": 2106,
+    "views": 2133,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -591,7 +593,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 22,
-    "views": 1630,
+    "views": 1648,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -611,7 +613,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 18,
-    "views": 1819,
+    "views": 1832,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -631,7 +633,7 @@
     "replies": 1,
     "reposts": 2,
     "likes": 30,
-    "views": 2047,
+    "views": 2057,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -651,7 +653,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 36,
-    "views": 1932,
+    "views": 1938,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -665,13 +667,14 @@
     "text": "CUMPLI MI SUEÑO, 100.000 GRACIAS &lt;3\nhttps://t.co/Di3LuRkayf https://t.co/N9ISUbfiOJ",
     "url": "https://x.com/nazegamingtv/status/2089795544361124249",
     "expanded_urls": [
+      "https://www.youtube.com/watch?v=3vhPLtW0-tU",
       "https://twitter.com/nazegamingtv/status/2089795544361124249"
     ],
     "created_at": "2026-08-18T19:24:18.000Z",
     "replies": 15,
     "reposts": 7,
     "likes": 106,
-    "views": 2571,
+    "views": 2581,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -691,7 +694,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 1,
-    "views": 225,
+    "views": 249,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -710,8 +713,8 @@
     "created_at": "2026-12-01T23:49:10.000Z",
     "replies": 3,
     "reposts": 0,
-    "likes": 133,
-    "views": 2425,
+    "likes": 153,
+    "views": 3135,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -730,8 +733,8 @@
     "created_at": "2026-12-01T13:07:02.000Z",
     "replies": 0,
     "reposts": 0,
-    "likes": 2,
-    "views": 297,
+    "likes": 3,
+    "views": 311,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -751,7 +754,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 9,
-    "views": 341,
+    "views": 349,
     "monitored_by": [
       {
         "account_id": "792712514429673472",

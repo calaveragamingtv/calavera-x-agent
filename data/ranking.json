@@ -1,7 +1,7 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-02T18:14:14.415073+00:00",
-  "model": null,
+  "analyzed_at": "2026-12-03T06:05:15.612261+00:00",
+  "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
     {
@@ -37,14 +37,6 @@
       "reason": "Retweet de la cuenta de RustSpain anunciando la misma actualización oficial de PlayRust, ideal para amplificar información local de servidores en español."
     },
     {
-      "post_id": "2127697461221175713",
-      "score": 90,
-      "category": "community",
-      "priority": "high",
-      "recommended_action": "reply",
-      "reason": "Publicación muy importante sobre la realidad económica y los desafíos de mantener una de las comunidades de Rust más grandes de habla hispana (RustSpain). Ofrece una gran oportunidad para un creador de contenido de Rust para debatir, aportar apoyo o dar su perspectiva sobre el estado de los servidores en la comunidad hispanohablante."
-    },
-    {
       "post_id": "2125674865952706858",
       "score": 90,
       "category": "event",
@@ -59,6 +51,14 @@
       "priority": "high",
       "recommended_action": "ignore",
       "reason": "Enlace directo al Devblog de Rustafied. Información crucial pero poco propicia para un debate directo en este tweet específico."
+    },
+    {
+      "post_id": "2128200434087055755",
+      "score": 85,
+      "category": "community",
+      "priority": "high",
+      "recommended_action": "repost",
+      "reason": "Es un post de RustSpain_com sobre la votación de mapas para el Full Wipe de este jueves con la actualización. Es de alta relevancia para la comunidad hispanohablante de Rust y aporta información muy útil para los jugadores."
     },
     {
       "post_id": "2128022489804480659",
@@ -205,14 +205,6 @@
       "reason": "Retweet genérico sin contexto claro en el texto."
     },
     {
-      "post_id": "2127476262474035595",
-      "score": 25,
-      "category": "gameplay",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Menciona 'Rust' vagamente solo como comparación nostálgica para hablar de otro proyecto, con bajo impacto para el enfoque del canal."
-    },
-    {
       "post_id": "2125620385370837109",
       "score": 25,
       "category": "creator",
@@ -291,6 +283,14 @@
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "La publicación es un RT sobre merchandising de gorras de otro creador (deowasd) sin relación alguna con el juego Rust ni con contenido de gaming."
+    },
+    {
+      "post_id": "2128292863343513852",
+      "score": 10,
+      "category": "other",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "La publicación no menciona explícitamente contenido de Rust ni aporta información relevante para el nicho del creador, por lo que recibe una puntuación baja."
     },
     {
       "post_id": "2123133376588841322",
