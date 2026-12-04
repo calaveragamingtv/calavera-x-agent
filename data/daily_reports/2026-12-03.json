@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-03",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "totals": {
+    "like": 1,
+    "reply": 0,
+    "repost": 1,
+    "analyzed": 9,
+    "failed": 0,
+    "drafted": 5,
+    "interactions": 2
+  },
+  "actions": {
+    "like": [
+      {
+        "post_id": "2127930602745667817",
+        "author": "nazegamingtv",
+        "text": "LLEGANDO A 100 RUNS EN ROB RUN!!! ENTRA FACHA! https://t.co/Z0lu8DX092",
+        "post_url": "https://x.com/nazegamingtv/status/2127930602745667817",
+        "action_url": "https://x.com/nazegamingtv/status/2127930602745667817",
+        "completed_at": "03:05:18",
+        "reply_text": null
+      }
+    ],
+    "reply": [],
+    "repost": [
+      {
+        "post_id": "2128200434087055755",
+        "author": "RustSpain_com",
+        "text": "RT @RustSpain_com: 🗺️Todos los mapas ahora en votación para el Full Wipe de este Jueves con la Update. ¡Entra y vota antes que cerremos las…",
+        "post_url": "https://x.com/RustSpain_com/status/2128200434087055755",
+        "action_url": "https://x.com/RustSpain_com/status/2128200434087055755",
+        "completed_at": "03:05:17",
+        "reply_text": null
+      }
+    ]
+  }
+}
