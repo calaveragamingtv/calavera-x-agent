@@ -63,7 +63,7 @@
         }
       },
       "likes": 1239,
-      "views": 384126,
+      "views": 384205,
       "replies": 76,
       "reposts": 123
     },
@@ -134,7 +134,7 @@
         }
       },
       "likes": 119,
-      "views": 23959,
+      "views": 23965,
       "replies": 5,
       "reposts": 8
     },
@@ -4545,7 +4545,7 @@
         }
       },
       "likes": 36,
-      "views": 1955,
+      "views": 1957,
       "replies": 0,
       "reposts": 2
     },
@@ -5376,7 +5376,7 @@
         }
       },
       "likes": 30,
-      "views": 2082,
+      "views": 2085,
       "replies": 1,
       "reposts": 2
     },
@@ -5777,7 +5777,7 @@
         }
       },
       "likes": 18,
-      "views": 1879,
+      "views": 1888,
       "replies": 0,
       "reposts": 0
     },
@@ -6580,7 +6580,7 @@
         }
       },
       "likes": 22,
-      "views": 1713,
+      "views": 1724,
       "replies": 0,
       "reposts": 1
     },
@@ -6982,7 +6982,7 @@
         }
       },
       "likes": 23,
-      "views": 2212,
+      "views": 2227,
       "replies": 0,
       "reposts": 2
     },
@@ -7112,7 +7112,7 @@
         }
       },
       "likes": 364,
-      "views": 99871,
+      "views": 100079,
       "replies": 132,
       "reposts": 17
     },
@@ -7510,7 +7510,7 @@
         }
       },
       "likes": 113,
-      "views": 19484,
+      "views": 19620,
       "replies": 12,
       "reposts": 7
     },
@@ -7702,7 +7702,7 @@
         }
       },
       "likes": 36,
-      "views": 5592,
+      "views": 5605,
       "replies": 18,
       "reposts": 0
     },
@@ -7845,8 +7845,8 @@
           }
         }
       },
-      "likes": 105,
-      "views": 19909,
+      "likes": 106,
+      "views": 20113,
       "replies": 9,
       "reposts": 6
     },
@@ -7972,7 +7972,7 @@
         }
       },
       "likes": 38,
-      "views": 12133,
+      "views": 12154,
       "replies": 4,
       "reposts": 2
     },
@@ -8489,8 +8489,8 @@
           }
         }
       },
-      "likes": 424,
-      "views": 61932,
+      "likes": 425,
+      "views": 62369,
       "replies": 75,
       "reposts": 17
     },
@@ -8621,7 +8621,7 @@
         }
       },
       "likes": 2,
-      "views": 279,
+      "views": 287,
       "replies": 0,
       "reposts": 0
     },
@@ -8683,7 +8683,7 @@
         }
       },
       "likes": 180,
-      "views": 3647,
+      "views": 3657,
       "replies": 3,
       "reposts": 0
     },
@@ -8813,7 +8813,7 @@
         }
       },
       "likes": 0,
-      "views": 100,
+      "views": 102,
       "replies": 0,
       "reposts": 0
     },
@@ -8881,7 +8881,7 @@
         }
       },
       "likes": 2,
-      "views": 1280,
+      "views": 1381,
       "replies": 0,
       "reposts": 0
     },
@@ -8947,8 +8947,8 @@
           }
         }
       },
-      "likes": 33,
-      "views": 7139,
+      "likes": 34,
+      "views": 7445,
       "replies": 0,
       "reposts": 1
     },
@@ -9083,7 +9083,7 @@
         }
       },
       "likes": 3,
-      "views": 467,
+      "views": 488,
       "replies": 0,
       "reposts": 1
     },
@@ -9143,7 +9143,7 @@
         }
       },
       "likes": 16,
-      "views": 1078,
+      "views": 1113,
       "replies": 1,
       "reposts": 2
     },
@@ -9265,7 +9265,7 @@
         }
       },
       "likes": 2,
-      "views": 180,
+      "views": 195,
       "replies": 0,
       "reposts": 0
     },
@@ -9325,7 +9325,7 @@
         }
       },
       "likes": 5,
-      "views": 1643,
+      "views": 1811,
       "replies": 0,
       "reposts": 0
     },
@@ -9384,8 +9384,8 @@
           "payload": null
         }
       },
-      "likes": 4,
-      "views": 1781,
+      "likes": 5,
+      "views": 1921,
       "replies": 0,
       "reposts": 0
     },
@@ -9445,7 +9445,7 @@
         }
       },
       "likes": 5,
-      "views": 463,
+      "views": 523,
       "replies": 1,
       "reposts": 2
     },
@@ -9507,7 +9507,7 @@
         }
       },
       "likes": 3,
-      "views": 210,
+      "views": 266,
       "replies": 0,
       "reposts": 0
     },
@@ -9696,7 +9696,7 @@
         }
       },
       "likes": 6,
-      "views": 896,
+      "views": 962,
       "replies": 0,
       "reposts": 1
     },
@@ -9761,9 +9761,9 @@
           }
         }
       },
-      "likes": 113,
-      "views": 22361,
-      "replies": 30,
+      "likes": 129,
+      "views": 25116,
+      "replies": 36,
       "reposts": 14
     },
     "2128604543923654712": {
@@ -9823,9 +9823,9 @@
           "payload": null
         }
       },
-      "likes": 62,
-      "views": 3788,
-      "replies": 3,
+      "likes": 74,
+      "views": 4961,
+      "replies": 6,
       "reposts": 2
     },
     "2128566579939905621": {
@@ -9886,7 +9886,7 @@
         }
       },
       "likes": 4,
-      "views": 263,
+      "views": 284,
       "replies": 1,
       "reposts": 0
     },
@@ -9948,7 +9948,7 @@
         }
       },
       "likes": 2,
-      "views": 90,
+      "views": 95,
       "replies": 0,
       "reposts": 1
     }
