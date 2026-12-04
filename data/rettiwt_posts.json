@@ -10,8 +10,8 @@
     "created_at": "2026-09-23T19:04:01.000Z",
     "replies": 76,
     "reposts": 123,
-    "likes": 1238,
-    "views": 383942,
+    "likes": 1239,
+    "views": 384126,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -31,7 +31,7 @@
     "replies": 5,
     "reposts": 8,
     "likes": 119,
-    "views": 23953,
+    "views": 23959,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -78,6 +78,42 @@
     ]
   },
   {
+    "id": "2128561393993457668",
+    "author_id": "2508236846",
+    "text": "Client update just hit! Have a great wipe all!",
+    "url": "https://x.com/Rustafied/status/2128561393993457668",
+    "expanded_urls": [],
+    "created_at": "2026-12-03T18:45:57.000Z",
+    "replies": 0,
+    "reposts": 0,
+    "likes": 5,
+    "views": 1643,
+    "monitored_by": [
+      {
+        "account_id": "2508236846",
+        "account_type": "server"
+      }
+    ]
+  },
+  {
+    "id": "2128555154915881020",
+    "author_id": "2508236846",
+    "text": "The server update just hit! Client and devblog still pending.",
+    "url": "https://x.com/Rustafied/status/2128555154915881020",
+    "expanded_urls": [],
+    "created_at": "2026-12-03T18:21:10.000Z",
+    "replies": 0,
+    "reposts": 0,
+    "likes": 4,
+    "views": 1781,
+    "monitored_by": [
+      {
+        "account_id": "2508236846",
+        "account_type": "server"
+      }
+    ]
+  },
+  {
     "id": "2128549837696102767",
     "author_id": "2508236846",
     "text": "Our update stream is live! https://t.co/sy7FqY4fD0 https://t.co/gJR1ZsyhD2",
@@ -89,8 +125,8 @@
     "created_at": "2026-12-03T18:00:02.000Z",
     "replies": 0,
     "reposts": 0,
-    "likes": 1,
-    "views": 383,
+    "likes": 2,
+    "views": 1280,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -110,8 +146,8 @@
     "created_at": "2026-12-03T15:40:55.000Z",
     "replies": 0,
     "reposts": 1,
-    "likes": 26,
-    "views": 4834,
+    "likes": 33,
+    "views": 7139,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -140,56 +176,36 @@
     ]
   },
   {
-    "id": "2118414022915555626",
-    "author_id": "2508236846",
-    "text": "Client update just hit! Have a great wipe all!",
-    "url": "https://x.com/Rustafied/status/2118414022915555626",
+    "id": "2128613745794359654",
+    "author_id": "779120759000137728",
+    "text": "Lo habéis pedido siempre, este mes (aunque en un mal momento) lo hemos lanzado...\n\nDale una oportunidad, en la sección de comunidad: RustSpain Vanilla Monthly.\n\nSi eres de los que prefieren que no wipee el server en todo el mes, jugar con tranquilidad y en cualquier momento este es tu sitio.",
+    "url": "https://x.com/RustSpain_com/status/2128613745794359654",
     "expanded_urls": [],
-    "created_at": "2026-11-05T18:43:55.000Z",
+    "created_at": "2026-12-03T22:13:59.000Z",
+    "replies": 1,
+    "reposts": 2,
+    "likes": 5,
+    "views": 463,
+    "monitored_by": [
+      {
+        "account_id": "779120759000137728",
+        "account_type": "server"
+      }
+    ]
+  },
+  {
+    "id": "2128662286587801932",
+    "author_id": "779120759000137728",
+    "text": "El nuevo casino del outpost de nuestro nuevo server Vanilla Montly te espera.\n\n- Edificios exteriores e interiores.\n+ Aprovechamiento de los edificios.\n\n¡Descubre nuestro outpost optimizado! \n\nBusca RustSpain en la lista de servidores de comunidad.🧡 https://t.co/HXRgpqmwed",
+    "url": "https://x.com/RustSpain_com/status/2128662286587801932",
+    "expanded_urls": [
+      "https://twitter.com/RustSpain_com/status/2128662286587801932"
+    ],
+    "created_at": "2026-12-04T01:26:52.000Z",
     "replies": 0,
     "reposts": 0,
-    "likes": 4,
-    "views": 2124,
-    "monitored_by": [
-      {
-        "account_id": "2508236846",
-        "account_type": "server"
-      }
-    ]
-  },
-  {
-    "id": "2118412551943831955",
-    "author_id": "2508236846",
-    "text": "Devblog is out! https://t.co/6Fa9Z58Guj",
-    "url": "https://x.com/Rustafied/status/2118412551943831955",
-    "expanded_urls": [
-      "https://rust.facepunch.com/news/printed_and_polished"
-    ],
-    "created_at": "2026-11-05T18:38:05.000Z",
-    "replies": 0,
-    "reposts": 1,
-    "likes": 7,
-    "views": 1750,
-    "monitored_by": [
-      {
-        "account_id": "2508236846",
-        "account_type": "server"
-      }
-    ]
-  },
-  {
-    "id": "2109216353228083538",
-    "author_id": "779120759000137728",
-    "text": "Nuevo sistema de CLANES en nuestra Web.\n- Recopila Stats de todos los miembros.\n- Gestiona Raids y Defensas con otros clanes\n- Sube tu Base y mucho más!\n\n¡Crea ahora tu CLAN y invita a tus compañeros! https://t.co/2fQ4q44OFa",
-    "url": "https://x.com/RustSpain_com/status/2109216353228083538",
-    "expanded_urls": [
-      "https://twitter.com/RustSpain_com/status/2109216353228083538"
-    ],
-    "created_at": "2026-10-11T09:35:40.000Z",
-    "replies": 2,
-    "reposts": 2,
-    "likes": 15,
-    "views": 4699,
+    "likes": 3,
+    "views": 210,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -198,80 +214,76 @@
     ]
   },
   {
-    "id": "2128528341032423516",
+    "id": "2128583516988285008",
     "author_id": "779120759000137728",
-    "text": "Ya estamos en directo en Twitch y Kick con nuestro PRE-WIPE mensual. Entra que vemos todas las novedades que trae Rust este Diciembre.\n\nhttps://t.co/7uapTNINKx\nhttps://t.co/cTqyq4jJ6U",
-    "url": "https://x.com/RustSpain_com/status/2128528341032423516",
-    "expanded_urls": [
-      "https://www.twitch.tv/rustspain",
-      "https://kick.com/rustspain"
-    ],
-    "created_at": "2026-12-03T16:34:37.000Z",
-    "replies": 0,
-    "reposts": 1,
-    "likes": 2,
-    "views": 284,
-    "monitored_by": [
-      {
-        "account_id": "779120759000137728",
-        "account_type": "server"
-      }
-    ]
-  },
-  {
-    "id": "2128200434087055755",
-    "author_id": "779120759000137728",
-    "text": "RT @RustSpain_com: 🗺️Todos los mapas ahora en votación para el Full Wipe de este Jueves con la Update. ¡Entra y vota antes que cerremos las…",
-    "url": "https://x.com/RustSpain_com/status/2128200434087055755",
+    "text": "RT @playrust: The 'Skin Deep' update is now live! ✒️☢️☔\n\nThis month's update brings celebrations for Rust's 13th birthday, as well as Tatto…",
+    "url": "https://x.com/RustSpain_com/status/2128583516988285008",
     "expanded_urls": [],
-    "created_at": "2026-12-02T18:51:38.000Z",
+    "created_at": "2026-12-03T20:13:52.000Z",
     "replies": 0,
-    "reposts": 5,
-    "likes": 0,
-    "views": 0,
-    "monitored_by": [
-      {
-        "account_id": "779120759000137728",
-        "account_type": "server"
-      }
-    ]
-  },
-  {
-    "id": "2128022489804480659",
-    "author_id": "779120759000137728",
-    "text": "🗺️Todos los mapas ahora en votación para el Full Wipe de este Jueves con la Update. ¡Entra y vota antes que cerremos las votaciones! https://t.co/IgXeXkpb4d\n\nSe ha reducido el tamaño de los mapas en:\nVanilla Main y Mondays: 4000 -> 3800\nVanilla Trio Mondays: 3800 -> 3600\n\nTambién estrenaremos nuevo servidor, lo encontrarás en la sección de comunidad:\n- RustSpain Vanilla Monthly (3800), adaptaremos el tamaño del mapa el próximo mes según el POP.\n\nMás info: https://t.co/H04EVz2Ul9",
-    "url": "https://x.com/RustSpain_com/status/2128022489804480659",
-    "expanded_urls": [
-      "https://rustspain.com/vote",
-      "https://rustspain.com/servers/monthly"
-    ],
-    "created_at": "2026-12-02T07:04:32.000Z",
-    "replies": 1,
-    "reposts": 5,
-    "likes": 6,
-    "views": 1094,
-    "monitored_by": [
-      {
-        "account_id": "779120759000137728",
-        "account_type": "server"
-      }
-    ]
-  },
-  {
-    "id": "2127986655965409631",
-    "author_id": "779120759000137728",
-    "text": "RT @playrust: The 'Skin Deep' update goes live Thursday at 19:00 GMT / 14:00 EST! ✒️☢️🙋‍♂️\n\nThis month's patch features:\n- Tattooing\n- Upda…",
-    "url": "https://x.com/RustSpain_com/status/2127986655965409631",
-    "expanded_urls": [],
-    "created_at": "2026-12-02T04:42:09.000Z",
-    "replies": 0,
-    "reposts": 17,
+    "reposts": 14,
     "likes": 0,
     "views": 13,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
         "account_type": "server"
+      }
+    ]
+  },
+  {
+    "id": "2128583486759907743",
+    "author_id": "779120759000137728",
+    "text": "RT @TheNotoriousRIN: I love Rust",
+    "url": "https://x.com/RustSpain_com/status/2128583486759907743",
+    "expanded_urls": [],
+    "created_at": "2026-12-03T20:13:45.000Z",
+    "replies": 0,
+    "reposts": 4,
+    "likes": 0,
+    "views": 18,
+    "monitored_by": [
+      {
+        "account_id": "779120759000137728",
+        "account_type": "server"
+      }
+    ]
+  },
+  {
+    "id": "2128565452624261348",
+    "author_id": "779120759000137728",
+    "text": "SERVIDORES WIPEADOS Y ONLINE EN RUSTSPAIN\nEl wipe ha finalizado y los siguientes servidores ya están disponibles:\n- Vanilla Main\n- Vanilla Solo Only\n- Modded x5\n- Vanilla Mondays\n- Vanilla Trio Mondays\n- Vanilla Monthly (Nuevo) \n\nFull Wipe (Blueprints + Mapa)",
+    "url": "https://x.com/RustSpain_com/status/2128565452624261348",
+    "expanded_urls": [],
+    "created_at": "2026-12-03T19:02:05.000Z",
+    "replies": 0,
+    "reposts": 1,
+    "likes": 6,
+    "views": 896,
+    "monitored_by": [
+      {
+        "account_id": "779120759000137728",
+        "account_type": "server"
+      }
+    ]
+  },
+  {
+    "id": "2128557455483248976",
+    "author_id": "1542707718",
+    "text": "The 'Skin Deep' update is now live! ✒️☢️☔\n\nThis month's update brings celebrations for Rust's 13th birthday, as well as Tattoos, Improved Rain, a Tech Tree Reshuffle, Rust Premium, Twitch Rivals, plus many bug fixes, optimisations, quality of life improvements, and more news!\n\nRead more on our DevBlog: https://t.co/Zn1yjygrvr",
+    "url": "https://x.com/playrust/status/2128557455483248976",
+    "expanded_urls": [
+      "https://rust.facepunch.com/news/skin-deep"
+    ],
+    "created_at": "2026-12-03T18:30:18.000Z",
+    "replies": 30,
+    "reposts": 14,
+    "likes": 113,
+    "views": 22361,
+    "monitored_by": [
+      {
+        "account_id": "1542707718",
+        "account_type": "official"
       }
     ]
   },
@@ -284,10 +296,10 @@
       "https://twitter.com/playrust/status/2127779708225892723"
     ],
     "created_at": "2026-12-01T14:59:49.000Z",
-    "replies": 72,
+    "replies": 75,
     "reposts": 17,
-    "likes": 418,
-    "views": 60245,
+    "likes": 424,
+    "views": 61932,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -308,7 +320,7 @@
     "replies": 9,
     "reposts": 6,
     "likes": 105,
-    "views": 19175,
+    "views": 19909,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -327,8 +339,8 @@
     "created_at": "2026-11-28T15:00:06.000Z",
     "replies": 12,
     "reposts": 7,
-    "likes": 114,
-    "views": 19045,
+    "likes": 113,
+    "views": 19484,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -345,10 +357,10 @@
       "https://rust.facepunch.com/staging"
     ],
     "created_at": "2026-11-26T15:00:19.000Z",
-    "replies": 125,
+    "replies": 132,
     "reposts": 17,
     "likes": 364,
-    "views": 99131,
+    "views": 99871,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -357,20 +369,42 @@
     ]
   },
   {
-    "id": "2125674865952706858",
-    "author_id": "1542707718",
-    "text": "📣 ​Put down the rock and pick up a ballot. @Keeno_Rust is running a community awards vote - head over and show some love to your favorite Rust creators and moments from this year! 🗳",
-    "url": "https://x.com/playrust/status/2125674865952706858",
-    "expanded_urls": [],
-    "created_at": "2026-11-25T19:35:55.000Z",
-    "replies": 2,
-    "reposts": 6,
-    "likes": 64,
-    "views": 14749,
+    "id": "2128604543923654712",
+    "author_id": "1262844103814983688",
+    "text": "Rust NEVER dies https://t.co/XqjBIymcPj",
+    "url": "https://x.com/deowasd/status/2128604543923654712",
+    "expanded_urls": [
+      "https://twitter.com/deowasd/status/2128604543923654712"
+    ],
+    "created_at": "2026-12-03T21:37:25.000Z",
+    "replies": 3,
+    "reposts": 2,
+    "likes": 62,
+    "views": 3788,
     "monitored_by": [
       {
-        "account_id": "1542707718",
-        "account_type": "official"
+        "account_id": "1262844103814983688",
+        "account_type": "streamer"
+      }
+    ]
+  },
+  {
+    "id": "2128566579939905621",
+    "author_id": "1262844103814983688",
+    "text": "SALVANDO EL RUST EN VIVO https://t.co/pcHbgAf3WU JUEGO BIEN DE GUAPO, LLORONES AL ROBRUN PORFA",
+    "url": "https://x.com/deowasd/status/2128566579939905621",
+    "expanded_urls": [
+      "https://kick.com/DEOWASD"
+    ],
+    "created_at": "2026-12-03T19:06:34.000Z",
+    "replies": 1,
+    "reposts": 0,
+    "likes": 4,
+    "views": 263,
+    "monitored_by": [
+      {
+        "account_id": "1262844103814983688",
+        "account_type": "streamer"
       }
     ]
   },
@@ -386,7 +420,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 3,
-    "views": 294,
+    "views": 467,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -401,10 +435,10 @@
     "url": "https://x.com/deowasd/status/2128378793811149006",
     "expanded_urls": [],
     "created_at": "2026-12-03T06:40:22.000Z",
-    "replies": 0,
-    "reposts": 1,
-    "likes": 10,
-    "views": 483,
+    "replies": 1,
+    "reposts": 2,
+    "likes": 16,
+    "views": 1078,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -422,47 +456,7 @@
     "replies": 18,
     "reposts": 0,
     "likes": 36,
-    "views": 5564,
-    "monitored_by": [
-      {
-        "account_id": "1262844103814983688",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
-    "id": "2127215102239580299",
-    "author_id": "1262844103814983688",
-    "text": "Fin de GTA6, esperamos el online. https://t.co/uCjjO5E9D1",
-    "url": "https://x.com/deowasd/status/2127215102239580299",
-    "expanded_urls": [
-      "https://twitter.com/deowasd/status/2127215102239580299"
-    ],
-    "created_at": "2026-11-30T01:36:16.000Z",
-    "replies": 1,
-    "reposts": 0,
-    "likes": 5,
-    "views": 685,
-    "monitored_by": [
-      {
-        "account_id": "1262844103814983688",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
-    "id": "2126594837483016321",
-    "author_id": "1262844103814983688",
-    "text": "RT @deowasd: LLEGARON las gorras 2da edicion, WASD mas grande y color VERDE. Quedaron sacadas https://t.co/dhanRPuDkZ https://t.co/4tOF2JVm…",
-    "url": "https://x.com/deowasd/status/2126594837483016321",
-    "expanded_urls": [
-      "https://www.mercadolibre.com.ar/gorra-wasd-gaming-2da-edicion-original--pad-de-regalo/up/MLAU5963199402"
-    ],
-    "created_at": "2026-11-28T08:31:34.000Z",
-    "replies": 0,
-    "reposts": 1,
-    "likes": 0,
-    "views": 0,
+    "views": 5592,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -478,7 +472,7 @@
     "expanded_urls": [],
     "created_at": "2026-12-03T14:23:36.000Z",
     "replies": 0,
-    "reposts": 1,
+    "reposts": 2,
     "likes": 0,
     "views": 0,
     "monitored_by": [
@@ -500,7 +494,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 0,
-    "views": 80,
+    "views": 100,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -538,7 +532,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 3,
-    "views": 449,
+    "views": 451,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -556,7 +550,7 @@
     "replies": 4,
     "reposts": 2,
     "likes": 38,
-    "views": 12097,
+    "views": 12133,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -576,7 +570,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 23,
-    "views": 2171,
+    "views": 2212,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -596,7 +590,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 22,
-    "views": 1676,
+    "views": 1713,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -616,7 +610,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 18,
-    "views": 1853,
+    "views": 1879,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -636,7 +630,7 @@
     "replies": 1,
     "reposts": 2,
     "likes": 30,
-    "views": 2066,
+    "views": 2082,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -656,10 +650,30 @@
     "replies": 0,
     "reposts": 2,
     "likes": 36,
-    "views": 1942,
+    "views": 1955,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
+        "account_type": "streamer"
+      }
+    ]
+  },
+  {
+    "id": "2128562548320735430",
+    "author_id": "792712514429673472",
+    "text": "DIRECTO LEGENDARIO JUGANDO RUST SOLO CON NUEVA UPDATE, NO TE LO PIERDAS!!! https://t.co/Z0lu8DXxYA",
+    "url": "https://x.com/nazegamingtv/status/2128562548320735430",
+    "expanded_urls": [
+      "https://kick.com/naze"
+    ],
+    "created_at": "2026-12-03T18:50:32.000Z",
+    "replies": 0,
+    "reposts": 1,
+    "likes": 2,
+    "views": 90,
+    "monitored_by": [
+      {
+        "account_id": "792712514429673472",
         "account_type": "streamer"
       }
     ]
@@ -676,7 +690,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 2,
-    "views": 77,
+    "views": 180,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -696,7 +710,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 2,
-    "views": 263,
+    "views": 279,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -715,8 +729,8 @@
     "created_at": "2026-12-01T23:49:10.000Z",
     "replies": 3,
     "reposts": 0,
-    "likes": 168,
-    "views": 3472,
+    "likes": 180,
+    "views": 3647,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -736,27 +750,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 3,
-    "views": 320,
-    "monitored_by": [
-      {
-        "account_id": "792712514429673472",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
-    "id": "2127547314621272451",
-    "author_id": "792712514429673472",
-    "text": "EXTENSIBLE DIARIO Y ROB RUN POR PRIMERA VEZ!!! DIRECTO LEGENDARIO https://t.co/Z0lu8DX092",
-    "url": "https://x.com/nazegamingtv/status/2127547314621272451",
-    "expanded_urls": [
-      "https://kick.com/naze"
-    ],
-    "created_at": "2026-11-30T23:36:22.000Z",
-    "replies": 0,
-    "reposts": 0,
-    "likes": 9,
-    "views": 354,
+    "views": 325,
     "monitored_by": [
       {
         "account_id": "792712514429673472",

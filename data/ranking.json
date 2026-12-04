@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-03T18:18:08.721452+00:00",
+  "analyzed_at": "2026-12-04T10:15:03.603339+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
@@ -11,6 +11,14 @@
       "priority": "high",
       "recommended_action": "repost",
       "reason": "Publicación directa de Rustafied anunciando la llegada de la actualización mensual. Es información crucial y de máxima actualidad para la comunidad de Rust."
+    },
+    {
+      "post_id": "2128557455483248976",
+      "score": 95,
+      "category": "official_news",
+      "priority": "high",
+      "recommended_action": "repost",
+      "reason": "Es la publicación oficial del lanzamiento de la actualización mensual 'Skin Deep' y el 13° aniversario de Rust. Contiene información crítica sobre nuevas mecánicas que todo creador de contenido de Rust debe difundir."
     },
     {
       "post_id": "2127779708225892723",
@@ -45,52 +53,12 @@
       "reason": "Rustafied transmitiendo en vivo el stream de la actualización. Excelente oportunidad para interactuar y comentar sobre las novedades del parche."
     },
     {
-      "post_id": "2127986655965409631",
-      "score": 90,
-      "category": "update",
-      "priority": "high",
-      "recommended_action": "repost",
-      "reason": "Retweet de la cuenta de RustSpain anunciando la misma actualización oficial de PlayRust, ideal para amplificar información local de servidores en español."
-    },
-    {
-      "post_id": "2125674865952706858",
-      "score": 90,
-      "category": "event",
-      "priority": "high",
-      "recommended_action": "repost",
-      "reason": "Es una publicación oficial de Facepunch anunciando los premios de la comunidad organizados por Keeno_Rust, lo cual es muy relevante para creadores y la comunidad de Rust."
-    },
-    {
-      "post_id": "2118412551943831955",
+      "post_id": "2128583516988285008",
       "score": 85,
       "category": "official_news",
       "priority": "high",
-      "recommended_action": "ignore",
-      "reason": "Enlace directo al Devblog de Rustafied. Información crucial pero poco propicia para un debate directo en este tweet específico."
-    },
-    {
-      "post_id": "2128528341032423516",
-      "score": 85,
-      "category": "event",
-      "priority": "high",
-      "recommended_action": "reply",
-      "reason": "Directo de RustSpain sobre el pre-wipe mensual de diciembre. Gran relevancia para la comunidad hispanohablante y para un creador de contenido de Rust como CalaveraGaming."
-    },
-    {
-      "post_id": "2128200434087055755",
-      "score": 85,
-      "category": "community",
-      "priority": "high",
       "recommended_action": "repost",
-      "reason": "Es un post de RustSpain_com sobre la votación de mapas para el Full Wipe de este jueves con la actualización. Es de alta relevancia para la comunidad hispanohablante de Rust y aporta información muy útil para los jugadores."
-    },
-    {
-      "post_id": "2128022489804480659",
-      "score": 85,
-      "category": "event",
-      "priority": "high",
-      "recommended_action": "reply",
-      "reason": "Información relevante de RustSpain sobre votaciones de mapas, reducción de tamaño para el Full Wipe y apertura de un nuevo servidor, ideal para interactuar aportando contexto de la comunidad hispanohablante."
+      "reason": "Retweet oficial del lanzamiento de la update 'Skin Deep' y aniversario, ideal para amplificar el alcance de la noticia en la comunidad hispanohablante."
     },
     {
       "post_id": "2126692618708901902",
@@ -101,12 +69,20 @@
       "reason": "Es una comunicación oficial de la cuenta principal de Rust (playrust) sobre sus canales y novedades, altamente relevante para mantener a la comunidad informada."
     },
     {
-      "post_id": "2109216353228083538",
-      "score": 78,
+      "post_id": "2128565452624261348",
+      "score": 80,
       "category": "community",
       "priority": "high",
       "recommended_action": "reply",
-      "reason": "Anuncio de un nuevo sistema de clanes en la web hispana de Rust. Útil para la comunidad hispanohablante."
+      "reason": "Anuncio importante del estado de los servidores y wipes en RustSpain, comunidad clave para jugadores hispanohablantes. Permite interactuar sobre el inicio del wipe."
+    },
+    {
+      "post_id": "2128561393993457668",
+      "score": 75,
+      "category": "update",
+      "priority": "high",
+      "recommended_action": "ignore",
+      "reason": "Aviso directo de Rustafied sobre el lanzamiento del cliente y el inicio del wipe. Alta relevancia temporal pero menor capacidad de interacción original."
     },
     {
       "post_id": "2127417317805932595",
@@ -117,12 +93,20 @@
       "reason": "Anuncio oficial de la cuenta principal de Rust (playrust) sobre merchandising oficial (desk mats). Es relevante para la marca y la comunidad, ideal para compartir en el perfil de CalaveraGaming."
     },
     {
-      "post_id": "2118414022915555626",
-      "score": 65,
+      "post_id": "2128555154915881020",
+      "score": 72,
       "category": "update",
-      "priority": "medium",
+      "priority": "high",
       "recommended_action": "ignore",
-      "reason": "Aviso simple de actualización de cliente por parte de Rustafied."
+      "reason": "Notificación previa al parche por parte de Rustafied indicando el lanzamiento del servidor. Útil para seguir el minuto a minuto del parche."
+    },
+    {
+      "post_id": "2128613745794359654",
+      "score": 68,
+      "category": "community",
+      "priority": "medium",
+      "recommended_action": "reply",
+      "reason": "Anuncio de un nuevo servidor mensual sin wipes de RustSpain. Ofrece una excelente oportunidad para debatir sobre este formato de juego en la comunidad hispana."
     },
     {
       "post_id": "2128503044442632518",
@@ -141,12 +125,36 @@
       "reason": "Invita a streamers y jugadores de Rust a debatir y dar su opinión de manera honesta, lo que presenta una gran oportunidad para generar conversación y aportar la visión propia como creador."
     },
     {
+      "post_id": "2128662286587801932",
+      "score": 60,
+      "category": "community",
+      "priority": "medium",
+      "recommended_action": "ignore",
+      "reason": "Promoción de un nuevo outpost y casino en los servidores de RustSpain. Relevante para la comunidad local pero con menor impacto analítico."
+    },
+    {
       "post_id": "2128378793811149006",
       "score": 55,
       "category": "community",
       "priority": "medium",
       "recommended_action": "ignore",
       "reason": "Aviso sobre un wipe tryhard de Rust con el hashtag #savingrust. Es relevante pero aporta menos información novedosa que los streams o actualizaciones oficiales."
+    },
+    {
+      "post_id": "2128562548320735430",
+      "score": 55,
+      "category": "creator",
+      "priority": "medium",
+      "recommended_action": "reply",
+      "reason": "Un creador de contenido anunciando su directo probando la nueva update. Permite apoyar a colegas del nicho y comentar sobre las novedades."
+    },
+    {
+      "post_id": "2128566579939905621",
+      "score": 50,
+      "category": "creator",
+      "priority": "medium",
+      "recommended_action": "ignore",
+      "reason": "Directo en curso de un creador jugando el parche del día del wipe con un tono informal."
     },
     {
       "post_id": "2127384956565655638",
@@ -171,6 +179,14 @@
       "priority": "medium",
       "recommended_action": "ignore",
       "reason": "Creación ingeniosa dentro del juego por parte de un creador."
+    },
+    {
+      "post_id": "2128604543923654712",
+      "score": 40,
+      "category": "discussion",
+      "priority": "medium",
+      "recommended_action": "ignore",
+      "reason": "Mensaje genérico y entusiasta sobre la longevidad de Rust ('Rust NEVER dies'). Baja oportunidad de aporte específico."
     },
     {
       "post_id": "2127588363301523766",
@@ -205,20 +221,20 @@
       "reason": "Anuncio del evento Rust Isles por Abe."
     },
     {
+      "post_id": "2128583486759907743",
+      "score": 30,
+      "category": "community",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "Expresión corta y simple de afecto por el juego ('I love Rust') retuiteada por RustSpain, sin contenido sustancial para analizar o responder."
+    },
+    {
       "post_id": "2128538291838615984",
       "score": 30,
       "category": "creator",
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Contenido de YouTube sobre 'Rob Run' (probablemente Roblox u otro juego), sin relación directa comprobable con Rust según el texto provisto."
-    },
-    {
-      "post_id": "2127547314621272451",
-      "score": 30,
-      "category": "creator",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Es la promoción de un directo de un creador sobre 'Rob Run'. Sin relación directa con Rust."
     },
     {
       "post_id": "2119206284591591697",
@@ -285,14 +301,6 @@
       "reason": "Retweet de contenido exterior o ambiguo."
     },
     {
-      "post_id": "2126594837483016321",
-      "score": 10,
-      "category": "other",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "La publicación es un RT sobre merchandising de gorras de otro creador (deowasd) sin relación alguna con el juego Rust ni con contenido de gaming."
-    },
-    {
       "post_id": "2128292863343513852",
       "score": 10,
       "category": "other",
@@ -307,14 +315,6 @@
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Aviso de directo de Project Zomboid, fuera de la temática de Rust."
-    },
-    {
-      "post_id": "2127215102239580299",
-      "score": 0,
-      "category": "other",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "La publicación trata sobre GTA 6 y no guarda ninguna relación con Rust, por lo que no aporta valor para el contenido de CalaveraGaming."
     }
   ]
 }

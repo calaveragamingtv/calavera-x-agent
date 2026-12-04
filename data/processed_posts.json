@@ -62,8 +62,8 @@
           "payload": null
         }
       },
-      "likes": 1238,
-      "views": 383942,
+      "likes": 1239,
+      "views": 384126,
       "replies": 76,
       "reposts": 123
     },
@@ -134,7 +134,7 @@
         }
       },
       "likes": 119,
-      "views": 23953,
+      "views": 23959,
       "replies": 5,
       "reposts": 8
     },
@@ -4545,7 +4545,7 @@
         }
       },
       "likes": 36,
-      "views": 1942,
+      "views": 1955,
       "replies": 0,
       "reposts": 2
     },
@@ -5376,7 +5376,7 @@
         }
       },
       "likes": 30,
-      "views": 2066,
+      "views": 2082,
       "replies": 1,
       "reposts": 2
     },
@@ -5777,7 +5777,7 @@
         }
       },
       "likes": 18,
-      "views": 1853,
+      "views": 1879,
       "replies": 0,
       "reposts": 0
     },
@@ -6580,7 +6580,7 @@
         }
       },
       "likes": 22,
-      "views": 1676,
+      "views": 1713,
       "replies": 0,
       "reposts": 1
     },
@@ -6982,7 +6982,7 @@
         }
       },
       "likes": 23,
-      "views": 2171,
+      "views": 2212,
       "replies": 0,
       "reposts": 2
     },
@@ -7112,8 +7112,8 @@
         }
       },
       "likes": 364,
-      "views": 99131,
-      "replies": 125,
+      "views": 99871,
+      "replies": 132,
       "reposts": 17
     },
     "2126096394037653830": {
@@ -7509,8 +7509,8 @@
           }
         }
       },
-      "likes": 114,
-      "views": 19045,
+      "likes": 113,
+      "views": 19484,
       "replies": 12,
       "reposts": 7
     },
@@ -7702,7 +7702,7 @@
         }
       },
       "likes": 36,
-      "views": 5564,
+      "views": 5592,
       "replies": 18,
       "reposts": 0
     },
@@ -7846,7 +7846,7 @@
         }
       },
       "likes": 105,
-      "views": 19175,
+      "views": 19909,
       "replies": 9,
       "reposts": 6
     },
@@ -7912,7 +7912,7 @@
         }
       },
       "likes": 3,
-      "views": 449,
+      "views": 451,
       "replies": 0,
       "reposts": 0
     },
@@ -7972,7 +7972,7 @@
         }
       },
       "likes": 38,
-      "views": 12097,
+      "views": 12133,
       "replies": 4,
       "reposts": 2
     },
@@ -8224,7 +8224,7 @@
         }
       },
       "likes": 3,
-      "views": 320,
+      "views": 325,
       "replies": 0,
       "reposts": 0
     },
@@ -8489,9 +8489,9 @@
           }
         }
       },
-      "likes": 418,
-      "views": 60245,
-      "replies": 72,
+      "likes": 424,
+      "views": 61932,
+      "replies": 75,
       "reposts": 17
     },
     "2127917862371098760": {
@@ -8621,7 +8621,7 @@
         }
       },
       "likes": 2,
-      "views": 263,
+      "views": 279,
       "replies": 0,
       "reposts": 0
     },
@@ -8682,8 +8682,8 @@
           "payload": null
         }
       },
-      "likes": 168,
-      "views": 3472,
+      "likes": 180,
+      "views": 3647,
       "replies": 3,
       "reposts": 0
     },
@@ -8813,7 +8813,7 @@
         }
       },
       "likes": 0,
-      "views": 80,
+      "views": 100,
       "replies": 0,
       "reposts": 0
     },
@@ -8880,8 +8880,8 @@
           "payload": null
         }
       },
-      "likes": 1,
-      "views": 383,
+      "likes": 2,
+      "views": 1280,
       "replies": 0,
       "reposts": 0
     },
@@ -8947,8 +8947,8 @@
           }
         }
       },
-      "likes": 26,
-      "views": 4834,
+      "likes": 33,
+      "views": 7139,
       "replies": 0,
       "reposts": 1
     },
@@ -9083,7 +9083,7 @@
         }
       },
       "likes": 3,
-      "views": 294,
+      "views": 467,
       "replies": 0,
       "reposts": 1
     },
@@ -9142,10 +9142,10 @@
           "payload": null
         }
       },
-      "likes": 10,
-      "views": 483,
-      "replies": 0,
-      "reposts": 1
+      "likes": 16,
+      "views": 1078,
+      "replies": 1,
+      "reposts": 2
     },
     "2128495372263653666": {
       "id": "2128495372263653666",
@@ -9205,7 +9205,7 @@
       "likes": 0,
       "views": 0,
       "replies": 0,
-      "reposts": 1
+      "reposts": 2
     },
     "2128538291838615984": {
       "id": "2128538291838615984",
@@ -9265,9 +9265,692 @@
         }
       },
       "likes": 2,
-      "views": 77,
+      "views": 180,
       "replies": 0,
       "reposts": 0
+    },
+    "2128561393993457668": {
+      "id": "2128561393993457668",
+      "author_id": "2508236846",
+      "text": "Client update just hit! Have a great wipe all!",
+      "url": "https://x.com/Rustafied/status/2128561393993457668",
+      "created_at": "2026-12-03T18:45:57.000Z",
+      "expanded_urls": [],
+      "monitored_by": [
+        {
+          "account_id": "2508236846",
+          "account_type": "server"
+        }
+      ],
+      "first_seen_at": "2026-12-04T10:14:55.447934+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2128561393993457668",
+          "score": 75,
+          "category": "update",
+          "priority": "high",
+          "recommended_action": "ignore",
+          "reason": "Aviso directo de Rustafied sobre el lanzamiento del cliente y el inicio del wipe. Alta relevancia temporal pero menor capacidad de interacción original."
+        },
+        "completed_at": "2026-12-04T10:15:03.526288+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 5,
+      "views": 1643,
+      "replies": 0,
+      "reposts": 0
+    },
+    "2128555154915881020": {
+      "id": "2128555154915881020",
+      "author_id": "2508236846",
+      "text": "The server update just hit! Client and devblog still pending.",
+      "url": "https://x.com/Rustafied/status/2128555154915881020",
+      "created_at": "2026-12-03T18:21:10.000Z",
+      "expanded_urls": [],
+      "monitored_by": [
+        {
+          "account_id": "2508236846",
+          "account_type": "server"
+        }
+      ],
+      "first_seen_at": "2026-12-04T10:14:55.447948+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2128555154915881020",
+          "score": 72,
+          "category": "update",
+          "priority": "high",
+          "recommended_action": "ignore",
+          "reason": "Notificación previa al parche por parte de Rustafied indicando el lanzamiento del servidor. Útil para seguir el minuto a minuto del parche."
+        },
+        "completed_at": "2026-12-04T10:15:03.534170+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 4,
+      "views": 1781,
+      "replies": 0,
+      "reposts": 0
+    },
+    "2128613745794359654": {
+      "id": "2128613745794359654",
+      "author_id": "779120759000137728",
+      "text": "Lo habéis pedido siempre, este mes (aunque en un mal momento) lo hemos lanzado...\n\nDale una oportunidad, en la sección de comunidad: RustSpain Vanilla Monthly.\n\nSi eres de los que prefieren que no wipee el server en todo el mes, jugar con tranquilidad y en cualquier momento este es tu sitio.",
+      "url": "https://x.com/RustSpain_com/status/2128613745794359654",
+      "created_at": "2026-12-03T22:13:59.000Z",
+      "expanded_urls": [],
+      "monitored_by": [
+        {
+          "account_id": "779120759000137728",
+          "account_type": "server"
+        }
+      ],
+      "first_seen_at": "2026-12-04T10:14:55.447964+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2128613745794359654",
+          "score": 68,
+          "category": "community",
+          "priority": "medium",
+          "recommended_action": "reply",
+          "reason": "Anuncio de un nuevo servidor mensual sin wipes de RustSpain. Ofrece una excelente oportunidad para debatir sobre este formato de juego en la comunidad hispana."
+        },
+        "completed_at": "2026-12-04T10:15:03.541727+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 5,
+      "views": 463,
+      "replies": 1,
+      "reposts": 2
+    },
+    "2128662286587801932": {
+      "id": "2128662286587801932",
+      "author_id": "779120759000137728",
+      "text": "El nuevo casino del outpost de nuestro nuevo server Vanilla Montly te espera.\n\n- Edificios exteriores e interiores.\n+ Aprovechamiento de los edificios.\n\n¡Descubre nuestro outpost optimizado! \n\nBusca RustSpain en la lista de servidores de comunidad.🧡 https://t.co/HXRgpqmwed",
+      "url": "https://x.com/RustSpain_com/status/2128662286587801932",
+      "created_at": "2026-12-04T01:26:52.000Z",
+      "expanded_urls": [
+        "https://twitter.com/RustSpain_com/status/2128662286587801932"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "779120759000137728",
+          "account_type": "server"
+        }
+      ],
+      "first_seen_at": "2026-12-04T10:14:55.447968+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2128662286587801932",
+          "score": 60,
+          "category": "community",
+          "priority": "medium",
+          "recommended_action": "ignore",
+          "reason": "Promoción de un nuevo outpost y casino en los servidores de RustSpain. Relevante para la comunidad local pero con menor impacto analítico."
+        },
+        "completed_at": "2026-12-04T10:15:03.548595+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 3,
+      "views": 210,
+      "replies": 0,
+      "reposts": 0
+    },
+    "2128583516988285008": {
+      "id": "2128583516988285008",
+      "author_id": "779120759000137728",
+      "text": "RT @playrust: The 'Skin Deep' update is now live! ✒️☢️☔\n\nThis month's update brings celebrations for Rust's 13th birthday, as well as Tatto…",
+      "url": "https://x.com/RustSpain_com/status/2128583516988285008",
+      "created_at": "2026-12-03T20:13:52.000Z",
+      "expanded_urls": [],
+      "monitored_by": [
+        {
+          "account_id": "779120759000137728",
+          "account_type": "server"
+        }
+      ],
+      "first_seen_at": "2026-12-04T10:14:55.447972+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2128583516988285008",
+          "score": 85,
+          "category": "official_news",
+          "priority": "high",
+          "recommended_action": "repost",
+          "reason": "Retweet oficial del lanzamiento de la update 'Skin Deep' y aniversario, ideal para amplificar el alcance de la noticia en la comunidad hispanohablante."
+        },
+        "completed_at": "2026-12-04T10:15:03.555809+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "drafted",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": {
+            "post_id": "2128583516988285008",
+            "generated_at": "2026-12-04T10:15:08.426437+00:00",
+            "stage": "drafted"
+          }
+        }
+      },
+      "likes": 0,
+      "views": 13,
+      "replies": 0,
+      "reposts": 14
+    },
+    "2128583486759907743": {
+      "id": "2128583486759907743",
+      "author_id": "779120759000137728",
+      "text": "RT @TheNotoriousRIN: I love Rust",
+      "url": "https://x.com/RustSpain_com/status/2128583486759907743",
+      "created_at": "2026-12-03T20:13:45.000Z",
+      "expanded_urls": [],
+      "monitored_by": [
+        {
+          "account_id": "779120759000137728",
+          "account_type": "server"
+        }
+      ],
+      "first_seen_at": "2026-12-04T10:14:55.447976+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2128583486759907743",
+          "score": 30,
+          "category": "community",
+          "priority": "low",
+          "recommended_action": "ignore",
+          "reason": "Expresión corta y simple de afecto por el juego ('I love Rust') retuiteada por RustSpain, sin contenido sustancial para analizar o responder."
+        },
+        "completed_at": "2026-12-04T10:15:03.562812+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 0,
+      "views": 18,
+      "replies": 0,
+      "reposts": 4
+    },
+    "2128565452624261348": {
+      "id": "2128565452624261348",
+      "author_id": "779120759000137728",
+      "text": "SERVIDORES WIPEADOS Y ONLINE EN RUSTSPAIN\nEl wipe ha finalizado y los siguientes servidores ya están disponibles:\n- Vanilla Main\n- Vanilla Solo Only\n- Modded x5\n- Vanilla Mondays\n- Vanilla Trio Mondays\n- Vanilla Monthly (Nuevo) \n\nFull Wipe (Blueprints + Mapa)",
+      "url": "https://x.com/RustSpain_com/status/2128565452624261348",
+      "created_at": "2026-12-03T19:02:05.000Z",
+      "expanded_urls": [],
+      "monitored_by": [
+        {
+          "account_id": "779120759000137728",
+          "account_type": "server"
+        }
+      ],
+      "first_seen_at": "2026-12-04T10:14:55.447981+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2128565452624261348",
+          "score": 80,
+          "category": "community",
+          "priority": "high",
+          "recommended_action": "reply",
+          "reason": "Anuncio importante del estado de los servidores y wipes en RustSpain, comunidad clave para jugadores hispanohablantes. Permite interactuar sobre el inicio del wipe."
+        },
+        "completed_at": "2026-12-04T10:15:03.569508+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "drafted",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": {
+            "post_id": "2128565452624261348",
+            "reply_text": "Se viene el caos en el Main, ya armé la carpa en la playa con una roca y una antorcha",
+            "generated_at": "2026-12-04T10:15:08.408101+00:00",
+            "stage": "drafted"
+          }
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 6,
+      "views": 896,
+      "replies": 0,
+      "reposts": 1
+    },
+    "2128557455483248976": {
+      "id": "2128557455483248976",
+      "author_id": "1542707718",
+      "text": "The 'Skin Deep' update is now live! ✒️☢️☔\n\nThis month's update brings celebrations for Rust's 13th birthday, as well as Tattoos, Improved Rain, a Tech Tree Reshuffle, Rust Premium, Twitch Rivals, plus many bug fixes, optimisations, quality of life improvements, and more news!\n\nRead more on our DevBlog: https://t.co/Zn1yjygrvr",
+      "url": "https://x.com/playrust/status/2128557455483248976",
+      "created_at": "2026-12-03T18:30:18.000Z",
+      "expanded_urls": [
+        "https://rust.facepunch.com/news/skin-deep"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "1542707718",
+          "account_type": "official"
+        }
+      ],
+      "first_seen_at": "2026-12-04T10:14:55.447984+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2128557455483248976",
+          "score": 95,
+          "category": "official_news",
+          "priority": "high",
+          "recommended_action": "repost",
+          "reason": "Es la publicación oficial del lanzamiento de la actualización mensual 'Skin Deep' y el 13° aniversario de Rust. Contiene información crítica sobre nuevas mecánicas que todo creador de contenido de Rust debe difundir."
+        },
+        "completed_at": "2026-12-04T10:15:03.576213+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "drafted",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": {
+            "post_id": "2128557455483248976",
+            "generated_at": "2026-12-04T10:15:08.419233+00:00",
+            "stage": "drafted"
+          }
+        }
+      },
+      "likes": 113,
+      "views": 22361,
+      "replies": 30,
+      "reposts": 14
+    },
+    "2128604543923654712": {
+      "id": "2128604543923654712",
+      "author_id": "1262844103814983688",
+      "text": "Rust NEVER dies https://t.co/XqjBIymcPj",
+      "url": "https://x.com/deowasd/status/2128604543923654712",
+      "created_at": "2026-12-03T21:37:25.000Z",
+      "expanded_urls": [
+        "https://twitter.com/deowasd/status/2128604543923654712"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-04T10:14:55.448000+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2128604543923654712",
+          "score": 40,
+          "category": "discussion",
+          "priority": "medium",
+          "recommended_action": "ignore",
+          "reason": "Mensaje genérico y entusiasta sobre la longevidad de Rust ('Rust NEVER dies'). Baja oportunidad de aporte específico."
+        },
+        "completed_at": "2026-12-04T10:15:03.582979+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 62,
+      "views": 3788,
+      "replies": 3,
+      "reposts": 2
+    },
+    "2128566579939905621": {
+      "id": "2128566579939905621",
+      "author_id": "1262844103814983688",
+      "text": "SALVANDO EL RUST EN VIVO https://t.co/pcHbgAf3WU JUEGO BIEN DE GUAPO, LLORONES AL ROBRUN PORFA",
+      "url": "https://x.com/deowasd/status/2128566579939905621",
+      "created_at": "2026-12-03T19:06:34.000Z",
+      "expanded_urls": [
+        "https://kick.com/DEOWASD"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-04T10:14:55.448004+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2128566579939905621",
+          "score": 50,
+          "category": "creator",
+          "priority": "medium",
+          "recommended_action": "ignore",
+          "reason": "Directo en curso de un creador jugando el parche del día del wipe con un tono informal."
+        },
+        "completed_at": "2026-12-04T10:15:03.589671+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 4,
+      "views": 263,
+      "replies": 1,
+      "reposts": 0
+    },
+    "2128562548320735430": {
+      "id": "2128562548320735430",
+      "author_id": "792712514429673472",
+      "text": "DIRECTO LEGENDARIO JUGANDO RUST SOLO CON NUEVA UPDATE, NO TE LO PIERDAS!!! https://t.co/Z0lu8DXxYA",
+      "url": "https://x.com/nazegamingtv/status/2128562548320735430",
+      "created_at": "2026-12-03T18:50:32.000Z",
+      "expanded_urls": [
+        "https://kick.com/naze"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "792712514429673472",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-04T10:14:55.448046+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2128562548320735430",
+          "score": 55,
+          "category": "creator",
+          "priority": "medium",
+          "recommended_action": "reply",
+          "reason": "Un creador de contenido anunciando su directo probando la nueva update. Permite apoyar a colegas del nicho y comentar sobre las novedades."
+        },
+        "completed_at": "2026-12-04T10:15:03.596503+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 2,
+      "views": 90,
+      "replies": 0,
+      "reposts": 1
     }
   }
 }
