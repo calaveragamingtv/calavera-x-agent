@@ -1,7 +1,7 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-04T18:11:45.472880+00:00",
-  "model": null,
+  "analyzed_at": "2026-12-05T06:09:15.511389+00:00",
+  "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
     {
@@ -29,20 +29,20 @@
       "reason": "Es la noticia oficial de PlayRust sobre la nueva actualización 'Skin Deep', detallando características clave como tatuajes, cambios en la lluvia, el árbol tecnológico y optimizaciones. Es vital para un creador de contenido de Rust."
     },
     {
-      "post_id": "2125967897130369420",
-      "score": 95,
-      "category": "official_news",
-      "priority": "high",
-      "recommended_action": "repost",
-      "reason": "Anuncio oficial de Facepunch sobre la cancelación temporal de la personalización de personajes debido al feedback, además del wipe de la Staging Branch con nuevas características como los tatuajes y cambios en el tech tree."
-    },
-    {
       "post_id": "2115490600191688909",
       "score": 92,
       "category": "update",
       "priority": "high",
       "recommended_action": "reply",
       "reason": "Presentación de la nueva arma Uzi con una mecánica única de culata. Excelente oportunidad para opinar sobre el meta de armas en Rust."
+    },
+    {
+      "post_id": "2128931728324739518",
+      "score": 92,
+      "category": "event",
+      "priority": "high",
+      "recommended_action": "repost",
+      "reason": "Anuncio oficial de Twitch Rivals y PlayRust sobre Team Battle VII. Es un evento masivo que genera muchísimo impacto y conversación en la comunidad de Rust, ideal para que CalaveraGaming lo comparta y comente."
     },
     {
       "post_id": "2128549837696102767",
@@ -61,20 +61,12 @@
       "reason": "Retweet oficial del lanzamiento de la update 'Skin Deep' y aniversario, ideal para amplificar el alcance de la noticia en la comunidad hispanohablante."
     },
     {
-      "post_id": "2126692618708901902",
+      "post_id": "2128932299853140167",
       "score": 85,
-      "category": "official_news",
-      "priority": "high",
-      "recommended_action": "repost",
-      "reason": "Es una comunicación oficial de la cuenta principal de Rust (playrust) sobre sus canales y novedades, altamente relevante para mantener a la comunidad informada."
-    },
-    {
-      "post_id": "2128565452624261348",
-      "score": 80,
-      "category": "community",
+      "category": "event",
       "priority": "high",
       "recommended_action": "reply",
-      "reason": "Anuncio importante del estado de los servidores y wipes en RustSpain, comunidad clave para jugadores hispanohablantes. Permite interactuar sobre el inicio del wipe."
+      "reason": "Publicación oficial de PlayRust relacionada con el evento y los Twitch Drops. Al ser contenido oficial del juego que menciona drops y jugabilidad, permite a CalaveraGaming interactuar directamente con la cuenta principal del juego."
     },
     {
       "post_id": "2128561393993457668",
@@ -123,6 +115,14 @@
       "priority": "medium",
       "recommended_action": "reply",
       "reason": "Invita a streamers y jugadores de Rust a debatir y dar su opinión de manera honesta, lo que presenta una gran oportunidad para generar conversación y aportar la visión propia como creador."
+    },
+    {
+      "post_id": "2128975467201913044",
+      "score": 65,
+      "category": "creator",
+      "priority": "medium",
+      "recommended_action": "reply",
+      "reason": "Es un colega creador de contenido haciendo directo de Rust con la nueva actualización. Da pie a apoyar a otros streamers del nicho, comentar sobre la update y generar comunidad, aunque no es información oficial ni un evento principal."
     },
     {
       "post_id": "2128662286587801932",
@@ -205,14 +205,6 @@
       "reason": "Mención a otro creador (NexxuzHD) con contenido gráfico o de meme, pero con escasa relevancia informativa o de participación directa para CalaveraGaming."
     },
     {
-      "post_id": "2127751326943805749",
-      "score": 35,
-      "category": "creator",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Es la promoción de un directo de otro creador (Nazegamingtv) haciendo contenido variado o roleplay, pero no aporta información relevante sobre Rust ni genera una oportunidad clara de interacción directa para CalaveraGaming."
-    },
-    {
       "post_id": "2102836402421387646",
       "score": 30,
       "category": "event",
@@ -275,6 +267,14 @@
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Aviso genérico de inicio de directo sin especificar si juega Rust ni aportar valor temático."
+    },
+    {
+      "post_id": "2128964363927101544",
+      "score": 15,
+      "category": "other",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "El tweet habla sobre s&box pasando a ser Free to Play. Aunque fue retwitteado por una cuenta de la comunidad hispana de Rust, el juego en sí no es Rust, por lo que la relevancia directa para CalaveraGaming es mínima."
     },
     {
       "post_id": "2125252424843600081",

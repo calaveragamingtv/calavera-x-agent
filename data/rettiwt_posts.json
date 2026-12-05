@@ -10,8 +10,8 @@
     "created_at": "2026-09-23T19:04:01.000Z",
     "replies": 76,
     "reposts": 123,
-    "likes": 1239,
-    "views": 384205,
+    "likes": 1238,
+    "views": 384651,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -31,7 +31,7 @@
     "replies": 5,
     "reposts": 8,
     "likes": 119,
-    "views": 23965,
+    "views": 23970,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -87,7 +87,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 5,
-    "views": 1811,
+    "views": 1938,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -105,7 +105,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 5,
-    "views": 1921,
+    "views": 2053,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -126,7 +126,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 2,
-    "views": 1381,
+    "views": 1456,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -147,7 +147,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 34,
-    "views": 7445,
+    "views": 7592,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -185,7 +185,27 @@
     "replies": 1,
     "reposts": 2,
     "likes": 5,
-    "views": 523,
+    "views": 585,
+    "monitored_by": [
+      {
+        "account_id": "779120759000137728",
+        "account_type": "server"
+      }
+    ]
+  },
+  {
+    "id": "2128964363927101544",
+    "author_id": "779120759000137728",
+    "text": "RT @s8box: We're officially locking it in.\n\ns&amp;box goes Free to Play on December 15th! https://t.co/PvQBCc5m2P",
+    "url": "https://x.com/RustSpain_com/status/2128964363927101544",
+    "expanded_urls": [
+      "https://twitter.com/s8box/status/2128942425955529175"
+    ],
+    "created_at": "2026-12-04T21:27:13.000Z",
+    "replies": 0,
+    "reposts": 810,
+    "likes": 0,
+    "views": 21,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -204,8 +224,8 @@
     "created_at": "2026-12-04T01:26:52.000Z",
     "replies": 0,
     "reposts": 0,
-    "likes": 3,
-    "views": 266,
+    "likes": 4,
+    "views": 322,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -221,7 +241,7 @@
     "expanded_urls": [],
     "created_at": "2026-12-03T20:13:52.000Z",
     "replies": 0,
-    "reposts": 14,
+    "reposts": 17,
     "likes": 0,
     "views": 13,
     "monitored_by": [
@@ -239,7 +259,7 @@
     "expanded_urls": [],
     "created_at": "2026-12-03T20:13:45.000Z",
     "replies": 0,
-    "reposts": 4,
+    "reposts": 5,
     "likes": 0,
     "views": 18,
     "monitored_by": [
@@ -250,20 +270,38 @@
     ]
   },
   {
-    "id": "2128565452624261348",
-    "author_id": "779120759000137728",
-    "text": "SERVIDORES WIPEADOS Y ONLINE EN RUSTSPAIN\nEl wipe ha finalizado y los siguientes servidores ya están disponibles:\n- Vanilla Main\n- Vanilla Solo Only\n- Modded x5\n- Vanilla Mondays\n- Vanilla Trio Mondays\n- Vanilla Monthly (Nuevo) \n\nFull Wipe (Blueprints + Mapa)",
-    "url": "https://x.com/RustSpain_com/status/2128565452624261348",
+    "id": "2128932299853140167",
+    "author_id": "1542707718",
+    "text": "More displays of skill, more drama, and more Drops.",
+    "url": "https://x.com/playrust/status/2128932299853140167",
     "expanded_urls": [],
-    "created_at": "2026-12-03T19:02:05.000Z",
-    "replies": 0,
-    "reposts": 1,
-    "likes": 6,
-    "views": 962,
+    "created_at": "2026-12-04T19:19:48.000Z",
+    "replies": 10,
+    "reposts": 3,
+    "likes": 64,
+    "views": 11083,
     "monitored_by": [
       {
-        "account_id": "779120759000137728",
-        "account_type": "server"
+        "account_id": "1542707718",
+        "account_type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2128931728324739518",
+    "author_id": "1542707718",
+    "text": "RT @TwitchRivals: Everyone’s friendly until the first rock lands. The island is back. 🏝️ \n\n📍 @playrust Team Battle VII on Twitch Rivals\n🗓️…",
+    "url": "https://x.com/playrust/status/2128931728324739518",
+    "expanded_urls": [],
+    "created_at": "2026-12-04T19:17:32.000Z",
+    "replies": 0,
+    "reposts": 8,
+    "likes": 0,
+    "views": 2239,
+    "monitored_by": [
+      {
+        "account_id": "1542707718",
+        "account_type": "official"
       }
     ]
   },
@@ -276,10 +314,10 @@
       "https://rust.facepunch.com/news/skin-deep"
     ],
     "created_at": "2026-12-03T18:30:18.000Z",
-    "replies": 36,
-    "reposts": 14,
-    "likes": 129,
-    "views": 25116,
+    "replies": 35,
+    "reposts": 17,
+    "likes": 136,
+    "views": 27134,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -299,7 +337,7 @@
     "replies": 75,
     "reposts": 17,
     "likes": 425,
-    "views": 62369,
+    "views": 62989,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -320,47 +358,7 @@
     "replies": 9,
     "reposts": 6,
     "likes": 106,
-    "views": 20113,
-    "monitored_by": [
-      {
-        "account_id": "1542707718",
-        "account_type": "official"
-      }
-    ]
-  },
-  {
-    "id": "2126692618708901902",
-    "author_id": "1542707718",
-    "text": "Keep up to date with Rust beyond the island. 📲☢️🏝️\n\nFollow us across our socials for the latest news, updates and community content. https://t.co/yLvaZrtzUm",
-    "url": "https://x.com/playrust/status/2126692618708901902",
-    "expanded_urls": [
-      "https://twitter.com/playrust/status/2126692618708901902"
-    ],
-    "created_at": "2026-11-28T15:00:06.000Z",
-    "replies": 12,
-    "reposts": 7,
-    "likes": 113,
-    "views": 19620,
-    "monitored_by": [
-      {
-        "account_id": "1542707718",
-        "account_type": "official"
-      }
-    ]
-  },
-  {
-    "id": "2125967897130369420",
-    "author_id": "1542707718",
-    "text": "Our plan for customisation was to add it as a way of letting you change your character if you weren’t happy with it. We feared we’d end up with everyone looking the same and lose the wild mix of characters that makes Rust what it is. To solve this, we had planned to limit how many people could access it.\n\nAfter reading all the community feedback, we’ve realised the only option is to hold it back and keep thinking about it.\n\nHowever, Staging Branch has now been wiped. 🧹🧼🧽\n\nJump on to test out:\n- The new Tattooing feature\n- Updated rain wetness\n- Tech Tree reshuffle, and much more!\n\nhttps://t.co/X7zCE06tJ9",
-    "url": "https://x.com/playrust/status/2125967897130369420",
-    "expanded_urls": [
-      "https://rust.facepunch.com/staging"
-    ],
-    "created_at": "2026-11-26T15:00:19.000Z",
-    "replies": 132,
-    "reposts": 17,
-    "likes": 364,
-    "views": 100079,
+    "views": 20424,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -377,10 +375,10 @@
       "https://twitter.com/deowasd/status/2128604543923654712"
     ],
     "created_at": "2026-12-03T21:37:25.000Z",
-    "replies": 6,
+    "replies": 7,
     "reposts": 2,
-    "likes": 74,
-    "views": 4961,
+    "likes": 79,
+    "views": 5356,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -400,7 +398,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 4,
-    "views": 284,
+    "views": 306,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -420,7 +418,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 3,
-    "views": 488,
+    "views": 511,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -438,7 +436,7 @@
     "replies": 1,
     "reposts": 2,
     "likes": 16,
-    "views": 1113,
+    "views": 1140,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -456,7 +454,7 @@
     "replies": 18,
     "reposts": 0,
     "likes": 36,
-    "views": 5605,
+    "views": 5615,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -494,7 +492,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 0,
-    "views": 102,
+    "views": 106,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -510,7 +508,7 @@
     "expanded_urls": [],
     "created_at": "2026-12-02T00:08:47.000Z",
     "replies": 0,
-    "reposts": 11,
+    "reposts": 12,
     "likes": 0,
     "views": 0,
     "monitored_by": [
@@ -550,7 +548,7 @@
     "replies": 4,
     "reposts": 2,
     "likes": 38,
-    "views": 12154,
+    "views": 12172,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -570,7 +568,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 23,
-    "views": 2227,
+    "views": 2256,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -590,7 +588,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 22,
-    "views": 1724,
+    "views": 1743,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -610,7 +608,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 18,
-    "views": 1888,
+    "views": 1899,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -630,7 +628,7 @@
     "replies": 1,
     "reposts": 2,
     "likes": 30,
-    "views": 2085,
+    "views": 2091,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -650,10 +648,30 @@
     "replies": 0,
     "reposts": 2,
     "likes": 36,
-    "views": 1957,
+    "views": 1961,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
+        "account_type": "streamer"
+      }
+    ]
+  },
+  {
+    "id": "2128975467201913044",
+    "author_id": "792712514429673472",
+    "text": "YA EN DIRECTO JUGANDO RUST SOLO CON NUEVA UPDATE, VENI A SALUDAR!!! https://t.co/Z0lu8DX092",
+    "url": "https://x.com/nazegamingtv/status/2128975467201913044",
+    "expanded_urls": [
+      "https://kick.com/naze"
+    ],
+    "created_at": "2026-12-04T22:11:20.000Z",
+    "replies": 0,
+    "reposts": 0,
+    "likes": 3,
+    "views": 216,
+    "monitored_by": [
+      {
+        "account_id": "792712514429673472",
         "account_type": "streamer"
       }
     ]
@@ -670,7 +688,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 2,
-    "views": 95,
+    "views": 102,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -690,7 +708,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 2,
-    "views": 195,
+    "views": 203,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -710,7 +728,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 2,
-    "views": 287,
+    "views": 291,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -730,27 +748,7 @@
     "replies": 3,
     "reposts": 0,
     "likes": 180,
-    "views": 3657,
-    "monitored_by": [
-      {
-        "account_id": "792712514429673472",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
-    "id": "2127751326943805749",
-    "author_id": "792712514429673472",
-    "text": "EXTENSIBLE DIARIO Y ROB RUN OTRA VEZ!!! DIRECTO LEGENDARIO https://t.co/Z0lu8DXxYA",
-    "url": "https://x.com/nazegamingtv/status/2127751326943805749",
-    "expanded_urls": [
-      "https://kick.com/naze"
-    ],
-    "created_at": "2026-12-01T13:07:02.000Z",
-    "replies": 0,
-    "reposts": 0,
-    "likes": 3,
-    "views": 325,
+    "views": 3672,
     "monitored_by": [
       {
         "account_id": "792712514429673472",

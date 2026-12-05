@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T06:05:16.717530+00:00",
-  "total": 136,
+  "updated_at": "2026-12-05T06:09:41.736540+00:00",
+  "total": 156,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -953,6 +953,146 @@
       "score": 50,
       "category": "other",
       "reason": "El contenido es demasiado críptico y personal, sin aportar suficiente valor genuino ni oportunidades claras de interacción general."
+    },
+    "2128549837696102767": {
+      "post_id": "2128549837696102767",
+      "should_like": true,
+      "score": 95,
+      "category": "twitch",
+      "reason": "La publicación contiene un enlace válido a Twitch (twitch.tv) anunciando un stream de actualización."
+    },
+    "2128566579939905621": {
+      "post_id": "2128566579939905621",
+      "should_like": true,
+      "score": 95,
+      "category": "kick",
+      "reason": "La publicación contiene un enlace válido a Kick (kick.com) promoviendo una transmisión en vivo."
+    },
+    "2128975467201913044": {
+      "post_id": "2128975467201913044",
+      "should_like": true,
+      "score": 95,
+      "category": "kick",
+      "reason": "La publicación contiene un enlace válido a Kick (kick.com) de un streamer transmitiendo en directo."
+    },
+    "2128562548320735430": {
+      "post_id": "2128562548320735430",
+      "should_like": true,
+      "score": 95,
+      "category": "kick",
+      "reason": "La publicación contiene un enlace válido a Kick (kick.com) anunciando una transmisión activa."
+    },
+    "2128538291838615984": {
+      "post_id": "2128538291838615984",
+      "should_like": true,
+      "score": 95,
+      "category": "youtube",
+      "reason": "La publicación contiene un enlace válido a YouTube (youtube.com / youtu.be) compartiendo contenido audiovisual de un creador."
+    },
+    "2128557455483248976": {
+      "post_id": "2128557455483248976",
+      "should_like": true,
+      "score": 90,
+      "category": "rust",
+      "reason": "Anuncio oficial detallado de la actualización 'Skin Deep' de Rust con enlace al devblog completo."
+    },
+    "2128514829275341175": {
+      "post_id": "2128514829275341175",
+      "should_like": true,
+      "score": 85,
+      "category": "rust",
+      "reason": "Enlace oficial a notas y detalles del parche de actualización de Rust, aportando gran valor informativo."
+    },
+    "2128932299853140167": {
+      "post_id": "2128932299853140167",
+      "should_like": true,
+      "score": 85,
+      "category": "gaming",
+      "reason": "Anuncio oficial de Rust sobre eventos competitivos y drops, generando alta expectativa en la comunidad."
+    },
+    "2128561393993457668": {
+      "post_id": "2128561393993457668",
+      "should_like": true,
+      "score": 80,
+      "category": "rust",
+      "reason": "Contenido relevante sobre el lanzamiento de una actualización y el inicio de un nuevo wipe en Rust."
+    },
+    "2128555154915881020": {
+      "post_id": "2128555154915881020",
+      "should_like": true,
+      "score": 80,
+      "category": "rust",
+      "reason": "Información útil y oportuna sobre el estado de la actualización del servidor de Rust."
+    },
+    "2128613745794359654": {
+      "post_id": "2128613745794359654",
+      "should_like": true,
+      "score": 75,
+      "category": "community",
+      "reason": "Anuncio de un nuevo servidor de comunidad enfocado en Rust, ofreciendo una alternativa interesante para jugadores."
+    },
+    "2128662286587801932": {
+      "post_id": "2128662286587801932",
+      "should_like": true,
+      "score": 75,
+      "category": "rust",
+      "reason": "Presentación creativa de novedades en el mapa y casino del servidor, aportando valor a la comunidad."
+    },
+    "2128604543923654712": {
+      "post_id": "2128604543923654712",
+      "should_like": true,
+      "score": 75,
+      "category": "gaming",
+      "reason": "Mensaje entusiasta de un creador sobre la vigencia del juego, fomentando el espíritu de comunidad."
+    },
+    "2128503044442632518": {
+      "post_id": "2128503044442632518",
+      "should_like": true,
+      "score": 75,
+      "category": "gaming",
+      "reason": "Difusión de iniciativa y nuevo servidor en LATAM para la comunidad de juego."
+    },
+    "2128378793811149006": {
+      "post_id": "2128378793811149006",
+      "should_like": true,
+      "score": 75,
+      "category": "rust",
+      "reason": "Publicación de creador anunciando el inicio de un wipe competitivo, generando expectativa."
+    },
+    "2128964363927101544": {
+      "post_id": "2128964363927101544",
+      "should_like": false,
+      "score": 50,
+      "category": "other",
+      "reason": "Publicación tipo repost con poco valor contextual propio en este hilo de evaluación."
+    },
+    "2128583516988285008": {
+      "post_id": "2128583516988285008",
+      "should_like": false,
+      "score": 50,
+      "category": "rust",
+      "reason": "Se trata de un repost de un anuncio oficial ya cubierto por la fuente principal."
+    },
+    "2128931728324739518": {
+      "post_id": "2128931728324739518",
+      "should_like": false,
+      "score": 50,
+      "category": "gaming",
+      "reason": "Repost de un anuncio de Twitch Rivals, aunque relevante, carece de interacción directa propia al ser una republicación."
+    },
+    "2128495372263653666": {
+      "post_id": "2128495372263653666",
+      "should_like": false,
+      "score": 40,
+      "category": "other",
+      "reason": "Repost sin valor agregado ni elementos nuevos para interactuar."
+    },
+    "2128583486759907743": {
+      "post_id": "2128583486759907743",
+      "should_like": false,
+      "score": 30,
+      "category": "other",
+      "reason": "Repost genérico con escaso contenido informativo o de interacción valiosa."
     }
   }
 }
