@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-04",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "totals": {
+    "like": 0,
+    "reply": 0,
+    "repost": 0,
+    "analyzed": 11,
+    "failed": 0,
+    "drafted": 2,
+    "interactions": 0
+  },
+  "actions": {
+    "like": [],
+    "reply": [],
+    "repost": []
+  }
+}
