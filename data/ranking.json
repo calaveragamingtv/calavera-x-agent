@@ -1,7 +1,7 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-05T14:03:39.423341+00:00",
-  "model": null,
+  "analyzed_at": "2026-12-06T06:13:17.922388+00:00",
+  "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
     {
@@ -11,6 +11,14 @@
       "priority": "high",
       "recommended_action": "repost",
       "reason": "Publicación directa de Rustafied anunciando la llegada de la actualización mensual. Es información crucial y de máxima actualidad para la comunidad de Rust."
+    },
+    {
+      "post_id": "2129229338625106304",
+      "score": 95,
+      "category": "official_news",
+      "priority": "high",
+      "recommended_action": "repost",
+      "reason": "Anuncio oficial de Facepunch sobre Twitch Rivals Team Battle VII y drops exclusivos, con alto impacto en la comunidad de Rust."
     },
     {
       "post_id": "2128557455483248976",
@@ -77,14 +85,6 @@
       "reason": "Aviso directo de Rustafied sobre el lanzamiento del cliente y el inicio del wipe. Alta relevancia temporal pero menor capacidad de interacción original."
     },
     {
-      "post_id": "2127417317805932595",
-      "score": 75,
-      "category": "official_news",
-      "priority": "high",
-      "recommended_action": "repost",
-      "reason": "Anuncio oficial de la cuenta principal de Rust (playrust) sobre merchandising oficial (desk mats). Es relevante para la marca y la comunidad, ideal para compartir en el perfil de CalaveraGaming."
-    },
-    {
       "post_id": "2128555154915881020",
       "score": 72,
       "category": "update",
@@ -99,6 +99,14 @@
       "priority": "medium",
       "recommended_action": "reply",
       "reason": "Anuncio de un nuevo servidor mensual sin wipes de RustSpain. Ofrece una excelente oportunidad para debatir sobre este formato de juego en la comunidad hispana."
+    },
+    {
+      "post_id": "2129380947238027504",
+      "score": 65,
+      "category": "discussion",
+      "priority": "medium",
+      "recommended_action": "reply",
+      "reason": "Pregunta directa sobre servidores de entrenamiento en Rust ideal para debatir y aportar la experiencia propia de CalaveraGaming."
     },
     {
       "post_id": "2128503044442632518",
@@ -157,6 +165,14 @@
       "reason": "Directo en curso de un creador jugando el parche del día del wipe con un tono informal."
     },
     {
+      "post_id": "2129276293585768774",
+      "score": 50,
+      "category": "community",
+      "priority": "medium",
+      "recommended_action": "ignore",
+      "reason": "Directo de un creador sobre Rust tocando el tema de si el juego está muriendo, pero no ofrece una oportunidad clara de participación única."
+    },
+    {
       "post_id": "2127384956565655638",
       "score": 45,
       "category": "discussion",
@@ -171,6 +187,14 @@
       "priority": "medium",
       "recommended_action": "ignore",
       "reason": "Retweet de la publicación sobre el wipe tryhard. Al ser un RT, no aporta valor adicional respecto al tuit original."
+    },
+    {
+      "post_id": "2129303884082339908",
+      "score": 45,
+      "category": "gameplay",
+      "priority": "medium",
+      "recommended_action": "ignore",
+      "reason": "Clip de gameplay humorístico relacionado con Rust, pero con escaso margen para un aporte sustancial por parte de la cuenta."
     },
     {
       "post_id": "2107596052765299159",
@@ -197,28 +221,12 @@
       "reason": "Aunque menciona un juego o servidor alternativo ('Rob Run'), no es el juego Rust oficial ni aporta información relevante para la comunidad específica de Rust."
     },
     {
-      "post_id": "2127912923561648272",
-      "score": 35,
-      "category": "creator",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Mención a otro creador (NexxuzHD) con contenido gráfico o de meme, pero con escasa relevancia informativa o de participación directa para CalaveraGaming."
-    },
-    {
       "post_id": "2102836402421387646",
       "score": 30,
       "category": "event",
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Anuncio del evento Rust Isles por Abe."
-    },
-    {
-      "post_id": "2128583486759907743",
-      "score": 30,
-      "category": "community",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Expresión corta y simple de afecto por el juego ('I love Rust') retuiteada por RustSpain, sin contenido sustancial para analizar o responder."
     },
     {
       "post_id": "2128538291838615984",
@@ -243,14 +251,6 @@
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Es un aviso de directo genérico de otro creador sin especificar detalles que aporten valor directo a CalaveraGaming."
-    },
-    {
-      "post_id": "2127930602745667817",
-      "score": 25,
-      "category": "gameplay",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Promoción de directo de otro juego o modo ajeno al foco principal de Rust ('Rob Run'), por lo que no aporta valor al nicho."
     },
     {
       "post_id": "2127588804697727188",
@@ -309,12 +309,12 @@
       "reason": "La publicación no menciona explícitamente contenido de Rust ni aporta información relevante para el nicho del creador, por lo que recibe una puntuación baja."
     },
     {
-      "post_id": "2123133376588841322",
+      "post_id": "2129270333370962278",
       "score": 10,
-      "category": "creator",
+      "category": "other",
       "priority": "low",
       "recommended_action": "ignore",
-      "reason": "Aviso de directo de Project Zomboid, fuera de la temática de Rust."
+      "reason": "Publicación sobre un festival general de creadores sin relación directa con el juego Rust."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "updated_at": "2026-12-05T14:03:39.340737+00:00",
+  "updated_at": "2026-12-06T06:13:16.121869+00:00",
   "total": 39,
   "posts": [
     {
@@ -14,8 +14,8 @@
       "created_at": "2026-09-23T19:04:01.000Z",
       "replies": 76,
       "reposts": 123,
-      "likes": 1238,
-      "views": 384785,
+      "likes": 1239,
+      "views": 385119,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -35,7 +35,7 @@
       "replies": 5,
       "reposts": 8,
       "likes": 119,
-      "views": 23971,
+      "views": 23986,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -91,7 +91,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 5,
-      "views": 2007,
+      "views": 2072,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -109,7 +109,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 5,
-      "views": 2094,
+      "views": 2162,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -130,7 +130,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 3,
-      "views": 1513,
+      "views": 1556,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -151,7 +151,7 @@
       "replies": 0,
       "reposts": 2,
       "likes": 34,
-      "views": 7686,
+      "views": 7741,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -188,8 +188,26 @@
       "created_at": "2026-12-03T22:13:59.000Z",
       "replies": 2,
       "reposts": 2,
-      "likes": 5,
-      "views": 616,
+      "likes": 6,
+      "views": 661,
+      "monitored_by": [
+        {
+          "account_id": "779120759000137728",
+          "account_type": "server"
+        }
+      ]
+    },
+    {
+      "id": "2129380947238027504",
+      "author_id": "779120759000137728",
+      "text": "¿Qué es lo que más os gusta de los servidores de entrenamiento? Es para un amigo.",
+      "url": "https://x.com/RustSpain_com/status/2129380947238027504",
+      "expanded_urls": [],
+      "created_at": "2026-12-06T01:02:34.000Z",
+      "replies": 0,
+      "reposts": 0,
+      "likes": 3,
+      "views": 319,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -207,9 +225,9 @@
       ],
       "created_at": "2026-12-04T21:27:13.000Z",
       "replies": 0,
-      "reposts": 926,
+      "reposts": 1020,
       "likes": 0,
-      "views": 21,
+      "views": 23,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -228,8 +246,8 @@
       "created_at": "2026-12-04T01:26:52.000Z",
       "replies": 0,
       "reposts": 0,
-      "likes": 4,
-      "views": 339,
+      "likes": 5,
+      "views": 370,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -256,20 +274,23 @@
       ]
     },
     {
-      "id": "2128583486759907743",
-      "author_id": "779120759000137728",
-      "text": "RT @TheNotoriousRIN: I love Rust",
-      "url": "https://x.com/RustSpain_com/status/2128583486759907743",
-      "expanded_urls": [],
-      "created_at": "2026-12-03T20:13:45.000Z",
-      "replies": 0,
-      "reposts": 5,
-      "likes": 0,
-      "views": 18,
+      "id": "2129229338625106304",
+      "author_id": "1542707718",
+      "text": "Twitch Rivals is back for one last competition of the year - Team Battle VII is almost here! ⚔️☢️☠️\n\nCheck out the exclusive Twitch Rivals Drops, available Dec 9th-13th.\n\nFull schedule and team list from Twitch here: https://t.co/QAUZfej62q\n\n@TwitchRivals https://t.co/V0UPfgxYQT",
+      "url": "https://x.com/playrust/status/2129229338625106304",
+      "expanded_urls": [
+        "https://schedule.twitchrivals.com/events/rust-team-battle-vii-JgV3e",
+        "https://twitter.com/playrust/status/2129229338625106304"
+      ],
+      "created_at": "2026-12-05T15:00:08.000Z",
+      "replies": 16,
+      "reposts": 72,
+      "likes": 548,
+      "views": 58131,
       "monitored_by": [
         {
-          "account_id": "779120759000137728",
-          "account_type": "server"
+          "account_id": "1542707718",
+          "account_type": "official"
         }
       ]
     },
@@ -280,10 +301,10 @@
       "url": "https://x.com/playrust/status/2128932299853140167",
       "expanded_urls": [],
       "created_at": "2026-12-04T19:19:48.000Z",
-      "replies": 14,
+      "replies": 18,
       "reposts": 4,
-      "likes": 73,
-      "views": 13709,
+      "likes": 89,
+      "views": 16835,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -301,7 +322,7 @@
       "replies": 0,
       "reposts": 11,
       "likes": 0,
-      "views": 2433,
+      "views": 2659,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -318,10 +339,10 @@
         "https://rust.facepunch.com/news/skin-deep"
       ],
       "created_at": "2026-12-03T18:30:18.000Z",
-      "replies": 36,
+      "replies": 37,
       "reposts": 18,
-      "likes": 139,
-      "views": 27915,
+      "likes": 141,
+      "views": 29134,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -341,28 +362,7 @@
       "replies": 75,
       "reposts": 17,
       "likes": 425,
-      "views": 63223,
-      "monitored_by": [
-        {
-          "account_id": "1542707718",
-          "account_type": "official"
-        }
-      ]
-    },
-    {
-      "id": "2127417317805932595",
-      "author_id": "1542707718",
-      "text": "The Official Rust X @epicdeskshop Collection. 🖥️☢️🖼️\n\nLevel up your setup with these exclusive, limited-edition Rust-themed desk mats. Secure yours before they sell out!\n\nhttps://t.co/LOWWWV1D33 https://t.co/IFKRR8Y80M",
-      "url": "https://x.com/playrust/status/2127417317805932595",
-      "expanded_urls": [
-        "https://epicdesk.shop/collections/rust",
-        "https://twitter.com/playrust/status/2127417317805932595"
-      ],
-      "created_at": "2026-11-30T14:59:48.000Z",
-      "replies": 9,
-      "reposts": 6,
-      "likes": 106,
-      "views": 20548,
+      "views": 63822,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -381,8 +381,8 @@
       "created_at": "2026-12-03T21:37:25.000Z",
       "replies": 7,
       "reposts": 2,
-      "likes": 79,
-      "views": 5429,
+      "likes": 80,
+      "views": 5507,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -402,7 +402,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 5,
-      "views": 311,
+      "views": 332,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -422,7 +422,7 @@
       "replies": 0,
       "reposts": 1,
       "likes": 3,
-      "views": 516,
+      "views": 529,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -440,7 +440,7 @@
       "replies": 1,
       "reposts": 2,
       "likes": 16,
-      "views": 1145,
+      "views": 1156,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -458,7 +458,7 @@
       "replies": 18,
       "reposts": 0,
       "likes": 36,
-      "views": 5618,
+      "views": 5630,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -496,7 +496,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 0,
-      "views": 106,
+      "views": 107,
       "monitored_by": [
         {
           "account_id": "3085086228",
@@ -552,10 +552,30 @@
       "replies": 4,
       "reposts": 2,
       "likes": 38,
-      "views": 12179,
+      "views": 12191,
       "monitored_by": [
         {
           "account_id": "3085086228",
+          "account_type": "streamer"
+        }
+      ]
+    },
+    {
+      "id": "2129276293585768774",
+      "author_id": "736974333424369664",
+      "text": "áESTAMOS ON 🔴\n\nPues vamos al vicio que es Sábado, jugaremos a un juego que muchos dicen que está muriendo RUST ...\n\nhttps://t.co/6f3pAsop73",
+      "url": "https://x.com/Agustabell212/status/2129276293585768774",
+      "expanded_urls": [
+        "https://kick.com/agustabell212"
+      ],
+      "created_at": "2026-12-05T18:06:43.000Z",
+      "replies": 1,
+      "reposts": 4,
+      "likes": 37,
+      "views": 2855,
+      "monitored_by": [
+        {
+          "account_id": "736974333424369664",
           "account_type": "streamer"
         }
       ]
@@ -572,7 +592,7 @@
       "replies": 0,
       "reposts": 2,
       "likes": 23,
-      "views": 2264,
+      "views": 2303,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -592,7 +612,7 @@
       "replies": 0,
       "reposts": 1,
       "likes": 22,
-      "views": 1749,
+      "views": 1776,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -612,7 +632,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 18,
-      "views": 1905,
+      "views": 1920,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -632,7 +652,7 @@
       "replies": 1,
       "reposts": 2,
       "likes": 30,
-      "views": 2099,
+      "views": 2108,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -641,21 +661,41 @@
       ]
     },
     {
-      "id": "2123133376588841322",
-      "author_id": "736974333424369664",
-      "text": "ESTAMOS ON 🔴\n\nArrancamos noche de Project Zomboid y después wardgos.\n\nhttps://t.co/6f3pAsoWWB",
-      "url": "https://x.com/Agustabell212/status/2123133376588841322",
+      "id": "2129303884082339908",
+      "author_id": "792712514429673472",
+      "text": "GORDO RUST CON 10K HORAS USANDO ARCO 💀 https://t.co/KQluXhwMf9",
+      "url": "https://x.com/nazegamingtv/status/2129303884082339908",
       "expanded_urls": [
-        "https://kick.com/agustabell212"
+        "https://twitter.com/nazegamingtv/status/2129303884082339908"
       ],
-      "created_at": "2026-11-18T19:16:57.000Z",
-      "replies": 0,
-      "reposts": 2,
-      "likes": 36,
-      "views": 1967,
+      "created_at": "2026-12-05T19:56:21.000Z",
+      "replies": 1,
+      "reposts": 0,
+      "likes": 11,
+      "views": 967,
       "monitored_by": [
         {
-          "account_id": "736974333424369664",
+          "account_id": "792712514429673472",
+          "account_type": "streamer"
+        }
+      ]
+    },
+    {
+      "id": "2129270333370962278",
+      "author_id": "792712514429673472",
+      "text": "Faltan 7 dias para ir al #festivalgeneracion a conocer a Spreen y el Rubius en persona\nme ayudan dejando un like, rt y comentando :,D https://t.co/R7KllWTz3o",
+      "url": "https://x.com/nazegamingtv/status/2129270333370962278",
+      "expanded_urls": [
+        "https://twitter.com/nazegamingtv/status/2129270333370962278"
+      ],
+      "created_at": "2026-12-05T17:43:02.000Z",
+      "replies": 1,
+      "reposts": 0,
+      "likes": 7,
+      "views": 462,
+      "monitored_by": [
+        {
+          "account_id": "792712514429673472",
           "account_type": "streamer"
         }
       ]
@@ -672,7 +712,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 4,
-      "views": 225,
+      "views": 262,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -692,7 +732,7 @@
       "replies": 0,
       "reposts": 1,
       "likes": 2,
-      "views": 105,
+      "views": 114,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -711,48 +751,8 @@
       "created_at": "2026-12-03T17:14:09.000Z",
       "replies": 0,
       "reposts": 0,
-      "likes": 2,
-      "views": 204,
-      "monitored_by": [
-        {
-          "account_id": "792712514429673472",
-          "account_type": "streamer"
-        }
-      ]
-    },
-    {
-      "id": "2127930602745667817",
-      "author_id": "792712514429673472",
-      "text": "LLEGANDO A 100 RUNS EN ROB RUN!!! ENTRA FACHA! https://t.co/Z0lu8DX092",
-      "url": "https://x.com/nazegamingtv/status/2127930602745667817",
-      "expanded_urls": [
-        "https://kick.com/naze"
-      ],
-      "created_at": "2026-12-02T00:59:25.000Z",
-      "replies": 0,
-      "reposts": 0,
-      "likes": 2,
-      "views": 292,
-      "monitored_by": [
-        {
-          "account_id": "792712514429673472",
-          "account_type": "streamer"
-        }
-      ]
-    },
-    {
-      "id": "2127912923561648272",
-      "author_id": "792712514429673472",
-      "text": "nexus diselooo @NexxuzHD 🦖 https://t.co/3Tb8vJz5ng",
-      "url": "https://x.com/nazegamingtv/status/2127912923561648272",
-      "expanded_urls": [
-        "https://twitter.com/nazegamingtv/status/2127912923561648272"
-      ],
-      "created_at": "2026-12-01T23:49:10.000Z",
-      "replies": 3,
-      "reposts": 0,
-      "likes": 180,
-      "views": 3673,
+      "likes": 3,
+      "views": 210,
       "monitored_by": [
         {
           "account_id": "792712514429673472",

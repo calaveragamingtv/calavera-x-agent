@@ -62,8 +62,8 @@
           "payload": null
         }
       },
-      "likes": 1238,
-      "views": 384785,
+      "likes": 1239,
+      "views": 385119,
       "replies": 76,
       "reposts": 123
     },
@@ -134,7 +134,7 @@
         }
       },
       "likes": 119,
-      "views": 23971,
+      "views": 23986,
       "replies": 5,
       "reposts": 8
     },
@@ -5376,7 +5376,7 @@
         }
       },
       "likes": 30,
-      "views": 2099,
+      "views": 2108,
       "replies": 1,
       "reposts": 2
     },
@@ -5777,7 +5777,7 @@
         }
       },
       "likes": 18,
-      "views": 1905,
+      "views": 1920,
       "replies": 0,
       "reposts": 0
     },
@@ -6580,7 +6580,7 @@
         }
       },
       "likes": 22,
-      "views": 1749,
+      "views": 1776,
       "replies": 0,
       "reposts": 1
     },
@@ -6982,7 +6982,7 @@
         }
       },
       "likes": 23,
-      "views": 2264,
+      "views": 2303,
       "replies": 0,
       "reposts": 2
     },
@@ -7702,7 +7702,7 @@
         }
       },
       "likes": 36,
-      "views": 5618,
+      "views": 5630,
       "replies": 18,
       "reposts": 0
     },
@@ -7972,7 +7972,7 @@
         }
       },
       "likes": 38,
-      "views": 12179,
+      "views": 12191,
       "replies": 4,
       "reposts": 2
     },
@@ -8490,7 +8490,7 @@
         }
       },
       "likes": 425,
-      "views": 63223,
+      "views": 63822,
       "replies": 75,
       "reposts": 17
     },
@@ -8813,7 +8813,7 @@
         }
       },
       "likes": 0,
-      "views": 106,
+      "views": 107,
       "replies": 0,
       "reposts": 0
     },
@@ -8885,7 +8885,7 @@
         }
       },
       "likes": 3,
-      "views": 1513,
+      "views": 1556,
       "replies": 1,
       "reposts": 0
     },
@@ -8952,7 +8952,7 @@
         }
       },
       "likes": 34,
-      "views": 7686,
+      "views": 7741,
       "replies": 0,
       "reposts": 2
     },
@@ -9063,17 +9063,17 @@
           "payload": null
         },
         "reply": {
-          "status": "drafted",
-          "attempts": 0,
-          "last_attempt_at": null,
-          "completed_at": null,
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-06T06:13:21.800283+00:00",
+          "completed_at": "2026-12-06T06:13:22.745810+00:00",
           "error": null,
-          "external_id": null,
+          "external_id": "2129459163084603866",
           "payload": {
             "post_id": "2128503044442632518",
             "reply_text": "Siempre viene bien que se arme algo nuevo en la región, ojalá tenga buena opu y aguante sin lag el primer día de wipe.",
-            "generated_at": "2026-12-03T18:18:16.388457+00:00",
-            "stage": "drafted"
+            "mode": "live",
+            "stage": "completed"
           }
         },
         "repost": {
@@ -9087,7 +9087,7 @@
         }
       },
       "likes": 3,
-      "views": 516,
+      "views": 529,
       "replies": 0,
       "reposts": 1
     },
@@ -9147,7 +9147,7 @@
         }
       },
       "likes": 16,
-      "views": 1145,
+      "views": 1156,
       "replies": 1,
       "reposts": 2
     },
@@ -9268,8 +9268,8 @@
           "payload": null
         }
       },
-      "likes": 2,
-      "views": 204,
+      "likes": 3,
+      "views": 210,
       "replies": 0,
       "reposts": 0
     },
@@ -9329,7 +9329,7 @@
         }
       },
       "likes": 5,
-      "views": 2007,
+      "views": 2072,
       "replies": 0,
       "reposts": 0
     },
@@ -9389,7 +9389,7 @@
         }
       },
       "likes": 5,
-      "views": 2094,
+      "views": 2162,
       "replies": 0,
       "reposts": 0
     },
@@ -9453,8 +9453,8 @@
           "payload": null
         }
       },
-      "likes": 5,
-      "views": 616,
+      "likes": 6,
+      "views": 661,
       "replies": 2,
       "reposts": 2
     },
@@ -9515,8 +9515,8 @@
           "payload": null
         }
       },
-      "likes": 4,
-      "views": 339,
+      "likes": 5,
+      "views": 370,
       "replies": 0,
       "reposts": 0
     },
@@ -9566,16 +9566,16 @@
           "payload": null
         },
         "repost": {
-          "status": "drafted",
-          "attempts": 0,
-          "last_attempt_at": null,
+          "status": "unknown",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-06T06:13:24.220782+00:00",
           "completed_at": null,
-          "error": null,
+          "error": "Unknown error",
           "external_id": null,
           "payload": {
             "post_id": "2128583516988285008",
-            "generated_at": "2026-12-04T10:15:08.426437+00:00",
-            "stage": "drafted"
+            "mode": "live",
+            "stage": "unknown"
           }
         }
       },
@@ -9770,9 +9770,9 @@
           }
         }
       },
-      "likes": 139,
-      "views": 27915,
-      "replies": 36,
+      "likes": 141,
+      "views": 29134,
+      "replies": 37,
       "reposts": 18
     },
     "2128604543923654712": {
@@ -9832,8 +9832,8 @@
           "payload": null
         }
       },
-      "likes": 79,
-      "views": 5429,
+      "likes": 80,
+      "views": 5507,
       "replies": 7,
       "reposts": 2
     },
@@ -9899,7 +9899,7 @@
         }
       },
       "likes": 5,
-      "views": 311,
+      "views": 332,
       "replies": 1,
       "reposts": 0
     },
@@ -9933,13 +9933,21 @@
       },
       "actions": {
         "like": {
-          "status": "not_started",
+          "status": "drafted",
           "attempts": 0,
           "last_attempt_at": null,
           "completed_at": null,
           "error": null,
           "external_id": null,
-          "payload": null
+          "payload": {
+            "post_id": "2128562548320735430",
+            "reason": "platform_link",
+            "score": 95,
+            "category": "kick",
+            "evaluation_reason": "La publicación contiene un enlace válido a Kick (kick.com) anunciando una transmisión activa.",
+            "generated_at": "2026-12-06T06:13:20.959378+00:00",
+            "stage": "drafted"
+          }
         },
         "reply": {
           "status": "not_started",
@@ -9961,7 +9969,7 @@
         }
       },
       "likes": 2,
-      "views": 105,
+      "views": 114,
       "replies": 0,
       "reposts": 1
     },
@@ -10023,9 +10031,9 @@
         }
       },
       "likes": 0,
-      "views": 21,
+      "views": 23,
       "replies": 0,
-      "reposts": 926
+      "reposts": 1020
     },
     "2128932299853140167": {
       "id": "2128932299853140167",
@@ -10087,9 +10095,9 @@
           "payload": null
         }
       },
-      "likes": 73,
-      "views": 13709,
-      "replies": 14,
+      "likes": 89,
+      "views": 16835,
+      "replies": 18,
       "reposts": 4
     },
     "2128931728324739518": {
@@ -10152,7 +10160,7 @@
         }
       },
       "likes": 0,
-      "views": 2433,
+      "views": 2659,
       "replies": 0,
       "reposts": 11
     },
@@ -10199,6 +10207,221 @@
           }
         },
         "reply": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-06T06:13:22.755756+00:00",
+          "completed_at": "2026-12-06T06:13:23.512482+00:00",
+          "error": null,
+          "external_id": "2129459166330912781",
+          "payload": {
+            "post_id": "2128975467201913044",
+            "reply_text": "Jugando solo y con update nueva, mas masoquista imposible jajaja. Exitazos con el stream loco",
+            "mode": "live",
+            "stage": "completed"
+          }
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 4,
+      "views": 262,
+      "replies": 0,
+      "reposts": 0
+    },
+    "2129380947238027504": {
+      "id": "2129380947238027504",
+      "author_id": "779120759000137728",
+      "text": "¿Qué es lo que más os gusta de los servidores de entrenamiento? Es para un amigo.",
+      "url": "https://x.com/RustSpain_com/status/2129380947238027504",
+      "created_at": "2026-12-06T01:02:34.000Z",
+      "expanded_urls": [],
+      "monitored_by": [
+        {
+          "account_id": "779120759000137728",
+          "account_type": "server"
+        }
+      ],
+      "first_seen_at": "2026-12-06T06:13:16.126942+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2129380947238027504",
+          "score": 65,
+          "category": "discussion",
+          "priority": "medium",
+          "recommended_action": "reply",
+          "reason": "Pregunta directa sobre servidores de entrenamiento en Rust ideal para debatir y aportar la experiencia propia de CalaveraGaming."
+        },
+        "completed_at": "2026-12-06T06:13:17.822925+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-06T06:13:20.987451+00:00",
+          "completed_at": "2026-12-06T06:13:21.790456+00:00",
+          "error": null,
+          "external_id": "2129459159099904305",
+          "payload": {
+            "post_id": "2129380947238027504",
+            "reply_text": "Entrar a un UKN a calentar la muñeca antes del wipe y salir frustrado porque te pegan hasta en el dni jajaja. Clásico.",
+            "mode": "live",
+            "stage": "completed"
+          }
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 3,
+      "views": 319,
+      "replies": 0,
+      "reposts": 0
+    },
+    "2129229338625106304": {
+      "id": "2129229338625106304",
+      "author_id": "1542707718",
+      "text": "Twitch Rivals is back for one last competition of the year - Team Battle VII is almost here! ⚔️☢️☠️\n\nCheck out the exclusive Twitch Rivals Drops, available Dec 9th-13th.\n\nFull schedule and team list from Twitch here: https://t.co/QAUZfej62q\n\n@TwitchRivals https://t.co/V0UPfgxYQT",
+      "url": "https://x.com/playrust/status/2129229338625106304",
+      "created_at": "2026-12-05T15:00:08.000Z",
+      "expanded_urls": [
+        "https://schedule.twitchrivals.com/events/rust-team-battle-vii-JgV3e",
+        "https://twitter.com/playrust/status/2129229338625106304"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "1542707718",
+          "account_type": "official"
+        }
+      ],
+      "first_seen_at": "2026-12-06T06:13:16.126969+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2129229338625106304",
+          "score": 95,
+          "category": "official_news",
+          "priority": "high",
+          "recommended_action": "repost",
+          "reason": "Anuncio oficial de Facepunch sobre Twitch Rivals Team Battle VII y drops exclusivos, con alto impacto en la comunidad de Rust."
+        },
+        "completed_at": "2026-12-06T06:13:17.885765+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "drafted",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": {
+            "post_id": "2129229338625106304",
+            "reason": "interesting_post",
+            "score": 95,
+            "category": "twitch",
+            "evaluation_reason": "La publicación contiene un enlace válido a la plataforma Twitch (twitchrivals.com) relacionado con el anuncio oficial de Twitch Rivals y Drops de Rust.",
+            "generated_at": "2026-12-06T06:13:20.978160+00:00",
+            "stage": "drafted"
+          }
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-06T06:13:23.522553+00:00",
+          "completed_at": "2026-12-06T06:13:24.210865+00:00",
+          "error": null,
+          "external_id": "2129229338625106304",
+          "payload": {
+            "post_id": "2129229338625106304",
+            "mode": "live",
+            "stage": "completed"
+          }
+        }
+      },
+      "likes": 548,
+      "views": 58131,
+      "replies": 16,
+      "reposts": 72
+    },
+    "2129276293585768774": {
+      "id": "2129276293585768774",
+      "author_id": "736974333424369664",
+      "text": "áESTAMOS ON 🔴\n\nPues vamos al vicio que es Sábado, jugaremos a un juego que muchos dicen que está muriendo RUST ...\n\nhttps://t.co/6f3pAsop73",
+      "url": "https://x.com/Agustabell212/status/2129276293585768774",
+      "created_at": "2026-12-05T18:06:43.000Z",
+      "expanded_urls": [
+        "https://kick.com/agustabell212"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "736974333424369664",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-06T06:13:16.127022+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2129276293585768774",
+          "score": 50,
+          "category": "community",
+          "priority": "medium",
+          "recommended_action": "ignore",
+          "reason": "Directo de un creador sobre Rust tocando el tema de si el juego está muriendo, pero no ofrece una oportunidad clara de participación única."
+        },
+        "completed_at": "2026-12-06T06:13:17.895216+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "drafted",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": {
+            "post_id": "2129276293585768774",
+            "reason": "platform_link",
+            "score": 90,
+            "category": "kick",
+            "evaluation_reason": "La publicación incluye un enlace válido a Kick (kick.com) de un streamer que anuncia transmisión en vivo del juego Rust.",
+            "generated_at": "2026-12-06T06:13:20.969052+00:00",
+            "stage": "drafted"
+          }
+        },
+        "reply": {
           "status": "not_started",
           "attempts": 0,
           "last_attempt_at": null,
@@ -10217,9 +10440,133 @@
           "payload": null
         }
       },
-      "likes": 4,
-      "views": 225,
-      "replies": 0,
+      "likes": 37,
+      "views": 2855,
+      "replies": 1,
+      "reposts": 4
+    },
+    "2129303884082339908": {
+      "id": "2129303884082339908",
+      "author_id": "792712514429673472",
+      "text": "GORDO RUST CON 10K HORAS USANDO ARCO 💀 https://t.co/KQluXhwMf9",
+      "url": "https://x.com/nazegamingtv/status/2129303884082339908",
+      "created_at": "2026-12-05T19:56:21.000Z",
+      "expanded_urls": [
+        "https://twitter.com/nazegamingtv/status/2129303884082339908"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "792712514429673472",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-06T06:13:16.127040+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2129303884082339908",
+          "score": 45,
+          "category": "gameplay",
+          "priority": "medium",
+          "recommended_action": "ignore",
+          "reason": "Clip de gameplay humorístico relacionado con Rust, pero con escaso margen para un aporte sustancial por parte de la cuenta."
+        },
+        "completed_at": "2026-12-06T06:13:17.904370+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 11,
+      "views": 967,
+      "replies": 1,
+      "reposts": 0
+    },
+    "2129270333370962278": {
+      "id": "2129270333370962278",
+      "author_id": "792712514429673472",
+      "text": "Faltan 7 dias para ir al #festivalgeneracion a conocer a Spreen y el Rubius en persona\nme ayudan dejando un like, rt y comentando :,D https://t.co/R7KllWTz3o",
+      "url": "https://x.com/nazegamingtv/status/2129270333370962278",
+      "created_at": "2026-12-05T17:43:02.000Z",
+      "expanded_urls": [
+        "https://twitter.com/nazegamingtv/status/2129270333370962278"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "792712514429673472",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-06T06:13:16.127046+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2129270333370962278",
+          "score": 10,
+          "category": "other",
+          "priority": "low",
+          "recommended_action": "ignore",
+          "reason": "Publicación sobre un festival general de creadores sin relación directa con el juego Rust."
+        },
+        "completed_at": "2026-12-06T06:13:17.913361+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 7,
+      "views": 462,
+      "replies": 1,
       "reposts": 0
     }
   }

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05T06:09:41.736540+00:00",
-  "total": 156,
+  "updated_at": "2026-12-06T06:13:20.955136+00:00",
+  "total": 161,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1093,6 +1093,41 @@
       "score": 30,
       "category": "other",
       "reason": "Repost genérico con escaso contenido informativo o de interacción valiosa."
+    },
+    "2129229338625106304": {
+      "post_id": "2129229338625106304",
+      "should_like": true,
+      "score": 95,
+      "category": "twitch",
+      "reason": "La publicación contiene un enlace válido a la plataforma Twitch (twitchrivals.com) relacionado con el anuncio oficial de Twitch Rivals y Drops de Rust."
+    },
+    "2129276293585768774": {
+      "post_id": "2129276293585768774",
+      "should_like": true,
+      "score": 90,
+      "category": "kick",
+      "reason": "La publicación incluye un enlace válido a Kick (kick.com) de un streamer que anuncia transmisión en vivo del juego Rust."
+    },
+    "2129380947238027504": {
+      "post_id": "2129380947238027504",
+      "should_like": true,
+      "score": 78,
+      "category": "rust",
+      "reason": "La publicación propone una pregunta constructiva sobre servidores de entrenamiento en Rust, fomentando la participación de la comunidad de jugadores."
+    },
+    "2129303884082339908": {
+      "post_id": "2129303884082339908",
+      "should_like": true,
+      "score": 76,
+      "category": "rust",
+      "reason": "El contenido ofrece un enfoque humorístico sobre situaciones típicas y recurrentes dentro de la comunidad de jugadores de Rust."
+    },
+    "2129270333370962278": {
+      "post_id": "2129270333370962278",
+      "should_like": false,
+      "score": 60,
+      "category": "community",
+      "reason": "La publicación solicita interacción de forma directa pidiendo likes y retweets, lo cual reduce su valor genuino como contenido original."
     }
   }
 }
