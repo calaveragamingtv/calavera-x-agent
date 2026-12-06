@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-05",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "totals": {
+    "like": 3,
+    "reply": 3,
+    "repost": 3,
+    "analyzed": 4,
+    "failed": 0,
+    "drafted": 0,
+    "interactions": 9
+  },
+  "actions": {
+    "like": [
+      {
+        "post_id": "2128549837696102767",
+        "author": "Rustafied",
+        "text": "Our update stream is live! https://t.co/sy7FqY4fD0 https://t.co/gJR1ZsyhD2",
+        "post_url": "https://x.com/Rustafied/status/2128549837696102767",
+        "action_url": "https://x.com/Rustafied/status/2128549837696102767",
+        "completed_at": "03:09:49",
+        "reply_text": null
+      },
+      {
+        "post_id": "2128566579939905621",
+        "author": "deowasd",
+        "text": "SALVANDO EL RUST EN VIVO https://t.co/pcHbgAf3WU JUEGO BIEN DE GUAPO, LLORONES AL ROBRUN PORFA",
+        "post_url": "https://x.com/deowasd/status/2128566579939905621",
+        "action_url": "https://x.com/deowasd/status/2128566579939905621",
+        "completed_at": "03:09:48",
+        "reply_text": null
+      },
+      {
+        "post_id": "2128975467201913044",
+        "author": "nazegamingtv",
+        "text": "YA EN DIRECTO JUGANDO RUST SOLO CON NUEVA UPDATE, VENI A SALUDAR!!! https://t.co/Z0lu8DX092",
+        "post_url": "https://x.com/nazegamingtv/status/2128975467201913044",
+        "action_url": "https://x.com/nazegamingtv/status/2128975467201913044",
+        "completed_at": "03:09:50",
+        "reply_text": null
+      }
+    ],
+    "reply": [
+      {
+        "post_id": "2128549837696102767",
+        "author": "Rustafied",
+        "text": "Our update stream is live! https://t.co/sy7FqY4fD0 https://t.co/gJR1ZsyhD2",
+        "post_url": "https://x.com/Rustafied/status/2128549837696102767",
+        "action_url": "https://x.com/i/status/2129095852757332000",
+        "completed_at": "03:09:42",
+        "reply_text": "Let's see what broke the game this time 😂"
+      },
+      {
+        "post_id": "2128613745794359654",
+        "author": "RustSpain_com",
+        "text": "Lo habéis pedido siempre, este mes (aunque en un mal momento) lo hemos lanzado...\n\nDale una oportunidad, en la sección de comunidad: RustSpain Vanilla Monthly.\n\nSi eres de los que prefieren que no wipee el server en todo el mes, jugar con tranquilidad y en cualquier momento este es tu sitio.",
+        "post_url": "https://x.com/RustSpain_com/status/2128613745794359654",
+        "action_url": "https://x.com/i/status/2129095859774063014",
+        "completed_at": "03:09:44",
+        "reply_text": "Un mensual sin wipes es jugársela a que medio mapa quede tapado de bases abandonadas a las dos semanas, pero para entrar a chill sin farmear como enfermo cada jueves sirve bastante."
+      },
+      {
+        "post_id": "2128932299853140167",
+        "author": "playrust",
+        "text": "More displays of skill, more drama, and more Drops.",
+        "post_url": "https://x.com/playrust/status/2128932299853140167",
+        "action_url": "https://x.com/i/status/2129095856376729795",
+        "completed_at": "03:09:43",
+        "reply_text": "Ready for the drop chaos and base defenses. Let's see what this event brings!"
+      }
+    ],
+    "repost": [
+      {
+        "post_id": "2128514829275341175",
+        "author": "Rustafied",
+        "text": "Update time! https://t.co/p86nnIPH7z https://t.co/uaphe6yjQf",
+        "post_url": "https://x.com/Rustafied/status/2128514829275341175",
+        "action_url": "https://x.com/Rustafied/status/2128514829275341175",
+        "completed_at": "03:09:45",
+        "reply_text": null
+      },
+      {
+        "post_id": "2128557455483248976",
+        "author": "playrust",
+        "text": "The 'Skin Deep' update is now live! ✒️☢️☔\n\nThis month's update brings celebrations for Rust's 13th birthday, as well as Tattoos, Improved Rain, a Tech Tree Reshuffle, Rust Premium, Twitch Rivals, plus many bug fixes, optimisations, quality of life improvements, and more news!\n\nRead more on our DevBlog: https://t.co/Zn1yjygrvr",
+        "post_url": "https://x.com/playrust/status/2128557455483248976",
+        "action_url": "https://x.com/playrust/status/2128557455483248976",
+        "completed_at": "03:09:46",
+        "reply_text": null
+      },
+      {
+        "post_id": "2128931728324739518",
+        "author": "playrust",
+        "text": "RT @TwitchRivals: Everyone’s friendly until the first rock lands. The island is back. 🏝️ \n\n📍 @playrust Team Battle VII on Twitch Rivals\n🗓️…",
+        "post_url": "https://x.com/playrust/status/2128931728324739518",
+        "action_url": "https://x.com/playrust/status/2128931728324739518",
+        "completed_at": "03:09:46",
+        "reply_text": null
+      }
+    ]
+  }
+}
