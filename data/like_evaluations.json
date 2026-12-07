@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T06:08:20.501466+00:00",
-  "total": 165,
+  "updated_at": "2026-12-07T14:11:41.682984+00:00",
+  "total": 166,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1156,6 +1156,13 @@
       "score": 85,
       "category": "rust",
       "reason": "La publicación difunde la actualización oficial Skin Deep Update de Rust, aportando información relevante y de interés para la comunidad de jugadores."
+    },
+    "2129934864296362103": {
+      "post_id": "2129934864296362103",
+      "should_like": true,
+      "score": 95,
+      "category": "kick",
+      "reason": "La publicación incluye un enlace válido a la plataforma Kick, cumpliendo con la prioridad establecida para plataformas de contenido."
     }
   }
 }

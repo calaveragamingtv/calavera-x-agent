@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "updated_at": "2026-12-07T06:08:16.164076+00:00",
+  "updated_at": "2026-12-07T14:11:34.271005+00:00",
   "total": 39,
   "posts": [
     {
@@ -15,7 +15,7 @@
       "replies": 76,
       "reposts": 123,
       "likes": 1240,
-      "views": 385474,
+      "views": 385561,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -35,7 +35,7 @@
       "replies": 5,
       "reposts": 8,
       "likes": 119,
-      "views": 23998,
+      "views": 24011,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -91,7 +91,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 5,
-      "views": 2093,
+      "views": 2098,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -109,7 +109,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 5,
-      "views": 2181,
+      "views": 2187,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -130,7 +130,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 3,
-      "views": 1571,
+      "views": 1572,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -151,7 +151,7 @@
       "replies": 0,
       "reposts": 2,
       "likes": 34,
-      "views": 7764,
+      "views": 7769,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -189,7 +189,7 @@
       "replies": 2,
       "reposts": 2,
       "likes": 6,
-      "views": 708,
+      "views": 714,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -205,7 +205,7 @@
       "expanded_urls": [],
       "created_at": "2026-12-06T17:17:41.000Z",
       "replies": 0,
-      "reposts": 7,
+      "reposts": 9,
       "likes": 0,
       "views": 11,
       "monitored_by": [
@@ -224,8 +224,8 @@
       "created_at": "2026-12-06T01:02:34.000Z",
       "replies": 1,
       "reposts": 0,
-      "likes": 4,
-      "views": 914,
+      "likes": 5,
+      "views": 959,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -265,7 +265,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 5,
-      "views": 395,
+      "views": 399,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -282,10 +282,10 @@
         "https://twitter.com/playrust/status/2129621849369629123"
       ],
       "created_at": "2026-12-06T16:59:50.000Z",
-      "replies": 17,
-      "reposts": 7,
-      "likes": 95,
-      "views": 14173,
+      "replies": 18,
+      "reposts": 9,
+      "likes": 123,
+      "views": 17456,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -303,10 +303,10 @@
         "https://twitter.com/playrust/status/2129229338625106304"
       ],
       "created_at": "2026-12-05T15:00:08.000Z",
-      "replies": 18,
-      "reposts": 80,
-      "likes": 619,
-      "views": 73881,
+      "replies": 19,
+      "reposts": 82,
+      "likes": 631,
+      "views": 78711,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -324,7 +324,7 @@
       "replies": 18,
       "reposts": 5,
       "likes": 93,
-      "views": 18248,
+      "views": 18442,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -342,7 +342,7 @@
       "replies": 0,
       "reposts": 11,
       "likes": 0,
-      "views": 2787,
+      "views": 2813,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -362,7 +362,7 @@
       "replies": 38,
       "reposts": 17,
       "likes": 140,
-      "views": 29865,
+      "views": 30025,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -382,7 +382,7 @@
       "replies": 7,
       "reposts": 2,
       "likes": 80,
-      "views": 5551,
+      "views": 5564,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -402,7 +402,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 5,
-      "views": 351,
+      "views": 354,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -422,7 +422,7 @@
       "replies": 1,
       "reposts": 1,
       "likes": 3,
-      "views": 556,
+      "views": 563,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -440,7 +440,7 @@
       "replies": 1,
       "reposts": 2,
       "likes": 16,
-      "views": 1171,
+      "views": 1176,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -458,7 +458,7 @@
       "replies": 18,
       "reposts": 0,
       "likes": 36,
-      "views": 5657,
+      "views": 5663,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -496,7 +496,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 0,
-      "views": 112,
+      "views": 115,
       "monitored_by": [
         {
           "account_id": "3085086228",
@@ -534,7 +534,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 3,
-      "views": 454,
+      "views": 455,
       "monitored_by": [
         {
           "account_id": "3085086228",
@@ -552,10 +552,30 @@
       "replies": 4,
       "reposts": 2,
       "likes": 38,
-      "views": 12210,
+      "views": 12219,
       "monitored_by": [
         {
           "account_id": "3085086228",
+          "account_type": "streamer"
+        }
+      ]
+    },
+    {
+      "id": "2129934864296362103",
+      "author_id": "736974333424369664",
+      "text": "ESTAMOS ON 🔴\n\nPues arrancamos directito que mañana es Festivo asi que toca vicio y quemar a los vecinos ...\n\nhttps://t.co/6f3pAsoWWB",
+      "url": "https://x.com/Agustabell212/status/2129934864296362103",
+      "expanded_urls": [
+        "https://kick.com/agustabell212"
+      ],
+      "created_at": "2026-12-07T13:43:38.000Z",
+      "replies": 0,
+      "reposts": 0,
+      "likes": 4,
+      "views": 691,
+      "monitored_by": [
+        {
+          "account_id": "736974333424369664",
           "account_type": "streamer"
         }
       ]
@@ -571,8 +591,8 @@
       "created_at": "2026-12-06T17:47:05.000Z",
       "replies": 0,
       "reposts": 2,
-      "likes": 25,
-      "views": 1674,
+      "likes": 26,
+      "views": 1824,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -591,8 +611,8 @@
       "created_at": "2026-12-05T18:06:43.000Z",
       "replies": 1,
       "reposts": 4,
-      "likes": 41,
-      "views": 3967,
+      "likes": 42,
+      "views": 4045,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -612,7 +632,7 @@
       "replies": 0,
       "reposts": 2,
       "likes": 23,
-      "views": 2333,
+      "views": 2339,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -632,27 +652,7 @@
       "replies": 0,
       "reposts": 1,
       "likes": 22,
-      "views": 1797,
-      "monitored_by": [
-        {
-          "account_id": "736974333424369664",
-          "account_type": "streamer"
-        }
-      ]
-    },
-    {
-      "id": "2123829221814313138",
-      "author_id": "736974333424369664",
-      "text": "ESTAMOS ON 🔴\n\nPues arrancamos con el Viernes ...\n\nhttps://t.co/6f3pAsop73",
-      "url": "https://x.com/Agustabell212/status/2123829221814313138",
-      "expanded_urls": [
-        "https://kick.com/agustabell212"
-      ],
-      "created_at": "2026-11-20T17:21:59.000Z",
-      "replies": 0,
-      "reposts": 0,
-      "likes": 18,
-      "views": 1935,
+      "views": 1801,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -669,10 +669,10 @@
         "https://kick.com/naze"
       ],
       "created_at": "2026-12-06T17:25:09.000Z",
-      "replies": 0,
+      "replies": 1,
       "reposts": 0,
-      "likes": 3,
-      "views": 155,
+      "likes": 4,
+      "views": 175,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -692,7 +692,7 @@
       "replies": 2,
       "reposts": 0,
       "likes": 13,
-      "views": 1351,
+      "views": 1352,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -712,7 +712,7 @@
       "replies": 2,
       "reposts": 1,
       "likes": 10,
-      "views": 593,
+      "views": 609,
       "monitored_by": [
         {
           "account_id": "792712514429673472",

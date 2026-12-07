@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-07T06:08:18.010895+00:00",
+  "analyzed_at": "2026-12-07T14:11:36.775437+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
@@ -205,6 +205,14 @@
       "reason": "Retweet de la publicación sobre el wipe tryhard. Al ser un RT, no aporta valor adicional respecto al tuit original."
     },
     {
+      "post_id": "2129934864296362103",
+      "score": 45,
+      "category": "gameplay",
+      "priority": "medium",
+      "recommended_action": "ignore",
+      "reason": "El post menciona la acción de \"quemar a los vecinos\" lo cual sugiere gameplay de Rust, pero es un anuncio personal de stream de otro usuario y no aporta información relevante, noticias o potencial de interacción directa para CalaveraGaming."
+    },
+    {
       "post_id": "2129303884082339908",
       "score": 45,
       "category": "gameplay",
@@ -267,14 +275,6 @@
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Contenido genérico o de otro juego sin relevancia directa para Rust."
-    },
-    {
-      "post_id": "2123829221814313138",
-      "score": 20,
-      "category": "creator",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Aviso genérico de inicio de directo sin especificar si juega Rust ni aportar valor temático."
     },
     {
       "post_id": "2128964363927101544",
