@@ -1,7 +1,7 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-06T14:13:31.257214+00:00",
-  "model": null,
+  "analyzed_at": "2026-12-07T06:08:18.010895+00:00",
+  "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
     {
@@ -11,6 +11,14 @@
       "priority": "high",
       "recommended_action": "repost",
       "reason": "Publicación directa de Rustafied anunciando la llegada de la actualización mensual. Es información crucial y de máxima actualidad para la comunidad de Rust."
+    },
+    {
+      "post_id": "2129621849369629123",
+      "score": 95,
+      "category": "official_news",
+      "priority": "high",
+      "recommended_action": "repost",
+      "reason": "Anuncio oficial directo de Facepunch sobre la actualización 'Skin Deep' (tatuajes, lluvia, tech tree). Es la noticia más importante para un creador de contenido de Rust."
     },
     {
       "post_id": "2129229338625106304",
@@ -27,14 +35,6 @@
       "priority": "high",
       "recommended_action": "repost",
       "reason": "Es la publicación oficial del lanzamiento de la actualización mensual 'Skin Deep' y el 13° aniversario de Rust. Contiene información crítica sobre nuevas mecánicas que todo creador de contenido de Rust debe difundir."
-    },
-    {
-      "post_id": "2127779708225892723",
-      "score": 95,
-      "category": "official_news",
-      "priority": "high",
-      "recommended_action": "repost",
-      "reason": "Es la noticia oficial de PlayRust sobre la nueva actualización 'Skin Deep', detallando características clave como tatuajes, cambios en la lluvia, el árbol tecnológico y optimizaciones. Es vital para un creador de contenido de Rust."
     },
     {
       "post_id": "2115490600191688909",
@@ -61,12 +61,12 @@
       "reason": "Rustafied transmitiendo en vivo el stream de la actualización. Excelente oportunidad para interactuar y comentar sobre las novedades del parche."
     },
     {
-      "post_id": "2128583516988285008",
+      "post_id": "2129626343419830486",
       "score": 85,
       "category": "official_news",
       "priority": "high",
-      "recommended_action": "repost",
-      "reason": "Retweet oficial del lanzamiento de la update 'Skin Deep' y aniversario, ideal para amplificar el alcance de la noticia en la comunidad hispanohablante."
+      "recommended_action": "ignore",
+      "reason": "Es un retweet del anuncio oficial de la Skin Deep Update. Aunque es relevante, al ser un RT del mismo contenido oficial, se prioriza el tuit original."
     },
     {
       "post_id": "2128932299853140167",
@@ -149,6 +149,14 @@
       "reason": "Aviso sobre un wipe tryhard de Rust con el hashtag #savingrust. Es relevante pero aporta menos información novedosa que los streams o actualizaciones oficiales."
     },
     {
+      "post_id": "2129628221025222727",
+      "score": 55,
+      "category": "creator",
+      "priority": "medium",
+      "recommended_action": "reply",
+      "reason": "Publicación de otro creador anunciando directo de Rust (wipe en dúo). Permite interactuar con colegas del nicho, aunque no aporta información sobre el juego en sí."
+    },
+    {
       "post_id": "2128562548320735430",
       "score": 55,
       "category": "creator",
@@ -163,6 +171,14 @@
       "priority": "medium",
       "recommended_action": "ignore",
       "reason": "Directo en curso de un creador jugando el parche del día del wipe con un tono informal."
+    },
+    {
+      "post_id": "2129633741131661475",
+      "score": 50,
+      "category": "creator",
+      "priority": "medium",
+      "recommended_action": "ignore",
+      "reason": "Twitch de un creador jugando Rust ('Domingo de vicio'). Es relevante por ser contenido del juego, pero ofrece pocas oportunidades de interacción o aporte de valor para CalaveraGaming."
     },
     {
       "post_id": "2129276293585768774",
@@ -229,14 +245,6 @@
       "reason": "Anuncio del evento Rust Isles por Abe."
     },
     {
-      "post_id": "2128538291838615984",
-      "score": 30,
-      "category": "creator",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Contenido de YouTube sobre 'Rob Run' (probablemente Roblox u otro juego), sin relación directa comprobable con Rust según el texto provisto."
-    },
-    {
       "post_id": "2119206284591591697",
       "score": 28,
       "category": "other",
@@ -283,14 +291,6 @@
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Aviso de directo enfocado en otros juegos (Wardgos y Project Zomboid). No guarda relación con Rust."
-    },
-    {
-      "post_id": "2123458136879292460",
-      "score": 15,
-      "category": "other",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Trata sobre Project Zomboid y no guarda relación con Rust."
     },
     {
       "post_id": "2106695712423788928",

@@ -10,8 +10,8 @@
     "created_at": "2026-09-23T19:04:01.000Z",
     "replies": 76,
     "reposts": 123,
-    "likes": 1239,
-    "views": 385238,
+    "likes": 1240,
+    "views": 385474,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -31,7 +31,7 @@
     "replies": 5,
     "reposts": 8,
     "likes": 119,
-    "views": 23989,
+    "views": 23998,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -87,7 +87,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 5,
-    "views": 2077,
+    "views": 2093,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -105,7 +105,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 5,
-    "views": 2168,
+    "views": 2181,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -126,7 +126,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 3,
-    "views": 1560,
+    "views": 1571,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -147,7 +147,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 34,
-    "views": 7745,
+    "views": 7764,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -185,7 +185,25 @@
     "replies": 2,
     "reposts": 2,
     "likes": 6,
-    "views": 686,
+    "views": 708,
+    "monitored_by": [
+      {
+        "account_id": "779120759000137728",
+        "account_type": "server"
+      }
+    ]
+  },
+  {
+    "id": "2129626343419830486",
+    "author_id": "779120759000137728",
+    "text": "RT @playrust: In case you missed it, the Skin Deep Update is now live! This month's update includes the new Tattooing feature, updated rain…",
+    "url": "https://x.com/RustSpain_com/status/2129626343419830486",
+    "expanded_urls": [],
+    "created_at": "2026-12-06T17:17:41.000Z",
+    "replies": 0,
+    "reposts": 7,
+    "likes": 0,
+    "views": 11,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -203,7 +221,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 4,
-    "views": 657,
+    "views": 914,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -221,7 +239,7 @@
     ],
     "created_at": "2026-12-04T21:27:13.000Z",
     "replies": 0,
-    "reposts": 1027,
+    "reposts": 1030,
     "likes": 0,
     "views": 24,
     "monitored_by": [
@@ -243,7 +261,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 5,
-    "views": 379,
+    "views": 395,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -252,20 +270,22 @@
     ]
   },
   {
-    "id": "2128583516988285008",
-    "author_id": "779120759000137728",
-    "text": "RT @playrust: The 'Skin Deep' update is now live! ✒️☢️☔\n\nThis month's update brings celebrations for Rust's 13th birthday, as well as Tatto…",
-    "url": "https://x.com/RustSpain_com/status/2128583516988285008",
-    "expanded_urls": [],
-    "created_at": "2026-12-03T20:13:52.000Z",
-    "replies": 0,
-    "reposts": 18,
-    "likes": 0,
-    "views": 13,
+    "id": "2129621849369629123",
+    "author_id": "1542707718",
+    "text": "In case you missed it, the Skin Deep Update is now live! This month's update includes the new Tattooing feature, updated rain wetness, a Tech Tree reshuffle, optimisations, and more! 🖋️☢️🌴 https://t.co/36E0ILmqlp",
+    "url": "https://x.com/playrust/status/2129621849369629123",
+    "expanded_urls": [
+      "https://twitter.com/playrust/status/2129621849369629123"
+    ],
+    "created_at": "2026-12-06T16:59:50.000Z",
+    "replies": 17,
+    "reposts": 7,
+    "likes": 95,
+    "views": 14173,
     "monitored_by": [
       {
-        "account_id": "779120759000137728",
-        "account_type": "server"
+        "account_id": "1542707718",
+        "account_type": "official"
       }
     ]
   },
@@ -279,10 +299,10 @@
       "https://twitter.com/playrust/status/2129229338625106304"
     ],
     "created_at": "2026-12-05T15:00:08.000Z",
-    "replies": 17,
-    "reposts": 78,
-    "likes": 595,
-    "views": 67029,
+    "replies": 18,
+    "reposts": 80,
+    "likes": 619,
+    "views": 73881,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -298,9 +318,9 @@
     "expanded_urls": [],
     "created_at": "2026-12-04T19:19:48.000Z",
     "replies": 18,
-    "reposts": 4,
-    "likes": 90,
-    "views": 17435,
+    "reposts": 5,
+    "likes": 93,
+    "views": 18248,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -318,7 +338,7 @@
     "replies": 0,
     "reposts": 11,
     "likes": 0,
-    "views": 2703,
+    "views": 2787,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -335,30 +355,10 @@
       "https://rust.facepunch.com/news/skin-deep"
     ],
     "created_at": "2026-12-03T18:30:18.000Z",
-    "replies": 37,
-    "reposts": 18,
-    "likes": 141,
-    "views": 29398,
-    "monitored_by": [
-      {
-        "account_id": "1542707718",
-        "account_type": "official"
-      }
-    ]
-  },
-  {
-    "id": "2127779708225892723",
-    "author_id": "1542707718",
-    "text": "The 'Skin Deep' update goes live Thursday at 19:00 GMT / 14:00 EST! ✒️☢️🙋‍♂️\n\nThis month's patch features:\n- Tattooing\n- Updated rain wetness\n- Tech Tree reshuffle\n- Optimisations and much more! https://t.co/AFjw7LdzJE",
-    "url": "https://x.com/playrust/status/2127779708225892723",
-    "expanded_urls": [
-      "https://twitter.com/playrust/status/2127779708225892723"
-    ],
-    "created_at": "2026-12-01T14:59:49.000Z",
-    "replies": 75,
+    "replies": 38,
     "reposts": 17,
-    "likes": 425,
-    "views": 63983,
+    "likes": 140,
+    "views": 29865,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -378,7 +378,7 @@
     "replies": 7,
     "reposts": 2,
     "likes": 80,
-    "views": 5517,
+    "views": 5551,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -398,7 +398,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 5,
-    "views": 336,
+    "views": 351,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -418,7 +418,7 @@
     "replies": 1,
     "reposts": 1,
     "likes": 3,
-    "views": 533,
+    "views": 556,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -436,7 +436,7 @@
     "replies": 1,
     "reposts": 2,
     "likes": 16,
-    "views": 1162,
+    "views": 1171,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -454,7 +454,7 @@
     "replies": 18,
     "reposts": 0,
     "likes": 36,
-    "views": 5637,
+    "views": 5657,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -492,7 +492,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 0,
-    "views": 107,
+    "views": 112,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -508,7 +508,7 @@
     "expanded_urls": [],
     "created_at": "2026-12-02T00:08:47.000Z",
     "replies": 0,
-    "reposts": 12,
+    "reposts": 13,
     "likes": 0,
     "views": 0,
     "monitored_by": [
@@ -530,7 +530,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 3,
-    "views": 451,
+    "views": 454,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -548,10 +548,30 @@
     "replies": 4,
     "reposts": 2,
     "likes": 38,
-    "views": 12193,
+    "views": 12210,
     "monitored_by": [
       {
         "account_id": "3085086228",
+        "account_type": "streamer"
+      }
+    ]
+  },
+  {
+    "id": "2129633741131661475",
+    "author_id": "736974333424369664",
+    "text": "ESTAMOS ON 🔴\n\nPues Domingo de vicio, a por los vecinos ....\n\nhttps://t.co/6f3pAsop73",
+    "url": "https://x.com/Agustabell212/status/2129633741131661475",
+    "expanded_urls": [
+      "https://kick.com/agustabell212"
+    ],
+    "created_at": "2026-12-06T17:47:05.000Z",
+    "replies": 0,
+    "reposts": 2,
+    "likes": 25,
+    "views": 1674,
+    "monitored_by": [
+      {
+        "account_id": "736974333424369664",
         "account_type": "streamer"
       }
     ]
@@ -567,8 +587,8 @@
     "created_at": "2026-12-05T18:06:43.000Z",
     "replies": 1,
     "reposts": 4,
-    "likes": 38,
-    "views": 3101,
+    "likes": 41,
+    "views": 3967,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -588,7 +608,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 23,
-    "views": 2305,
+    "views": 2333,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -608,7 +628,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 22,
-    "views": 1778,
+    "views": 1797,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -628,7 +648,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 18,
-    "views": 1922,
+    "views": 1935,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -637,21 +657,21 @@
     ]
   },
   {
-    "id": "2123458136879292460",
-    "author_id": "736974333424369664",
-    "text": "ESTAMOS ON 🔴\n\nPues dia 2 de Project Zomboid .42\n\nhttps://t.co/6f3pAsoWWB",
-    "url": "https://x.com/Agustabell212/status/2123458136879292460",
+    "id": "2129628221025222727",
+    "author_id": "792712514429673472",
+    "text": "NUEVO WIPE EN DUO BIEN PICADO! YA EN DIRECTO VENI A SALUDAR https://t.co/Z0lu8DXxYA",
+    "url": "https://x.com/nazegamingtv/status/2129628221025222727",
     "expanded_urls": [
-      "https://kick.com/agustabell212"
+      "https://kick.com/naze"
     ],
-    "created_at": "2026-11-19T16:47:26.000Z",
-    "replies": 1,
-    "reposts": 2,
-    "likes": 30,
-    "views": 2109,
+    "created_at": "2026-12-06T17:25:09.000Z",
+    "replies": 0,
+    "reposts": 0,
+    "likes": 3,
+    "views": 155,
     "monitored_by": [
       {
-        "account_id": "736974333424369664",
+        "account_id": "792712514429673472",
         "account_type": "streamer"
       }
     ]
@@ -668,7 +688,7 @@
     "replies": 2,
     "reposts": 0,
     "likes": 13,
-    "views": 1129,
+    "views": 1351,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -685,10 +705,10 @@
       "https://twitter.com/nazegamingtv/status/2129270333370962278"
     ],
     "created_at": "2026-12-05T17:43:02.000Z",
-    "replies": 1,
-    "reposts": 0,
-    "likes": 8,
-    "views": 504,
+    "replies": 2,
+    "reposts": 1,
+    "likes": 10,
+    "views": 593,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -708,7 +728,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 4,
-    "views": 272,
+    "views": 283,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -727,28 +747,8 @@
     "created_at": "2026-12-03T18:50:32.000Z",
     "replies": 0,
     "reposts": 1,
-    "likes": 2,
-    "views": 114,
-    "monitored_by": [
-      {
-        "account_id": "792712514429673472",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
-    "id": "2128538291838615984",
-    "author_id": "792712514429673472",
-    "text": "De NOOB a PRO en ROB RUN después de 100 RUNS 😱 https://t.co/6kmnGbexP9 vía @YouTube",
-    "url": "https://x.com/nazegamingtv/status/2128538291838615984",
-    "expanded_urls": [
-      "https://www.youtube.com/watch?si=s-sqUOuDmVQhFbPI&v=iIiXQsVS9gw&feature=youtu.be"
-    ],
-    "created_at": "2026-12-03T17:14:09.000Z",
-    "replies": 0,
-    "reposts": 0,
     "likes": 3,
-    "views": 210,
+    "views": 116,
     "monitored_by": [
       {
         "account_id": "792712514429673472",

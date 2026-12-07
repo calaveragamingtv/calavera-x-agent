@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-06T06:13:20.955136+00:00",
-  "total": 161,
+  "updated_at": "2026-12-07T06:08:20.501466+00:00",
+  "total": 165,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1128,6 +1128,34 @@
       "score": 60,
       "category": "community",
       "reason": "La publicación solicita interacción de forma directa pidiendo likes y retweets, lo cual reduce su valor genuino como contenido original."
+    },
+    "2129633741131661475": {
+      "post_id": "2129633741131661475",
+      "should_like": true,
+      "score": 95,
+      "category": "kick",
+      "reason": "La publicación incluye un enlace válido a la plataforma Kick (kick.com/agustabell212), cumpliendo con la prioridad de enlaces para oportunidades de relación con creadores."
+    },
+    "2129628221025222727": {
+      "post_id": "2129628221025222727",
+      "should_like": true,
+      "score": 95,
+      "category": "kick",
+      "reason": "La publicación contiene un enlace válido a la plataforma Kick (kick.com/naze), activando la prioridad para fomentar interacciones con streamers."
+    },
+    "2129621849369629123": {
+      "post_id": "2129621849369629123",
+      "should_like": true,
+      "score": 90,
+      "category": "rust",
+      "reason": "El post oficial de Rust detalla las novedades de la actualización Skin Deep Update, aportando gran valor genuino e informativo para la comunidad."
+    },
+    "2129626343419830486": {
+      "post_id": "2129626343419830486",
+      "should_like": true,
+      "score": 85,
+      "category": "rust",
+      "reason": "La publicación difunde la actualización oficial Skin Deep Update de Rust, aportando información relevante y de interés para la comunidad de jugadores."
     }
   }
 }
