@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-06",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "totals": {
+    "like": 3,
+    "reply": 3,
+    "repost": 1,
+    "analyzed": 5,
+    "failed": 0,
+    "drafted": 0,
+    "interactions": 7
+  },
+  "actions": {
+    "like": [
+      {
+        "post_id": "2128562548320735430",
+        "author": "nazegamingtv",
+        "text": "DIRECTO LEGENDARIO JUGANDO RUST SOLO CON NUEVA UPDATE, NO TE LO PIERDAS!!! https://t.co/Z0lu8DXxYA",
+        "post_url": "https://x.com/nazegamingtv/status/2128562548320735430",
+        "action_url": "https://x.com/nazegamingtv/status/2128562548320735430",
+        "completed_at": "11:13:32",
+        "reply_text": null
+      },
+      {
+        "post_id": "2129229338625106304",
+        "author": "playrust",
+        "text": "Twitch Rivals is back for one last competition of the year - Team Battle VII is almost here! ⚔️☢️☠️\n\nCheck out the exclusive Twitch Rivals Drops, available Dec 9th-13th.\n\nFull schedule and team list from Twitch here: https://t.co/QAUZfej62q\n\n@TwitchRivals https://t.co/V0UPfgxYQT",
+        "post_url": "https://x.com/playrust/status/2129229338625106304",
+        "action_url": "https://x.com/playrust/status/2129229338625106304",
+        "completed_at": "11:13:34",
+        "reply_text": null
+      },
+      {
+        "post_id": "2129276293585768774",
+        "author": "Agustabell212",
+        "text": "áESTAMOS ON 🔴\n\nPues vamos al vicio que es Sábado, jugaremos a un juego que muchos dicen que está muriendo RUST ...\n\nhttps://t.co/6f3pAsop73",
+        "post_url": "https://x.com/Agustabell212/status/2129276293585768774",
+        "action_url": "https://x.com/Agustabell212/status/2129276293585768774",
+        "completed_at": "11:13:33",
+        "reply_text": null
+      }
+    ],
+    "reply": [
+      {
+        "post_id": "2128503044442632518",
+        "author": "deowasd",
+        "text": "Sale un nuevo server de Rust en LATAM https://t.co/SGQjE6WCiE APOYO #savingrust",
+        "post_url": "https://x.com/deowasd/status/2128503044442632518",
+        "action_url": "https://x.com/i/status/2129459163084603866",
+        "completed_at": "03:13:22",
+        "reply_text": "Siempre viene bien que se arme algo nuevo en la región, ojalá tenga buena opu y aguante sin lag el primer día de wipe."
+      },
+      {
+        "post_id": "2128975467201913044",
+        "author": "nazegamingtv",
+        "text": "YA EN DIRECTO JUGANDO RUST SOLO CON NUEVA UPDATE, VENI A SALUDAR!!! https://t.co/Z0lu8DX092",
+        "post_url": "https://x.com/nazegamingtv/status/2128975467201913044",
+        "action_url": "https://x.com/i/status/2129459166330912781",
+        "completed_at": "03:13:23",
+        "reply_text": "Jugando solo y con update nueva, mas masoquista imposible jajaja. Exitazos con el stream loco"
+      },
+      {
+        "post_id": "2129380947238027504",
+        "author": "RustSpain_com",
+        "text": "¿Qué es lo que más os gusta de los servidores de entrenamiento? Es para un amigo.",
+        "post_url": "https://x.com/RustSpain_com/status/2129380947238027504",
+        "action_url": "https://x.com/i/status/2129459159099904305",
+        "completed_at": "03:13:21",
+        "reply_text": "Entrar a un UKN a calentar la muñeca antes del wipe y salir frustrado porque te pegan hasta en el dni jajaja. Clásico."
+      }
+    ],
+    "repost": [
+      {
+        "post_id": "2129229338625106304",
+        "author": "playrust",
+        "text": "Twitch Rivals is back for one last competition of the year - Team Battle VII is almost here! ⚔️☢️☠️\n\nCheck out the exclusive Twitch Rivals Drops, available Dec 9th-13th.\n\nFull schedule and team list from Twitch here: https://t.co/QAUZfej62q\n\n@TwitchRivals https://t.co/V0UPfgxYQT",
+        "post_url": "https://x.com/playrust/status/2129229338625106304",
+        "action_url": "https://x.com/playrust/status/2129229338625106304",
+        "completed_at": "03:13:24",
+        "reply_text": null
+      }
+    ]
+  }
+}
