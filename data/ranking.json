@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-08T10:07:52.257488+00:00",
+  "analyzed_at": "2026-12-08T18:03:56.810108+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
@@ -253,14 +253,6 @@
       "reason": "Retweet genérico sin contexto claro en el texto."
     },
     {
-      "post_id": "2125620385370837109",
-      "score": 25,
-      "category": "creator",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Es un aviso de directo genérico de otro creador sin especificar detalles que aporten valor directo a CalaveraGaming."
-    },
-    {
       "post_id": "2127588804697727188",
       "score": 20,
       "category": "other",
@@ -275,14 +267,6 @@
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "El tweet habla sobre s&box pasando a ser Free to Play. Aunque fue retwitteado por una cuenta de la comunidad hispana de Rust, el juego en sí no es Rust, por lo que la relevancia directa para CalaveraGaming es mínima."
-    },
-    {
-      "post_id": "2125252424843600081",
-      "score": 15,
-      "category": "gameplay",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Aviso de directo enfocado en otros juegos (Wardgos y Project Zomboid). No guarda relación con Rust."
     },
     {
       "post_id": "2130080904563523912",
@@ -309,12 +293,28 @@
       "reason": "La publicación no menciona explícitamente contenido de Rust ni aporta información relevante para el nicho del creador, por lo que recibe una puntuación baja."
     },
     {
+      "post_id": "2130360628682400094",
+      "score": 10,
+      "category": "other",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "Es un aviso de stream personal de un usuario, sin mención ni relación con Rust o contenido relevante para la comunidad."
+    },
+    {
       "post_id": "2129270333370962278",
       "score": 10,
       "category": "other",
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Publicación sobre un festival general de creadores sin relación directa con el juego Rust."
+    },
+    {
+      "post_id": "2130360540061114517",
+      "score": 0,
+      "category": "other",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "Es un retweet sobre Call of Duty (COD Points) totalmente ajeno a Rust y sin relevancia para la cuenta de CalaveraGaming."
     }
   ]
 }

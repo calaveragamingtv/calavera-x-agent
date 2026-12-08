@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T10:08:15.208486+00:00",
-  "total": 171,
+  "updated_at": "2026-12-08T18:04:06.142789+00:00",
+  "total": 173,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1198,6 +1198,20 @@
       "score": 78,
       "category": "rust",
       "reason": "La publicación de un streamer organizando un sorteo de skins de Rust fomenta la participación y el acercamiento con su comunidad."
+    },
+    "2130360628682400094": {
+      "post_id": "2130360628682400094",
+      "should_like": true,
+      "score": 90,
+      "category": "kick",
+      "reason": "La publicación incluye un enlace válido a la plataforma Kick, cumpliendo con la prioridad de enlaces para oportunidades de relación con creadores."
+    },
+    "2130360540061114517": {
+      "post_id": "2130360540061114517",
+      "should_like": false,
+      "score": 50,
+      "category": "gaming",
+      "reason": "Es un repost de contenido de humor sobre gaming con métricas bajas y sin enlaces prioritarios, ofreciendo un valor genuino limitado para establecer interacciones."
     }
   }
 }
