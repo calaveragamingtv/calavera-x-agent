@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T14:11:41.682984+00:00",
-  "total": 166,
+  "updated_at": "2026-12-08T10:08:15.208486+00:00",
+  "total": 171,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1163,6 +1163,41 @@
       "score": 95,
       "category": "kick",
       "reason": "La publicación incluye un enlace válido a la plataforma Kick, cumpliendo con la prioridad establecida para plataformas de contenido."
+    },
+    "2129965851591737725": {
+      "post_id": "2129965851591737725",
+      "should_like": true,
+      "score": 95,
+      "category": "youtube",
+      "reason": "La publicación incluye un enlace válido a YouTube (youtube.com) promocionando un nuevo video de Rust, aplicando la prioridad de plataformas de contenido."
+    },
+    "2130029486171394208": {
+      "post_id": "2130029486171394208",
+      "should_like": true,
+      "score": 85,
+      "category": "rust",
+      "reason": "La publicación anuncia el evento oficial de Twitch Rivals sobre Rust con casters destacados, generando una excelente oportunidad de conexión con la comunidad de creadores."
+    },
+    "2129954032101818672": {
+      "post_id": "2129954032101818672",
+      "should_like": true,
+      "score": 82,
+      "category": "rust",
+      "reason": "La publicación oficial de Rust fomenta la interacción de la comunidad mostrando creaciones con la nueva función de tatuajes, aportando valor genuino al juego."
+    },
+    "2130080904563523912": {
+      "post_id": "2130080904563523912",
+      "should_like": true,
+      "score": 80,
+      "category": "streaming",
+      "reason": "Comparte una experiencia personal de viaje y planes de contenido con su comunidad, generando una oportunidad genuina de relación con creadores."
+    },
+    "2129995012675100674": {
+      "post_id": "2129995012675100674",
+      "should_like": true,
+      "score": 78,
+      "category": "rust",
+      "reason": "La publicación de un streamer organizando un sorteo de skins de Rust fomenta la participación y el acercamiento con su comunidad."
     }
   }
 }

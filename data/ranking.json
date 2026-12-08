@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-07T14:11:36.775437+00:00",
+  "analyzed_at": "2026-12-08T10:07:52.257488+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
@@ -29,28 +29,12 @@
       "reason": "Anuncio oficial de Facepunch sobre Twitch Rivals Team Battle VII y drops exclusivos, con alto impacto en la comunidad de Rust."
     },
     {
-      "post_id": "2128557455483248976",
-      "score": 95,
-      "category": "official_news",
-      "priority": "high",
-      "recommended_action": "repost",
-      "reason": "Es la publicación oficial del lanzamiento de la actualización mensual 'Skin Deep' y el 13° aniversario de Rust. Contiene información crítica sobre nuevas mecánicas que todo creador de contenido de Rust debe difundir."
-    },
-    {
       "post_id": "2115490600191688909",
       "score": 92,
       "category": "update",
       "priority": "high",
       "recommended_action": "reply",
       "reason": "Presentación de la nueva arma Uzi con una mecánica única de culata. Excelente oportunidad para opinar sobre el meta de armas en Rust."
-    },
-    {
-      "post_id": "2128931728324739518",
-      "score": 92,
-      "category": "event",
-      "priority": "high",
-      "recommended_action": "repost",
-      "reason": "Anuncio oficial de Twitch Rivals y PlayRust sobre Team Battle VII. Es un evento masivo que genera muchísimo impacto y conversación en la comunidad de Rust, ideal para que CalaveraGaming lo comparta y comente."
     },
     {
       "post_id": "2128549837696102767",
@@ -61,12 +45,28 @@
       "reason": "Rustafied transmitiendo en vivo el stream de la actualización. Excelente oportunidad para interactuar y comentar sobre las novedades del parche."
     },
     {
+      "post_id": "2130029486171394208",
+      "score": 90,
+      "category": "event",
+      "priority": "high",
+      "recommended_action": "repost",
+      "reason": "Anuncio oficial de Twitch Rivals sobre Rust con casters destacados como Welyn. Alta relevancia para la comunidad y excelente oportunidad para difusión."
+    },
+    {
       "post_id": "2129626343419830486",
       "score": 85,
       "category": "official_news",
       "priority": "high",
       "recommended_action": "ignore",
       "reason": "Es un retweet del anuncio oficial de la Skin Deep Update. Aunque es relevante, al ser un RT del mismo contenido oficial, se prioriza el tuit original."
+    },
+    {
+      "post_id": "2129954032101818672",
+      "score": 85,
+      "category": "update",
+      "priority": "high",
+      "recommended_action": "reply",
+      "reason": "Publicación oficial sobre la nueva función de tatuajes en Rust, invitando a la comunidad a mostrar creaciones. Gran oportunidad para interactuar mostrando contenido propio."
     },
     {
       "post_id": "2128932299853140167",
@@ -125,12 +125,12 @@
       "reason": "Invita a streamers y jugadores de Rust a debatir y dar su opinión de manera honesta, lo que presenta una gran oportunidad para generar conversación y aportar la visión propia como creador."
     },
     {
-      "post_id": "2128975467201913044",
+      "post_id": "2129965851591737725",
       "score": 65,
-      "category": "creator",
+      "category": "gameplay",
       "priority": "medium",
       "recommended_action": "reply",
-      "reason": "Es un colega creador de contenido haciendo directo de Rust con la nueva actualización. Da pie a apoyar a otros streamers del nicho, comentar sobre la update y generar comunidad, aunque no es información oficial ni un evento principal."
+      "reason": "Contenido de gameplay y trucos en Rust por parte de un creador. Permite generar conversación sobre mecánicas del juego."
     },
     {
       "post_id": "2128662286587801932",
@@ -157,12 +157,12 @@
       "reason": "Publicación de otro creador anunciando directo de Rust (wipe en dúo). Permite interactuar con colegas del nicho, aunque no aporta información sobre el juego en sí."
     },
     {
-      "post_id": "2128562548320735430",
-      "score": 55,
-      "category": "creator",
+      "post_id": "2129995012675100674",
+      "score": 50,
+      "category": "community",
       "priority": "medium",
-      "recommended_action": "reply",
-      "reason": "Un creador de contenido anunciando su directo probando la nueva update. Permite apoyar a colegas del nicho y comentar sobre las novedades."
+      "recommended_action": "ignore",
+      "reason": "Sorteo de skins dentro de la comunidad hispanohablante de Rust, de interés moderado pero sin aportar debate o valor analítico directo."
     },
     {
       "post_id": "2128566579939905621",
@@ -187,14 +187,6 @@
       "priority": "medium",
       "recommended_action": "ignore",
       "reason": "Directo de un creador sobre Rust tocando el tema de si el juego está muriendo, pero no ofrece una oportunidad clara de participación única."
-    },
-    {
-      "post_id": "2127384956565655638",
-      "score": 45,
-      "category": "discussion",
-      "priority": "medium",
-      "recommended_action": "reply",
-      "reason": "Es una pregunta corta que compara Rust con otro juego, lo cual abre la posibilidad de debatir en los comentarios y aportar una opinión propia como creador enfocado en Rust."
     },
     {
       "post_id": "2128495372263653666",
@@ -291,6 +283,14 @@
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Aviso de directo enfocado en otros juegos (Wardgos y Project Zomboid). No guarda relación con Rust."
+    },
+    {
+      "post_id": "2130080904563523912",
+      "score": 15,
+      "category": "other",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "Publicación personal sobre un viaje y encuentro de streamers sin mención directa ni relación con el juego Rust."
     },
     {
       "post_id": "2106695712423788928",

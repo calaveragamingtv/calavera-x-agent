@@ -63,7 +63,7 @@
         }
       },
       "likes": 1240,
-      "views": 385561,
+      "views": 385829,
       "replies": 76,
       "reposts": 123
     },
@@ -134,7 +134,7 @@
         }
       },
       "likes": 119,
-      "views": 24011,
+      "views": 24033,
       "replies": 5,
       "reposts": 8
     },
@@ -6580,7 +6580,7 @@
         }
       },
       "likes": 22,
-      "views": 1801,
+      "views": 1825,
       "replies": 0,
       "reposts": 1
     },
@@ -6982,7 +6982,7 @@
         }
       },
       "likes": 23,
-      "views": 2339,
+      "views": 2365,
       "replies": 0,
       "reposts": 2
     },
@@ -7912,7 +7912,7 @@
         }
       },
       "likes": 3,
-      "views": 455,
+      "views": 456,
       "replies": 0,
       "reposts": 0
     },
@@ -7972,7 +7972,7 @@
         }
       },
       "likes": 38,
-      "views": 12219,
+      "views": 12240,
       "replies": 4,
       "reposts": 2
     },
@@ -8813,7 +8813,7 @@
         }
       },
       "likes": 0,
-      "views": 115,
+      "views": 116,
       "replies": 0,
       "reposts": 0
     },
@@ -8885,7 +8885,7 @@
         }
       },
       "likes": 3,
-      "views": 1572,
+      "views": 1588,
       "replies": 1,
       "reposts": 0
     },
@@ -8920,13 +8920,17 @@
       },
       "actions": {
         "like": {
-          "status": "not_started",
-          "attempts": 0,
-          "last_attempt_at": null,
-          "completed_at": null,
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-08T10:08:19.471629+00:00",
+          "completed_at": "2026-12-08T10:08:20.453758+00:00",
           "error": null,
-          "external_id": null,
-          "payload": null
+          "external_id": "2128514829275341175",
+          "payload": {
+            "post_id": "2128514829275341175",
+            "mode": "live",
+            "stage": "completed"
+          }
         },
         "reply": {
           "status": "not_started",
@@ -8952,7 +8956,7 @@
         }
       },
       "likes": 34,
-      "views": 7769,
+      "views": 7790,
       "replies": 0,
       "reposts": 2
     },
@@ -9087,7 +9091,7 @@
         }
       },
       "likes": 3,
-      "views": 563,
+      "views": 576,
       "replies": 1,
       "reposts": 1
     },
@@ -9147,7 +9151,7 @@
         }
       },
       "likes": 16,
-      "views": 1176,
+      "views": 1182,
       "replies": 1,
       "reposts": 2
     },
@@ -9329,7 +9333,7 @@
         }
       },
       "likes": 5,
-      "views": 2098,
+      "views": 2117,
       "replies": 0,
       "reposts": 0
     },
@@ -9389,7 +9393,7 @@
         }
       },
       "likes": 5,
-      "views": 2187,
+      "views": 2207,
       "replies": 0,
       "reposts": 0
     },
@@ -9454,7 +9458,7 @@
         }
       },
       "likes": 6,
-      "views": 714,
+      "views": 726,
       "replies": 2,
       "reposts": 2
     },
@@ -9516,7 +9520,7 @@
         }
       },
       "likes": 5,
-      "views": 399,
+      "views": 409,
       "replies": 0,
       "reposts": 0
     },
@@ -9833,7 +9837,7 @@
         }
       },
       "likes": 80,
-      "views": 5564,
+      "views": 5583,
       "replies": 7,
       "reposts": 2
     },
@@ -9899,7 +9903,7 @@
         }
       },
       "likes": 5,
-      "views": 354,
+      "views": 364,
       "replies": 1,
       "reposts": 0
     },
@@ -10029,7 +10033,7 @@
       "likes": 0,
       "views": 24,
       "replies": 0,
-      "reposts": 1030
+      "reposts": 1033
     },
     "2128932299853140167": {
       "id": "2128932299853140167",
@@ -10091,10 +10095,10 @@
           "payload": null
         }
       },
-      "likes": 93,
-      "views": 18442,
-      "replies": 18,
-      "reposts": 5
+      "likes": 97,
+      "views": 18995,
+      "replies": 19,
+      "reposts": 6
     },
     "2128931728324739518": {
       "id": "2128931728324739518",
@@ -10291,8 +10295,8 @@
           "payload": null
         }
       },
-      "likes": 5,
-      "views": 959,
+      "likes": 6,
+      "views": 992,
       "replies": 1,
       "reposts": 0
     },
@@ -10362,10 +10366,10 @@
           }
         }
       },
-      "likes": 631,
-      "views": 78711,
-      "replies": 19,
-      "reposts": 82
+      "likes": 647,
+      "views": 88124,
+      "replies": 22,
+      "reposts": 83
     },
     "2129276293585768774": {
       "id": "2129276293585768774",
@@ -10428,8 +10432,8 @@
           "payload": null
         }
       },
-      "likes": 42,
-      "views": 4045,
+      "likes": 43,
+      "views": 4151,
       "replies": 1,
       "reposts": 4
     },
@@ -10491,7 +10495,7 @@
         }
       },
       "likes": 13,
-      "views": 1352,
+      "views": 1378,
       "replies": 2,
       "reposts": 0
     },
@@ -10553,7 +10557,7 @@
         }
       },
       "likes": 10,
-      "views": 609,
+      "views": 632,
       "replies": 2,
       "reposts": 1
     },
@@ -10613,9 +10617,9 @@
         }
       },
       "likes": 0,
-      "views": 11,
+      "views": 13,
       "replies": 0,
-      "reposts": 9
+      "reposts": 10
     },
     "2129621849369629123": {
       "id": "2129621849369629123",
@@ -10682,10 +10686,10 @@
           }
         }
       },
-      "likes": 123,
-      "views": 17456,
-      "replies": 18,
-      "reposts": 9
+      "likes": 136,
+      "views": 21250,
+      "replies": 20,
+      "reposts": 10
     },
     "2129633741131661475": {
       "id": "2129633741131661475",
@@ -10748,10 +10752,10 @@
           "payload": null
         }
       },
-      "likes": 26,
-      "views": 1824,
+      "likes": 29,
+      "views": 2066,
       "replies": 0,
-      "reposts": 2
+      "reposts": 3
     },
     "2129628221025222727": {
       "id": "2129628221025222727",
@@ -10820,7 +10824,7 @@
         }
       },
       "likes": 4,
-      "views": 175,
+      "views": 187,
       "replies": 1,
       "reposts": 0
     },
@@ -10854,6 +10858,204 @@
       },
       "actions": {
         "like": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-08T10:08:17.474945+00:00",
+          "completed_at": "2026-12-08T10:08:18.558516+00:00",
+          "error": null,
+          "external_id": "2129934864296362103",
+          "payload": {
+            "post_id": "2129934864296362103",
+            "mode": "live",
+            "stage": "completed"
+          }
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 31,
+      "views": 2007,
+      "replies": 0,
+      "reposts": 4
+    },
+    "2130029486171394208": {
+      "id": "2130029486171394208",
+      "author_id": "1542707718",
+      "text": "RT @TwitchRivals: Calling every doorcamp. Meet your casters:\n\n@AdamSavage, @BeccaSomething, @welyn &amp; @Reflections\n\n📍 @playrust Team Battle…",
+      "url": "https://x.com/playrust/status/2130029486171394208",
+      "created_at": "2026-12-07T19:59:38.000Z",
+      "expanded_urls": [],
+      "monitored_by": [
+        {
+          "account_id": "1542707718",
+          "account_type": "official"
+        }
+      ],
+      "first_seen_at": "2026-12-08T10:06:42.058875+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2130029486171394208",
+          "score": 90,
+          "category": "event",
+          "priority": "high",
+          "recommended_action": "repost",
+          "reason": "Anuncio oficial de Twitch Rivals sobre Rust con casters destacados como Welyn. Alta relevancia para la comunidad y excelente oportunidad para difusión."
+        },
+        "completed_at": "2026-12-08T10:07:52.158395+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-08T10:08:16.849449+00:00",
+          "completed_at": "2026-12-08T10:08:17.464759+00:00",
+          "error": null,
+          "external_id": "2130029486171394208",
+          "payload": {
+            "post_id": "2130029486171394208",
+            "mode": "live",
+            "stage": "completed"
+          }
+        }
+      },
+      "likes": 0,
+      "views": 2688,
+      "replies": 0,
+      "reposts": 2
+    },
+    "2129954032101818672": {
+      "id": "2129954032101818672",
+      "author_id": "1542707718",
+      "text": "How have you been using the new Tattooing feature? Show us your creations! 🖌️☢️🖼️ https://t.co/02Fj93TlD1",
+      "url": "https://x.com/playrust/status/2129954032101818672",
+      "created_at": "2026-12-07T14:59:48.000Z",
+      "expanded_urls": [
+        "https://twitter.com/playrust/status/2129954032101818672"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "1542707718",
+          "account_type": "official"
+        }
+      ],
+      "first_seen_at": "2026-12-08T10:06:42.058897+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2129954032101818672",
+          "score": 85,
+          "category": "update",
+          "priority": "high",
+          "recommended_action": "reply",
+          "reason": "Publicación oficial sobre la nueva función de tatuajes en Rust, invitando a la comunidad a mostrar creaciones. Gran oportunidad para interactuar mostrando contenido propio."
+        },
+        "completed_at": "2026-12-08T10:07:52.221112+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-08T10:08:15.241429+00:00",
+          "completed_at": "2026-12-08T10:08:16.026416+00:00",
+          "error": null,
+          "external_id": "2130243050421252358",
+          "payload": {
+            "post_id": "2129954032101818672",
+            "reply_text": "Already covered half my clan in cursed portraits, base security is never going to be the same 🖌️😂",
+            "mode": "live",
+            "stage": "completed"
+          }
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 187,
+      "views": 48693,
+      "replies": 31,
+      "reposts": 2
+    },
+    "2129995012675100674": {
+      "id": "2129995012675100674",
+      "author_id": "1262844103814983688",
+      "text": "Sorteamos 3 AK COMIC de la mano de @rustgrade entren al sorteo aca https://t.co/vnvsTY6xZE  ❤️ https://t.co/lWgMVLnOdz",
+      "url": "https://x.com/deowasd/status/2129995012675100674",
+      "created_at": "2026-12-07T17:42:39.000Z",
+      "expanded_urls": [
+        "https://rustgrade.top/deowasd/",
+        "https://twitter.com/deowasd/status/2129995012675100674"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-08T10:06:42.058916+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2129995012675100674",
+          "score": 50,
+          "category": "community",
+          "priority": "medium",
+          "recommended_action": "ignore",
+          "reason": "Sorteo de skins dentro de la comunidad hispanohablante de Rust, de interés moderado pero sin aportar debate o valor analítico directo."
+        },
+        "completed_at": "2026-12-08T10:07:52.230493+00:00"
+      },
+      "actions": {
+        "like": {
           "status": "not_started",
           "attempts": 0,
           "last_attempt_at": null,
@@ -10881,9 +11083,140 @@
           "payload": null
         }
       },
-      "likes": 4,
-      "views": 691,
+      "likes": 7,
+      "views": 467,
       "replies": 0,
+      "reposts": 1
+    },
+    "2130080904563523912": {
+      "id": "2130080904563523912",
+      "author_id": "792712514429673472",
+      "text": "hoy fue mi ultimo directo ya que en 1 día viajo para buenos aires, voy a ver a algunos streamers que tengo ganas de conocer y recorrer un poco la city...\nclaramente voy a grabar un vlog para el canal asi ven un poco todo el viaje, un epic vlog xd\n\nhubiera sido increíble poder comprar una entrada para conocer a spreen y el rubius pero no tuve suerte ya que casi desde que salieron estaban agotadas, si alguien sabe de algo me manda un md que de momento no tuve suerte :,)\n\nva a ser un largo viajecito de 25 horitas pero tengo ganas de capaz poder ver a alguno de ustedes por ahí, nos vemos pronto cracks!!!",
+      "url": "https://x.com/nazegamingtv/status/2130080904563523912",
+      "created_at": "2026-12-07T23:23:57.000Z",
+      "expanded_urls": [],
+      "monitored_by": [
+        {
+          "account_id": "792712514429673472",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-08T10:06:42.058991+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2130080904563523912",
+          "score": 15,
+          "category": "other",
+          "priority": "low",
+          "recommended_action": "ignore",
+          "reason": "Publicación personal sobre un viaje y encuentro de streamers sin mención directa ni relación con el juego Rust."
+        },
+        "completed_at": "2026-12-08T10:07:52.239804+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 11,
+      "views": 769,
+      "replies": 2,
+      "reposts": 0
+    },
+    "2129965851591737725": {
+      "id": "2129965851591737725",
+      "author_id": "792712514429673472",
+      "text": "NUEVO VIDEO AMIGOS!!!!\nABUSÉ de este NUEVO TRUCO para volverme INVISIBLE en Rust 😂 https://t.co/ZQ8MlUbDhD vía @YouTube",
+      "url": "https://x.com/nazegamingtv/status/2129965851591737725",
+      "created_at": "2026-12-07T15:46:46.000Z",
+      "expanded_urls": [
+        "https://www.youtube.com/watch?si=DIx7fh5UwByYcq6Z&v=PIlOg1K65cQ&feature=youtu.be"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "792712514429673472",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-08T10:06:42.058998+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2129965851591737725",
+          "score": 65,
+          "category": "gameplay",
+          "priority": "medium",
+          "recommended_action": "reply",
+          "reason": "Contenido de gameplay y trucos en Rust por parte de un creador. Permite generar conversación sobre mecánicas del juego."
+        },
+        "completed_at": "2026-12-08T10:07:52.248489+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-08T10:08:18.568531+00:00",
+          "completed_at": "2026-12-08T10:08:19.461527+00:00",
+          "error": null,
+          "external_id": "2129965851591737725",
+          "payload": {
+            "post_id": "2129965851591737725",
+            "mode": "live",
+            "stage": "completed"
+          }
+        },
+        "reply": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-08T10:08:16.036474+00:00",
+          "completed_at": "2026-12-08T10:08:16.839719+00:00",
+          "error": null,
+          "external_id": "2130243053785113036",
+          "payload": {
+            "post_id": "2129965851591737725",
+            "reply_text": "Seguro lo parchean en el próximo parche semanal, jaajaja. ¿Funciona en oficial o solo en modded?",
+            "mode": "live",
+            "stage": "completed"
+          }
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 3,
+      "views": 351,
+      "replies": 1,
       "reposts": 0
     }
   }
