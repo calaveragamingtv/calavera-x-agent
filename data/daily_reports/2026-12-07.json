@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-07",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "totals": {
+    "like": 3,
+    "reply": 1,
+    "repost": 1,
+    "analyzed": 5,
+    "failed": 0,
+    "drafted": 0,
+    "interactions": 5
+  },
+  "actions": {
+    "like": [
+      {
+        "post_id": "2129621849369629123",
+        "author": "playrust",
+        "text": "In case you missed it, the Skin Deep Update is now live! This month's update includes the new Tattooing feature, updated rain wetness, a Tech Tree reshuffle, optimisations, and more! 🖋️☢️🌴 https://t.co/36E0ILmqlp",
+        "post_url": "https://x.com/playrust/status/2129621849369629123",
+        "action_url": "https://x.com/playrust/status/2129621849369629123",
+        "completed_at": "03:08:25",
+        "reply_text": null
+      },
+      {
+        "post_id": "2129633741131661475",
+        "author": "Agustabell212",
+        "text": "ESTAMOS ON 🔴\n\nPues Domingo de vicio, a por los vecinos ....\n\nhttps://t.co/6f3pAsop73",
+        "post_url": "https://x.com/Agustabell212/status/2129633741131661475",
+        "action_url": "https://x.com/Agustabell212/status/2129633741131661475",
+        "completed_at": "03:08:23",
+        "reply_text": null
+      },
+      {
+        "post_id": "2129628221025222727",
+        "author": "nazegamingtv",
+        "text": "NUEVO WIPE EN DUO BIEN PICADO! YA EN DIRECTO VENI A SALUDAR https://t.co/Z0lu8DXxYA",
+        "post_url": "https://x.com/nazegamingtv/status/2129628221025222727",
+        "action_url": "https://x.com/nazegamingtv/status/2129628221025222727",
+        "completed_at": "03:08:24",
+        "reply_text": null
+      }
+    ],
+    "reply": [
+      {
+        "post_id": "2129628221025222727",
+        "author": "nazegamingtv",
+        "text": "NUEVO WIPE EN DUO BIEN PICADO! YA EN DIRECTO VENI A SALUDAR https://t.co/Z0lu8DXxYA",
+        "post_url": "https://x.com/nazegamingtv/status/2129628221025222727",
+        "action_url": "https://x.com/i/status/2129820286791082093",
+        "completed_at": "03:08:21",
+        "reply_text": "Dúo picado es literal donde más se sufre, éxitos con el stream loco"
+      }
+    ],
+    "repost": [
+      {
+        "post_id": "2129621849369629123",
+        "author": "playrust",
+        "text": "In case you missed it, the Skin Deep Update is now live! This month's update includes the new Tattooing feature, updated rain wetness, a Tech Tree reshuffle, optimisations, and more! 🖋️☢️🌴 https://t.co/36E0ILmqlp",
+        "post_url": "https://x.com/playrust/status/2129621849369629123",
+        "action_url": "https://x.com/playrust/status/2129621849369629123",
+        "completed_at": "03:08:22",
+        "reply_text": null
+      }
+    ]
+  }
+}
