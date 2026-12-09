@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T18:04:06.142789+00:00",
-  "total": 173,
+  "updated_at": "2026-12-09T06:13:12.511846+00:00",
+  "total": 175,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1212,6 +1212,20 @@
       "score": 50,
       "category": "gaming",
       "reason": "Es un repost de contenido de humor sobre gaming con métricas bajas y sin enlaces prioritarios, ofreciendo un valor genuino limitado para establecer interacciones."
+    },
+    "2130524619773813110": {
+      "post_id": "2130524619773813110",
+      "should_like": true,
+      "score": 85,
+      "category": "streaming",
+      "reason": "Es un descargo sincero y personal de un streamer sobre su situación actual y motivación, generando una excelente oportunidad de conexión y apoyo genuino con la comunidad."
+    },
+    "2130414835061903674": {
+      "post_id": "2130414835061903674",
+      "should_like": false,
+      "score": 50,
+      "category": "community",
+      "reason": "La publicación es una consulta personal sobre una posible estafa con entradas de un festival; carece de valor de entretenimiento, informativo o relación destacada para un Like."
     }
   }
 }

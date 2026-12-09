@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-08T18:03:56.810108+00:00",
+  "analyzed_at": "2026-12-09T06:13:04.575487+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
@@ -189,6 +189,14 @@
       "reason": "Directo de un creador sobre Rust tocando el tema de si el juego está muriendo, pero no ofrece una oportunidad clara de participación única."
     },
     {
+      "post_id": "2130524619773813110",
+      "score": 45,
+      "category": "creator",
+      "priority": "medium",
+      "recommended_action": "reply",
+      "reason": "Es un post de un creador relacionado con Rust expresando frustración y dudas sobre seguir jugando o stremeando el juego. Para CalaveraGaming, que es un creador de contenido de Rust, representa una oportunidad de mostrar empatía, apoyar a un colega del ecosistema y generar conversación genuina en la comunidad."
+    },
+    {
       "post_id": "2128495372263653666",
       "score": 45,
       "category": "community",
@@ -227,14 +235,6 @@
       "priority": "medium",
       "recommended_action": "ignore",
       "reason": "Mensaje genérico y entusiasta sobre la longevidad de Rust ('Rust NEVER dies'). Baja oportunidad de aporte específico."
-    },
-    {
-      "post_id": "2127588363301523766",
-      "score": 35,
-      "category": "other",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Aunque menciona un juego o servidor alternativo ('Rob Run'), no es el juego Rust oficial ni aporta información relevante para la comunidad específica de Rust."
     },
     {
       "post_id": "2102836402421387646",
@@ -301,20 +301,20 @@
       "reason": "Es un aviso de stream personal de un usuario, sin mención ni relación con Rust o contenido relevante para la comunidad."
     },
     {
-      "post_id": "2129270333370962278",
-      "score": 10,
-      "category": "other",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Publicación sobre un festival general de creadores sin relación directa con el juego Rust."
-    },
-    {
       "post_id": "2130360540061114517",
       "score": 0,
       "category": "other",
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Es un retweet sobre Call of Duty (COD Points) totalmente ajeno a Rust y sin relevancia para la cuenta de CalaveraGaming."
+    },
+    {
+      "post_id": "2130414835061903674",
+      "score": 0,
+      "category": "other",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "La publicación trata sobre una consulta acerca de la compra de entradas para un festival de música local. No guarda ninguna relación con el juego Rust ni con el nicho de CalaveraGaming, por lo que debe ser ignorada."
     }
   ]
 }
