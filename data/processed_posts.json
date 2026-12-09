@@ -63,7 +63,7 @@
         }
       },
       "likes": 1240,
-      "views": 386147,
+      "views": 386212,
       "replies": 76,
       "reposts": 123
     },
@@ -134,7 +134,7 @@
         }
       },
       "likes": 119,
-      "views": 24047,
+      "views": 24052,
       "replies": 5,
       "reposts": 8
     },
@@ -7912,7 +7912,7 @@
         }
       },
       "likes": 3,
-      "views": 458,
+      "views": 460,
       "replies": 0,
       "reposts": 0
     },
@@ -8813,7 +8813,7 @@
         }
       },
       "likes": 0,
-      "views": 119,
+      "views": 121,
       "replies": 0,
       "reposts": 0
     },
@@ -8956,7 +8956,7 @@
         }
       },
       "likes": 35,
-      "views": 7802,
+      "views": 7804,
       "replies": 0,
       "reposts": 2
     },
@@ -9091,7 +9091,7 @@
         }
       },
       "likes": 3,
-      "views": 580,
+      "views": 582,
       "replies": 1,
       "reposts": 1
     },
@@ -9151,7 +9151,7 @@
         }
       },
       "likes": 16,
-      "views": 1186,
+      "views": 1187,
       "replies": 1,
       "reposts": 2
     },
@@ -9837,7 +9837,7 @@
         }
       },
       "likes": 80,
-      "views": 5598,
+      "views": 5601,
       "replies": 7,
       "reposts": 2
     },
@@ -9903,7 +9903,7 @@
         }
       },
       "likes": 5,
-      "views": 367,
+      "views": 369,
       "replies": 1,
       "reposts": 0
     },
@@ -10095,8 +10095,8 @@
           "payload": null
         }
       },
-      "likes": 97,
-      "views": 19443,
+      "likes": 98,
+      "views": 19499,
       "replies": 20,
       "reposts": 6
     },
@@ -10366,10 +10366,10 @@
           }
         }
       },
-      "likes": 657,
-      "views": 97650,
+      "likes": 660,
+      "views": 98180,
       "replies": 22,
-      "reposts": 84
+      "reposts": 85
     },
     "2129276293585768774": {
       "id": "2129276293585768774",
@@ -10433,7 +10433,7 @@
         }
       },
       "likes": 43,
-      "views": 4219,
+      "views": 4221,
       "replies": 1,
       "reposts": 4
     },
@@ -10690,8 +10690,8 @@
           }
         }
       },
-      "likes": 139,
-      "views": 22541,
+      "likes": 140,
+      "views": 22688,
       "replies": 21,
       "reposts": 10
     },
@@ -10757,7 +10757,7 @@
         }
       },
       "likes": 29,
-      "views": 2188,
+      "views": 2195,
       "replies": 0,
       "reposts": 3
     },
@@ -10894,7 +10894,7 @@
         }
       },
       "likes": 33,
-      "views": 2282,
+      "views": 2305,
       "replies": 0,
       "reposts": 4
     },
@@ -10926,20 +10926,16 @@
       },
       "actions": {
         "like": {
-          "status": "drafted",
-          "attempts": 0,
-          "last_attempt_at": null,
-          "completed_at": null,
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-09T10:16:38.072758+00:00",
+          "completed_at": "2026-12-09T10:16:39.039660+00:00",
           "error": null,
-          "external_id": null,
+          "external_id": "2130029486171394208",
           "payload": {
             "post_id": "2130029486171394208",
-            "reason": "interesting_post",
-            "score": 85,
-            "category": "rust",
-            "evaluation_reason": "La publicación anuncia el evento oficial de Twitch Rivals sobre Rust con casters destacados, generando una excelente oportunidad de conexión con la comunidad de creadores.",
-            "generated_at": "2026-12-09T06:13:12.541376+00:00",
-            "stage": "drafted"
+            "mode": "live",
+            "stage": "completed"
           }
         },
         "reply": {
@@ -10966,7 +10962,7 @@
         }
       },
       "likes": 0,
-      "views": 3044,
+      "views": 3068,
       "replies": 0,
       "reposts": 4
     },
@@ -11032,9 +11028,9 @@
           "payload": null
         }
       },
-      "likes": 239,
-      "views": 61270,
-      "replies": 40,
+      "likes": 241,
+      "views": 62183,
+      "replies": 42,
       "reposts": 4
     },
     "2129995012675100674": {
@@ -11096,7 +11092,7 @@
         }
       },
       "likes": 7,
-      "views": 547,
+      "views": 560,
       "replies": 0,
       "reposts": 1
     },
@@ -11155,8 +11151,8 @@
           "payload": null
         }
       },
-      "likes": 16,
-      "views": 1154,
+      "likes": 18,
+      "views": 1198,
       "replies": 6,
       "reposts": 0
     },
@@ -11227,7 +11223,7 @@
         }
       },
       "likes": 4,
-      "views": 422,
+      "views": 427,
       "replies": 2,
       "reposts": 0
     },
@@ -11292,8 +11288,8 @@
           "payload": null
         }
       },
-      "likes": 24,
-      "views": 1460,
+      "likes": 25,
+      "views": 1518,
       "replies": 0,
       "reposts": 2
     },
@@ -11355,7 +11351,7 @@
         }
       },
       "likes": 0,
-      "views": 451,
+      "views": 459,
       "replies": 0,
       "reposts": 3
     },
@@ -11419,9 +11415,9 @@
           "payload": null
         }
       },
-      "likes": 2,
-      "views": 243,
-      "replies": 1,
+      "likes": 10,
+      "views": 728,
+      "replies": 5,
       "reposts": 0
     },
     "2130414835061903674": {
@@ -11480,7 +11476,7 @@
         }
       },
       "likes": 0,
-      "views": 40,
+      "views": 42,
       "replies": 0,
       "reposts": 0
     }
