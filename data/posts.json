@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "updated_at": "2026-12-10T06:16:04.357412+00:00",
+  "updated_at": "2026-12-10T18:06:25.404516+00:00",
   "total": 39,
   "posts": [
     {
@@ -14,8 +14,8 @@
       "created_at": "2026-09-23T19:04:01.000Z",
       "replies": 76,
       "reposts": 123,
-      "likes": 1239,
-      "views": 386498,
+      "likes": 1238,
+      "views": 386609,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -35,7 +35,7 @@
       "replies": 5,
       "reposts": 8,
       "likes": 119,
-      "views": 24060,
+      "views": 24061,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -90,8 +90,8 @@
       "created_at": "2026-12-03T18:45:57.000Z",
       "replies": 0,
       "reposts": 0,
-      "likes": 5,
-      "views": 2143,
+      "likes": 6,
+      "views": 2155,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -109,7 +109,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 5,
-      "views": 2228,
+      "views": 2240,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -130,7 +130,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 3,
-      "views": 1602,
+      "views": 1614,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -151,7 +151,7 @@
       "replies": 0,
       "reposts": 2,
       "likes": 35,
-      "views": 7810,
+      "views": 7818,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -189,7 +189,25 @@
       "replies": 2,
       "reposts": 2,
       "likes": 6,
-      "views": 734,
+      "views": 739,
+      "monitored_by": [
+        {
+          "account_id": "779120759000137728",
+          "account_type": "server"
+        }
+      ]
+    },
+    {
+      "id": "2131040824838570415",
+      "author_id": "779120759000137728",
+      "text": "Jueves de Wipe! Nuestros servidores Vanilla Main, Vanilla Solo Only y Modded x5 acaban de wipearse.\n\nPosiblemente sea uno de los últimos wipes de nuestro Modded x5, así que si alguna vez jugaste en el y quieres despedirte es tu momento.\n\n¡Te esperamos!",
+      "url": "https://x.com/RustSpain_com/status/2131040824838570415",
+      "expanded_urls": [],
+      "created_at": "2026-12-10T14:58:20.000Z",
+      "replies": 0,
+      "reposts": 0,
+      "likes": 0,
+      "views": 157,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -205,9 +223,9 @@
       "expanded_urls": [],
       "created_at": "2026-12-09T19:15:24.000Z",
       "replies": 0,
-      "reposts": 6,
+      "reposts": 8,
       "likes": 0,
-      "views": 16,
+      "views": 17,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -243,27 +261,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 6,
-      "views": 1005,
-      "monitored_by": [
-        {
-          "account_id": "779120759000137728",
-          "account_type": "server"
-        }
-      ]
-    },
-    {
-      "id": "2128964363927101544",
-      "author_id": "779120759000137728",
-      "text": "RT @s8box: We're officially locking it in.\n\ns&amp;box goes Free to Play on December 15th! https://t.co/PvQBCc5m2P",
-      "url": "https://x.com/RustSpain_com/status/2128964363927101544",
-      "expanded_urls": [
-        "https://twitter.com/s8box/status/2128942425955529175"
-      ],
-      "created_at": "2026-12-04T21:27:13.000Z",
-      "replies": 0,
-      "reposts": 1038,
-      "likes": 0,
-      "views": 24,
+      "views": 1010,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -281,9 +279,9 @@
       ],
       "created_at": "2026-12-09T20:33:26.000Z",
       "replies": 0,
-      "reposts": 4,
+      "reposts": 5,
       "likes": 0,
-      "views": 2448,
+      "views": 2832,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -300,10 +298,10 @@
         "https://twitch.facepunch.com/"
       ],
       "created_at": "2026-12-09T18:59:37.000Z",
-      "replies": 9,
-      "reposts": 7,
-      "likes": 92,
-      "views": 13837,
+      "replies": 12,
+      "reposts": 11,
+      "likes": 125,
+      "views": 18569,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -319,9 +317,9 @@
       "expanded_urls": [],
       "created_at": "2026-12-09T18:35:12.000Z",
       "replies": 0,
-      "reposts": 5,
+      "reposts": 6,
       "likes": 0,
-      "views": 2461,
+      "views": 2749,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -339,7 +337,7 @@
       "replies": 0,
       "reposts": 4,
       "likes": 0,
-      "views": 3157,
+      "views": 3192,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -358,12 +356,52 @@
       "created_at": "2026-12-07T14:59:48.000Z",
       "replies": 46,
       "reposts": 4,
-      "likes": 246,
-      "views": 64260,
+      "likes": 247,
+      "views": 64787,
       "monitored_by": [
         {
           "account_id": "1542707718",
           "account_type": "official"
+        }
+      ]
+    },
+    {
+      "id": "2131056460922523853",
+      "author_id": "1262844103814983688",
+      "text": "Por favor desinstalen Rob Run https://t.co/h5Z0JceWHH",
+      "url": "https://x.com/deowasd/status/2131056460922523853",
+      "expanded_urls": [
+        "https://twitter.com/deowasd/status/2131056460922523853"
+      ],
+      "created_at": "2026-12-10T16:00:28.000Z",
+      "replies": 6,
+      "reposts": 0,
+      "likes": 39,
+      "views": 7380,
+      "monitored_by": [
+        {
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
+        }
+      ]
+    },
+    {
+      "id": "2131027589414141952",
+      "author_id": "1262844103814983688",
+      "text": "Hoy Wipe SOLO, salvando el Rust con musica mates y el chat https://t.co/pcHbgAf3WU",
+      "url": "https://x.com/deowasd/status/2131027589414141952",
+      "expanded_urls": [
+        "https://kick.com/DEOWASD"
+      ],
+      "created_at": "2026-12-10T14:05:44.000Z",
+      "replies": 1,
+      "reposts": 0,
+      "likes": 2,
+      "views": 767,
+      "monitored_by": [
+        {
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
         }
       ]
     },
@@ -380,7 +418,7 @@
       "replies": 0,
       "reposts": 1,
       "likes": 7,
-      "views": 577,
+      "views": 602,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -400,7 +438,7 @@
       "replies": 7,
       "reposts": 2,
       "likes": 80,
-      "views": 5612,
+      "views": 5633,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -420,45 +458,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 5,
-      "views": 371,
-      "monitored_by": [
-        {
-          "account_id": "1262844103814983688",
-          "account_type": "streamer"
-        }
-      ]
-    },
-    {
-      "id": "2128503044442632518",
-      "author_id": "1262844103814983688",
-      "text": "Sale un nuevo server de Rust en LATAM https://t.co/SGQjE6WCiE APOYO #savingrust",
-      "url": "https://x.com/deowasd/status/2128503044442632518",
-      "expanded_urls": [
-        "https://discord.com/invite/fZS2rH7KH"
-      ],
-      "created_at": "2026-12-03T14:54:06.000Z",
-      "replies": 1,
-      "reposts": 1,
-      "likes": 3,
-      "views": 585,
-      "monitored_by": [
-        {
-          "account_id": "1262844103814983688",
-          "account_type": "streamer"
-        }
-      ]
-    },
-    {
-      "id": "2128378793811149006",
-      "author_id": "1262844103814983688",
-      "text": "Se viene Wipe TRYHARD de RUST #SAVINGRUST",
-      "url": "https://x.com/deowasd/status/2128378793811149006",
-      "expanded_urls": [],
-      "created_at": "2026-12-03T06:40:22.000Z",
-      "replies": 1,
-      "reposts": 2,
-      "likes": 16,
-      "views": 1188,
+      "views": 386,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -474,7 +474,7 @@
       "expanded_urls": [],
       "created_at": "2026-12-09T22:26:29.000Z",
       "replies": 0,
-      "reposts": 40,
+      "reposts": 55,
       "likes": 0,
       "views": 0,
       "monitored_by": [
@@ -511,8 +511,8 @@
       "created_at": "2026-12-09T04:47:07.000Z",
       "replies": 11,
       "reposts": 0,
-      "likes": 32,
-      "views": 2391,
+      "likes": 33,
+      "views": 2562,
       "monitored_by": [
         {
           "account_id": "3085086228",
@@ -550,7 +550,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 0,
-      "views": 131,
+      "views": 134,
       "monitored_by": [
         {
           "account_id": "3085086228",
@@ -570,7 +570,7 @@
       "replies": 0,
       "reposts": 2,
       "likes": 26,
-      "views": 1869,
+      "views": 1960,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -590,7 +590,7 @@
       "replies": 0,
       "reposts": 4,
       "likes": 0,
-      "views": 479,
+      "views": 487,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -610,7 +610,7 @@
       "replies": 0,
       "reposts": 4,
       "likes": 33,
-      "views": 2474,
+      "views": 2514,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -630,7 +630,7 @@
       "replies": 0,
       "reposts": 3,
       "likes": 29,
-      "views": 2306,
+      "views": 2335,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -650,7 +650,7 @@
       "replies": 1,
       "reposts": 4,
       "likes": 43,
-      "views": 4317,
+      "views": 4343,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -668,7 +668,7 @@
       "replies": 6,
       "reposts": 0,
       "likes": 18,
-      "views": 1486,
+      "views": 1522,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -686,7 +686,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 1,
-      "views": 125,
+      "views": 161,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -706,7 +706,7 @@
       "replies": 2,
       "reposts": 0,
       "likes": 4,
-      "views": 445,
+      "views": 448,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -726,7 +726,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 4,
-      "views": 197,
+      "views": 198,
       "monitored_by": [
         {
           "account_id": "792712514429673472",

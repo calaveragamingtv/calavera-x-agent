@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T06:16:09.771776+00:00",
-  "total": 181,
+  "updated_at": "2026-12-10T18:06:32.609714+00:00",
+  "total": 184,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1268,6 +1268,27 @@
       "score": 45,
       "category": "gaming",
       "reason": "Se trata de un tuit de tipo engagement bait basado en pedir likes a cambio de servidores, lo cual carece de valor informativo o contenido constructivo."
+    },
+    "2131027589414141952": {
+      "post_id": "2131027589414141952",
+      "should_like": true,
+      "score": 95,
+      "category": "kick",
+      "reason": "La publicación contiene un enlace válido a la plataforma Kick (kick.com/DEOWASD), cumpliendo con la prioridad de enlaces para oportunidades con creadores."
+    },
+    "2131040824838570415": {
+      "post_id": "2131040824838570415",
+      "should_like": true,
+      "score": 85,
+      "category": "rust",
+      "reason": "La publicación aporta información relevante y útil sobre el wipe de servidores de Rust, ofreciendo valor directo para la comunidad de jugadores."
+    },
+    "2131056460922523853": {
+      "post_id": "2131056460922523853",
+      "should_like": false,
+      "score": 60,
+      "category": "gaming",
+      "reason": "El contenido es una opinión breve y genérica sobre un juego sin aportar información profunda, entretenimiento elaborado o una oportunidad de interacción significativa."
     }
   }
 }

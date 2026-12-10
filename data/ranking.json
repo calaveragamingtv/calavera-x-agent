@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-10T06:16:06.620140+00:00",
+  "analyzed_at": "2026-12-10T18:06:27.882299+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
@@ -43,6 +43,14 @@
       "priority": "high",
       "recommended_action": "repost",
       "reason": "Anuncio oficial de Twitch Rivals sobre Rust con casters destacados como Welyn. Alta relevancia para la comunidad y excelente oportunidad para difusión."
+    },
+    {
+      "post_id": "2131040824838570415",
+      "score": 85,
+      "category": "event",
+      "priority": "high",
+      "recommended_action": "repost",
+      "reason": "Anuncia el wipe de servidores importantes de Rust en español (Vanilla Main, Solo Only y Modded x5), incluyendo un posible cierre definitivo del x5, lo cual es de gran interés para la comunidad hispanohablante."
     },
     {
       "post_id": "2129626343419830486",
@@ -109,12 +117,12 @@
       "reason": "Pregunta directa sobre servidores de entrenamiento en Rust ideal para debatir y aportar la experiencia propia de CalaveraGaming."
     },
     {
-      "post_id": "2128503044442632518",
+      "post_id": "2131027589414141952",
       "score": 65,
-      "category": "community",
+      "category": "creator",
       "priority": "medium",
       "recommended_action": "reply",
-      "reason": "Anuncio de un nuevo servidor de Rust en LATAM bajo la iniciativa #savingrust. Permite aportar opinión o apoyar iniciativas de la región."
+      "reason": "Un creador comparte su directo de streaming jugando un wipe en modo Solo, lo que permite interactuar con colegas del ecosistema de Rust y generar comunidad."
     },
     {
       "post_id": "2129965851591737725",
@@ -139,14 +147,6 @@
       "priority": "medium",
       "recommended_action": "reply",
       "reason": "Actualización de un servidor hispano de Rust Creativo sobre mejoras en menús y funcionalidades, relevante para creadores de contenido de la comunidad hispanohablante."
-    },
-    {
-      "post_id": "2128378793811149006",
-      "score": 55,
-      "category": "community",
-      "priority": "medium",
-      "recommended_action": "ignore",
-      "reason": "Aviso sobre un wipe tryhard de Rust con el hashtag #savingrust. Es relevante pero aporta menos información novedosa que los streams o actualizaciones oficiales."
     },
     {
       "post_id": "2129628221025222727",
@@ -261,14 +261,6 @@
       "reason": "Retweet genérico sin contexto claro en el texto."
     },
     {
-      "post_id": "2128964363927101544",
-      "score": 15,
-      "category": "other",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "El tweet habla sobre s&box pasando a ser Free to Play. Aunque fue retwitteado por una cuenta de la comunidad hispana de Rust, el juego en sí no es Rust, por lo que la relevancia directa para CalaveraGaming es mínima."
-    },
-    {
       "post_id": "2130080904563523912",
       "score": 15,
       "category": "other",
@@ -283,6 +275,14 @@
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Retweet de contenido exterior o ambiguo."
+    },
+    {
+      "post_id": "2131056460922523853",
+      "score": 10,
+      "category": "other",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "No contiene información relevante sobre Rust ni sobre gaming que amerite la atención de la cuenta."
     },
     {
       "post_id": "2128292863343513852",
