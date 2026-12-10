@@ -62,8 +62,8 @@
           "payload": null
         }
       },
-      "likes": 1240,
-      "views": 386212,
+      "likes": 1239,
+      "views": 386498,
       "replies": 76,
       "reposts": 123
     },
@@ -134,7 +134,7 @@
         }
       },
       "likes": 119,
-      "views": 24052,
+      "views": 24060,
       "replies": 5,
       "reposts": 8
     },
@@ -8813,7 +8813,7 @@
         }
       },
       "likes": 0,
-      "views": 121,
+      "views": 131,
       "replies": 0,
       "reposts": 0
     },
@@ -8885,7 +8885,7 @@
         }
       },
       "likes": 3,
-      "views": 1598,
+      "views": 1602,
       "replies": 1,
       "reposts": 0
     },
@@ -8956,7 +8956,7 @@
         }
       },
       "likes": 35,
-      "views": 7804,
+      "views": 7810,
       "replies": 0,
       "reposts": 2
     },
@@ -9091,7 +9091,7 @@
         }
       },
       "likes": 3,
-      "views": 582,
+      "views": 585,
       "replies": 1,
       "reposts": 1
     },
@@ -9151,7 +9151,7 @@
         }
       },
       "likes": 16,
-      "views": 1187,
+      "views": 1188,
       "replies": 1,
       "reposts": 2
     },
@@ -9305,13 +9305,17 @@
       },
       "actions": {
         "like": {
-          "status": "not_started",
-          "attempts": 0,
-          "last_attempt_at": null,
-          "completed_at": null,
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-10T06:16:17.942906+00:00",
+          "completed_at": "2026-12-10T06:16:19.154506+00:00",
           "error": null,
-          "external_id": null,
-          "payload": null
+          "external_id": "2128561393993457668",
+          "payload": {
+            "post_id": "2128561393993457668",
+            "mode": "live",
+            "stage": "completed"
+          }
         },
         "reply": {
           "status": "not_started",
@@ -9333,7 +9337,7 @@
         }
       },
       "likes": 5,
-      "views": 2134,
+      "views": 2143,
       "replies": 0,
       "reposts": 0
     },
@@ -9393,7 +9397,7 @@
         }
       },
       "likes": 5,
-      "views": 2219,
+      "views": 2228,
       "replies": 0,
       "reposts": 0
     },
@@ -9458,7 +9462,7 @@
         }
       },
       "likes": 6,
-      "views": 731,
+      "views": 734,
       "replies": 2,
       "reposts": 2
     },
@@ -9837,7 +9841,7 @@
         }
       },
       "likes": 80,
-      "views": 5601,
+      "views": 5612,
       "replies": 7,
       "reposts": 2
     },
@@ -9903,7 +9907,7 @@
         }
       },
       "likes": 5,
-      "views": 369,
+      "views": 371,
       "replies": 1,
       "reposts": 0
     },
@@ -10033,7 +10037,7 @@
       "likes": 0,
       "views": 24,
       "replies": 0,
-      "reposts": 1036
+      "reposts": 1038
     },
     "2128932299853140167": {
       "id": "2128932299853140167",
@@ -10296,7 +10300,7 @@
         }
       },
       "likes": 6,
-      "views": 1003,
+      "views": 1005,
       "replies": 1,
       "reposts": 0
     },
@@ -10433,7 +10437,7 @@
         }
       },
       "likes": 43,
-      "views": 4221,
+      "views": 4317,
       "replies": 1,
       "reposts": 4
     },
@@ -10495,7 +10499,7 @@
         }
       },
       "likes": 13,
-      "views": 1383,
+      "views": 1387,
       "replies": 2,
       "reposts": 0
     },
@@ -10757,7 +10761,7 @@
         }
       },
       "likes": 29,
-      "views": 2195,
+      "views": 2306,
       "replies": 0,
       "reposts": 3
     },
@@ -10828,7 +10832,7 @@
         }
       },
       "likes": 4,
-      "views": 193,
+      "views": 197,
       "replies": 1,
       "reposts": 0
     },
@@ -10894,7 +10898,7 @@
         }
       },
       "likes": 33,
-      "views": 2305,
+      "views": 2474,
       "replies": 0,
       "reposts": 4
     },
@@ -10962,7 +10966,7 @@
         }
       },
       "likes": 0,
-      "views": 3068,
+      "views": 3157,
       "replies": 0,
       "reposts": 4
     },
@@ -11028,9 +11032,9 @@
           "payload": null
         }
       },
-      "likes": 241,
-      "views": 62183,
-      "replies": 42,
+      "likes": 246,
+      "views": 64260,
+      "replies": 46,
       "reposts": 4
     },
     "2129995012675100674": {
@@ -11092,7 +11096,7 @@
         }
       },
       "likes": 7,
-      "views": 560,
+      "views": 577,
       "replies": 0,
       "reposts": 1
     },
@@ -11152,7 +11156,7 @@
         }
       },
       "likes": 18,
-      "views": 1198,
+      "views": 1486,
       "replies": 6,
       "reposts": 0
     },
@@ -11223,7 +11227,7 @@
         }
       },
       "likes": 4,
-      "views": 427,
+      "views": 445,
       "replies": 2,
       "reposts": 0
     },
@@ -11288,8 +11292,8 @@
           "payload": null
         }
       },
-      "likes": 25,
-      "views": 1518,
+      "likes": 26,
+      "views": 1869,
       "replies": 0,
       "reposts": 2
     },
@@ -11351,9 +11355,9 @@
         }
       },
       "likes": 0,
-      "views": 459,
+      "views": 479,
       "replies": 0,
-      "reposts": 3
+      "reposts": 4
     },
     "2130524619773813110": {
       "id": "2130524619773813110",
@@ -11383,13 +11387,17 @@
       },
       "actions": {
         "like": {
-          "status": "not_started",
-          "attempts": 0,
-          "last_attempt_at": null,
-          "completed_at": null,
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-10T06:16:16.815878+00:00",
+          "completed_at": "2026-12-10T06:16:17.932329+00:00",
           "error": null,
-          "external_id": null,
-          "payload": null
+          "external_id": "2130524619773813110",
+          "payload": {
+            "post_id": "2130524619773813110",
+            "mode": "live",
+            "stage": "completed"
+          }
         },
         "reply": {
           "status": "completed",
@@ -11415,9 +11423,9 @@
           "payload": null
         }
       },
-      "likes": 10,
-      "views": 728,
-      "replies": 5,
+      "likes": 32,
+      "views": 2391,
+      "replies": 11,
       "reposts": 0
     },
     "2130414835061903674": {
@@ -11475,10 +11483,400 @@
           "payload": null
         }
       },
-      "likes": 0,
-      "views": 42,
-      "replies": 0,
+      "likes": 1,
+      "views": 125,
+      "replies": 1,
       "reposts": 0
+    },
+    "2130743132124004858": {
+      "id": "2130743132124004858",
+      "author_id": "779120759000137728",
+      "text": "RT @sinmasburgos: 😗Hemos estado trabajando en mejorar los menús y funcionalidades de nuestro servidor de Rust Creativo. \n\nOs hemos escuchad…",
+      "url": "https://x.com/RustSpain_com/status/2130743132124004858",
+      "created_at": "2026-12-09T19:15:24.000Z",
+      "expanded_urls": [],
+      "monitored_by": [
+        {
+          "account_id": "779120759000137728",
+          "account_type": "server"
+        }
+      ],
+      "first_seen_at": "2026-12-10T06:16:04.363162+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2130743132124004858",
+          "score": 55,
+          "category": "community",
+          "priority": "medium",
+          "recommended_action": "reply",
+          "reason": "Actualización de un servidor hispano de Rust Creativo sobre mejoras en menús y funcionalidades, relevante para creadores de contenido de la comunidad hispanohablante."
+        },
+        "completed_at": "2026-12-10T06:16:06.561130+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-10T06:16:11.640832+00:00",
+          "completed_at": "2026-12-10T06:16:12.641739+00:00",
+          "error": null,
+          "external_id": "2130909426890821829",
+          "payload": {
+            "post_id": "2130743132124004858",
+            "reply_text": "Qué temazo que le metan laburo a eso, los servidores de creativo hacían falta que se pulieran un cacho los menús.",
+            "mode": "live",
+            "stage": "completed"
+          }
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 0,
+      "views": 16,
+      "replies": 0,
+      "reposts": 6
+    },
+    "2130762767754023081": {
+      "id": "2130762767754023081",
+      "author_id": "1542707718",
+      "text": "RT @TwitchRivals: Team @jun1nj 🇧🇷 living every gamer's dream... Until it's time to work 😅🏠🎮 https://t.co/Px3TBjkJqT",
+      "url": "https://x.com/playrust/status/2130762767754023081",
+      "created_at": "2026-12-09T20:33:26.000Z",
+      "expanded_urls": [
+        "https://twitter.com/TwitchRivals/status/2130738952269095187"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "1542707718",
+          "account_type": "official"
+        }
+      ],
+      "first_seen_at": "2026-12-10T06:16:04.363186+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2130762767754023081",
+          "score": 75,
+          "category": "event",
+          "priority": "high",
+          "recommended_action": "repost",
+          "reason": "Contenido multimedia oficial relacionado con Twitch Rivals y creadores participando en el torneo de Rust, ideal para conectar con la audiencia del evento."
+        },
+        "completed_at": "2026-12-10T06:16:06.571922+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-10T06:16:14.582489+00:00",
+          "completed_at": "2026-12-10T06:16:15.715930+00:00",
+          "error": null,
+          "external_id": "2130762767754023081",
+          "payload": {
+            "post_id": "2130762767754023081",
+            "mode": "live",
+            "stage": "completed"
+          }
+        }
+      },
+      "likes": 0,
+      "views": 2448,
+      "replies": 0,
+      "reposts": 4
+    },
+    "2130739158536638513": {
+      "id": "2130739158536638513",
+      "author_id": "1542707718",
+      "text": "Twitch Rivals Team Battle VII starts tonight! ⚔️☢️💰\n\n150 creators from around the world compete in the 7th annual Rust Twitch Rivals for a slice of a $100,000 prize pool!\n\nTune in to claim your Drops and watch the chaos unfold.\n\nSync your accounts here: https://t.co/geukSjNebY\n\nBeware of scams. Facepunch will never DM you regarding Drops",
+      "url": "https://x.com/playrust/status/2130739158536638513",
+      "created_at": "2026-12-09T18:59:37.000Z",
+      "expanded_urls": [
+        "https://twitch.facepunch.com/"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "1542707718",
+          "account_type": "official"
+        }
+      ],
+      "first_seen_at": "2026-12-10T06:16:04.363193+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2130739158536638513",
+          "score": 92,
+          "category": "official_news",
+          "priority": "high",
+          "recommended_action": "repost",
+          "reason": "Anuncio oficial de PlayRust sobre el inicio de Twitch Rivals Team Battle VII, un evento masivo con 150 creadores y drops, crucial para la comunidad y con alto impacto temporal."
+        },
+        "completed_at": "2026-12-10T06:16:06.581752+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-10T06:16:15.726733+00:00",
+          "completed_at": "2026-12-10T06:16:16.805109+00:00",
+          "error": null,
+          "external_id": "2130739158536638513",
+          "payload": {
+            "post_id": "2130739158536638513",
+            "mode": "live",
+            "stage": "completed"
+          }
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-10T06:16:12.652513+00:00",
+          "completed_at": "2026-12-10T06:16:13.529976+00:00",
+          "error": null,
+          "external_id": "2130739158536638513",
+          "payload": {
+            "post_id": "2130739158536638513",
+            "mode": "live",
+            "stage": "completed"
+          }
+        }
+      },
+      "likes": 92,
+      "views": 13837,
+      "replies": 9,
+      "reposts": 7
+    },
+    "2130733013617049666": {
+      "id": "2130733013617049666",
+      "author_id": "1542707718",
+      "text": "RT @TwitchRivals: Fresh start. Everyone’s ready? We’re LIVE with the pre-show and all the action of Day 1. 🏝️\n\n📍 @playrust Team Battle VII…",
+      "url": "https://x.com/playrust/status/2130733013617049666",
+      "created_at": "2026-12-09T18:35:12.000Z",
+      "expanded_urls": [],
+      "monitored_by": [
+        {
+          "account_id": "1542707718",
+          "account_type": "official"
+        }
+      ],
+      "first_seen_at": "2026-12-10T06:16:04.363198+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2130733013617049666",
+          "score": 85,
+          "category": "event",
+          "priority": "high",
+          "recommended_action": "repost",
+          "reason": "Retweet oficial del inicio del Día 1 de Twitch Rivals Team Battle VII. Excelente oportunidad para amplificar el contenido del evento en curso."
+        },
+        "completed_at": "2026-12-10T06:16:06.591408+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-10T06:16:13.540579+00:00",
+          "completed_at": "2026-12-10T06:16:14.572059+00:00",
+          "error": null,
+          "external_id": "2130733013617049666",
+          "payload": {
+            "post_id": "2130733013617049666",
+            "mode": "live",
+            "stage": "completed"
+          }
+        }
+      },
+      "likes": 0,
+      "views": 2461,
+      "replies": 0,
+      "reposts": 5
+    },
+    "2130791219785593195": {
+      "id": "2130791219785593195",
+      "author_id": "3085086228",
+      "text": "RT @ivankodcerro: Ey @ROBRUNGame cuantos likes en este tweet para que pongan servers en LATAM ?",
+      "url": "https://x.com/Karinios0/status/2130791219785593195",
+      "created_at": "2026-12-09T22:26:29.000Z",
+      "expanded_urls": [],
+      "monitored_by": [
+        {
+          "account_id": "3085086228",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-10T06:16:04.363231+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2130791219785593195",
+          "score": 45,
+          "category": "discussion",
+          "priority": "medium",
+          "recommended_action": "ignore",
+          "reason": "Pregunta genérica sobre la petición de servidores en LATAM para otro juego o contexto poco claro, con bajo valor estratégico directo para Rust."
+        },
+        "completed_at": "2026-12-10T06:16:06.600957+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 0,
+      "views": 0,
+      "replies": 0,
+      "reposts": 40
+    },
+    "2130653133869080961": {
+      "id": "2130653133869080961",
+      "author_id": "3085086228",
+      "text": "RT @bloomerr_: Looking at Rust Twitch Rivals lineup, and people who put thousands of hours grinding like @toofreezyy @ezbompany1 @iRiskpvp…",
+      "url": "https://x.com/Karinios0/status/2130653133869080961",
+      "created_at": "2026-12-09T13:17:47.000Z",
+      "expanded_urls": [],
+      "monitored_by": [
+        {
+          "account_id": "3085086228",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-10T06:16:04.363236+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2130653133869080961",
+          "score": 58,
+          "category": "community",
+          "priority": "medium",
+          "recommended_action": "reply",
+          "reason": "Mención sobre jugadores con miles de horas en la lineup de Rust Twitch Rivals, abre debate sobre el balance y grinders del juego."
+        },
+        "completed_at": "2026-12-10T06:16:06.610548+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-10T06:16:10.651828+00:00",
+          "completed_at": "2026-12-10T06:16:11.630205+00:00",
+          "error": null,
+          "external_id": "2130909422704640325",
+          "payload": {
+            "post_id": "2130653133869080961",
+            "reply_text": "Twitch Rivals always brings the debate about pure pvpers vs content creators, but you gotta respect the grind those guys put in.",
+            "mode": "live",
+            "stage": "completed"
+          }
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 0,
+      "views": 0,
+      "replies": 0,
+      "reposts": 4
     }
   }
 }

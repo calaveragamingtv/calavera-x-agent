@@ -1,7 +1,7 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-09T10:16:38.069475+00:00",
-  "model": null,
+  "analyzed_at": "2026-12-10T06:16:06.620140+00:00",
+  "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
     {
@@ -13,28 +13,20 @@
       "reason": "Publicación directa de Rustafied anunciando la llegada de la actualización mensual. Es información crucial y de máxima actualidad para la comunidad de Rust."
     },
     {
-      "post_id": "2129621849369629123",
-      "score": 95,
-      "category": "official_news",
-      "priority": "high",
-      "recommended_action": "repost",
-      "reason": "Anuncio oficial directo de Facepunch sobre la actualización 'Skin Deep' (tatuajes, lluvia, tech tree). Es la noticia más importante para un creador de contenido de Rust."
-    },
-    {
-      "post_id": "2129229338625106304",
-      "score": 95,
-      "category": "official_news",
-      "priority": "high",
-      "recommended_action": "repost",
-      "reason": "Anuncio oficial de Facepunch sobre Twitch Rivals Team Battle VII y drops exclusivos, con alto impacto en la comunidad de Rust."
-    },
-    {
       "post_id": "2115490600191688909",
       "score": 92,
       "category": "update",
       "priority": "high",
       "recommended_action": "reply",
       "reason": "Presentación de la nueva arma Uzi con una mecánica única de culata. Excelente oportunidad para opinar sobre el meta de armas en Rust."
+    },
+    {
+      "post_id": "2130739158536638513",
+      "score": 92,
+      "category": "official_news",
+      "priority": "high",
+      "recommended_action": "repost",
+      "reason": "Anuncio oficial de PlayRust sobre el inicio de Twitch Rivals Team Battle VII, un evento masivo con 150 creadores y drops, crucial para la comunidad y con alto impacto temporal."
     },
     {
       "post_id": "2128549837696102767",
@@ -61,6 +53,14 @@
       "reason": "Es un retweet del anuncio oficial de la Skin Deep Update. Aunque es relevante, al ser un RT del mismo contenido oficial, se prioriza el tuit original."
     },
     {
+      "post_id": "2130733013617049666",
+      "score": 85,
+      "category": "event",
+      "priority": "high",
+      "recommended_action": "repost",
+      "reason": "Retweet oficial del inicio del Día 1 de Twitch Rivals Team Battle VII. Excelente oportunidad para amplificar el contenido del evento en curso."
+    },
+    {
       "post_id": "2129954032101818672",
       "score": 85,
       "category": "update",
@@ -69,20 +69,20 @@
       "reason": "Publicación oficial sobre la nueva función de tatuajes en Rust, invitando a la comunidad a mostrar creaciones. Gran oportunidad para interactuar mostrando contenido propio."
     },
     {
-      "post_id": "2128932299853140167",
-      "score": 85,
-      "category": "event",
-      "priority": "high",
-      "recommended_action": "reply",
-      "reason": "Publicación oficial de PlayRust relacionada con el evento y los Twitch Drops. Al ser contenido oficial del juego que menciona drops y jugabilidad, permite a CalaveraGaming interactuar directamente con la cuenta principal del juego."
-    },
-    {
       "post_id": "2128561393993457668",
       "score": 75,
       "category": "update",
       "priority": "high",
       "recommended_action": "ignore",
       "reason": "Aviso directo de Rustafied sobre el lanzamiento del cliente y el inicio del wipe. Alta relevancia temporal pero menor capacidad de interacción original."
+    },
+    {
+      "post_id": "2130762767754023081",
+      "score": 75,
+      "category": "event",
+      "priority": "high",
+      "recommended_action": "repost",
+      "reason": "Contenido multimedia oficial relacionado con Twitch Rivals y creadores participando en el torneo de Rust, ideal para conectar con la audiencia del evento."
     },
     {
       "post_id": "2128555154915881020",
@@ -117,14 +117,6 @@
       "reason": "Anuncio de un nuevo servidor de Rust en LATAM bajo la iniciativa #savingrust. Permite aportar opinión o apoyar iniciativas de la región."
     },
     {
-      "post_id": "2127917862371098760",
-      "score": 65,
-      "category": "discussion",
-      "priority": "medium",
-      "recommended_action": "reply",
-      "reason": "Invita a streamers y jugadores de Rust a debatir y dar su opinión de manera honesta, lo que presenta una gran oportunidad para generar conversación y aportar la visión propia como creador."
-    },
-    {
       "post_id": "2129965851591737725",
       "score": 65,
       "category": "gameplay",
@@ -133,12 +125,20 @@
       "reason": "Contenido de gameplay y trucos en Rust por parte de un creador. Permite generar conversación sobre mecánicas del juego."
     },
     {
-      "post_id": "2128662286587801932",
-      "score": 60,
+      "post_id": "2130653133869080961",
+      "score": 58,
       "category": "community",
       "priority": "medium",
-      "recommended_action": "ignore",
-      "reason": "Promoción de un nuevo outpost y casino en los servidores de RustSpain. Relevante para la comunidad local pero con menor impacto analítico."
+      "recommended_action": "reply",
+      "reason": "Mención sobre jugadores con miles de horas en la lineup de Rust Twitch Rivals, abre debate sobre el balance y grinders del juego."
+    },
+    {
+      "post_id": "2130743132124004858",
+      "score": 55,
+      "category": "community",
+      "priority": "medium",
+      "recommended_action": "reply",
+      "reason": "Actualización de un servidor hispano de Rust Creativo sobre mejoras en menús y funcionalidades, relevante para creadores de contenido de la comunidad hispanohablante."
     },
     {
       "post_id": "2128378793811149006",
@@ -187,6 +187,14 @@
       "priority": "medium",
       "recommended_action": "ignore",
       "reason": "Directo de un creador sobre Rust tocando el tema de si el juego está muriendo, pero no ofrece una oportunidad clara de participación única."
+    },
+    {
+      "post_id": "2130791219785593195",
+      "score": 45,
+      "category": "discussion",
+      "priority": "medium",
+      "recommended_action": "ignore",
+      "reason": "Pregunta genérica sobre la petición de servidores en LATAM para otro juego o contexto poco claro, con bajo valor estratégico directo para Rust."
     },
     {
       "post_id": "2130524619773813110",
@@ -251,14 +259,6 @@
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Retweet genérico sin contexto claro en el texto."
-    },
-    {
-      "post_id": "2127588804697727188",
-      "score": 20,
-      "category": "other",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Contenido genérico o de otro juego sin relevancia directa para Rust."
     },
     {
       "post_id": "2128964363927101544",

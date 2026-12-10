@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09T06:13:12.511846+00:00",
-  "total": 175,
+  "updated_at": "2026-12-10T06:16:09.771776+00:00",
+  "total": 181,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1226,6 +1226,48 @@
       "score": 50,
       "category": "community",
       "reason": "La publicación es una consulta personal sobre una posible estafa con entradas de un festival; carece de valor de entretenimiento, informativo o relación destacada para un Like."
+    },
+    "2130739158536638513": {
+      "post_id": "2130739158536638513",
+      "should_like": true,
+      "score": 90,
+      "category": "twitch",
+      "reason": "La publicación incluye un enlace directo a twitch.facepunch.com relacionado con el evento Twitch Rivals de Rust, cumpliendo con la prioridad de enlaces a plataformas de streaming."
+    },
+    "2130743132124004858": {
+      "post_id": "2130743132124004858",
+      "should_like": true,
+      "score": 80,
+      "category": "rust",
+      "reason": "La publicación comparte mejoras y actualizaciones prácticas en los menús y funcionalidades de un servidor de Rust Creativo, aportando valor a la comunidad."
+    },
+    "2130762767754023081": {
+      "post_id": "2130762767754023081",
+      "should_like": true,
+      "score": 78,
+      "category": "gaming",
+      "reason": "Muestra un momento entretenido relacionado con el evento Twitch Rivals de Rust, combinando humor y la vivencia de los creadores de contenido."
+    },
+    "2130653133869080961": {
+      "post_id": "2130653133869080961",
+      "should_like": true,
+      "score": 76,
+      "category": "rust",
+      "reason": "Reconoce el esfuerzo y las horas de dedicación de jugadores y creadores competitivos en la alineación de Twitch Rivals."
+    },
+    "2130733013617049666": {
+      "post_id": "2130733013617049666",
+      "should_like": true,
+      "score": 75,
+      "category": "rust",
+      "reason": "Anuncia el inicio y la transmisión del primer día de un evento oficial importante de Rust, generando oportunidad de conexión con la comunidad."
+    },
+    "2130791219785593195": {
+      "post_id": "2130791219785593195",
+      "should_like": false,
+      "score": 45,
+      "category": "gaming",
+      "reason": "Se trata de un tuit de tipo engagement bait basado en pedir likes a cambio de servidores, lo cual carece de valor informativo o contenido constructivo."
     }
   }
 }

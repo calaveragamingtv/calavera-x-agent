@@ -10,8 +10,8 @@
     "created_at": "2026-09-23T19:04:01.000Z",
     "replies": 76,
     "reposts": 123,
-    "likes": 1240,
-    "views": 386212,
+    "likes": 1239,
+    "views": 386498,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -31,7 +31,7 @@
     "replies": 5,
     "reposts": 8,
     "likes": 119,
-    "views": 24052,
+    "views": 24060,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -87,7 +87,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 5,
-    "views": 2134,
+    "views": 2143,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -105,7 +105,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 5,
-    "views": 2219,
+    "views": 2228,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -126,7 +126,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 3,
-    "views": 1598,
+    "views": 1602,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -147,7 +147,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 35,
-    "views": 7804,
+    "views": 7810,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -185,7 +185,25 @@
     "replies": 2,
     "reposts": 2,
     "likes": 6,
-    "views": 731,
+    "views": 734,
+    "monitored_by": [
+      {
+        "account_id": "779120759000137728",
+        "account_type": "server"
+      }
+    ]
+  },
+  {
+    "id": "2130743132124004858",
+    "author_id": "779120759000137728",
+    "text": "RT @sinmasburgos: 😗Hemos estado trabajando en mejorar los menús y funcionalidades de nuestro servidor de Rust Creativo. \n\nOs hemos escuchad…",
+    "url": "https://x.com/RustSpain_com/status/2130743132124004858",
+    "expanded_urls": [],
+    "created_at": "2026-12-09T19:15:24.000Z",
+    "replies": 0,
+    "reposts": 6,
+    "likes": 0,
+    "views": 16,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -221,7 +239,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 6,
-    "views": 1003,
+    "views": 1005,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -239,7 +257,7 @@
     ],
     "created_at": "2026-12-04T21:27:13.000Z",
     "replies": 0,
-    "reposts": 1036,
+    "reposts": 1038,
     "likes": 0,
     "views": 24,
     "monitored_by": [
@@ -250,22 +268,60 @@
     ]
   },
   {
-    "id": "2128662286587801932",
-    "author_id": "779120759000137728",
-    "text": "El nuevo casino del outpost de nuestro nuevo server Vanilla Montly te espera.\n\n- Edificios exteriores e interiores.\n+ Aprovechamiento de los edificios.\n\n¡Descubre nuestro outpost optimizado! \n\nBusca RustSpain en la lista de servidores de comunidad.🧡 https://t.co/HXRgpqmwed",
-    "url": "https://x.com/RustSpain_com/status/2128662286587801932",
+    "id": "2130762767754023081",
+    "author_id": "1542707718",
+    "text": "RT @TwitchRivals: Team @jun1nj 🇧🇷 living every gamer's dream... Until it's time to work 😅🏠🎮 https://t.co/Px3TBjkJqT",
+    "url": "https://x.com/playrust/status/2130762767754023081",
     "expanded_urls": [
-      "https://twitter.com/RustSpain_com/status/2128662286587801932"
+      "https://twitter.com/TwitchRivals/status/2130738952269095187"
     ],
-    "created_at": "2026-12-04T01:26:52.000Z",
+    "created_at": "2026-12-09T20:33:26.000Z",
     "replies": 0,
-    "reposts": 0,
-    "likes": 5,
-    "views": 416,
+    "reposts": 4,
+    "likes": 0,
+    "views": 2448,
     "monitored_by": [
       {
-        "account_id": "779120759000137728",
-        "account_type": "server"
+        "account_id": "1542707718",
+        "account_type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2130739158536638513",
+    "author_id": "1542707718",
+    "text": "Twitch Rivals Team Battle VII starts tonight! ⚔️☢️💰\n\n150 creators from around the world compete in the 7th annual Rust Twitch Rivals for a slice of a $100,000 prize pool!\n\nTune in to claim your Drops and watch the chaos unfold.\n\nSync your accounts here: https://t.co/geukSjNebY\n\nBeware of scams. Facepunch will never DM you regarding Drops",
+    "url": "https://x.com/playrust/status/2130739158536638513",
+    "expanded_urls": [
+      "https://twitch.facepunch.com/"
+    ],
+    "created_at": "2026-12-09T18:59:37.000Z",
+    "replies": 9,
+    "reposts": 7,
+    "likes": 92,
+    "views": 13837,
+    "monitored_by": [
+      {
+        "account_id": "1542707718",
+        "account_type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2130733013617049666",
+    "author_id": "1542707718",
+    "text": "RT @TwitchRivals: Fresh start. Everyone’s ready? We’re LIVE with the pre-show and all the action of Day 1. 🏝️\n\n📍 @playrust Team Battle VII…",
+    "url": "https://x.com/playrust/status/2130733013617049666",
+    "expanded_urls": [],
+    "created_at": "2026-12-09T18:35:12.000Z",
+    "replies": 0,
+    "reposts": 5,
+    "likes": 0,
+    "views": 2461,
+    "monitored_by": [
+      {
+        "account_id": "1542707718",
+        "account_type": "official"
       }
     ]
   },
@@ -279,7 +335,7 @@
     "replies": 0,
     "reposts": 4,
     "likes": 0,
-    "views": 3068,
+    "views": 3157,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -296,69 +352,10 @@
       "https://twitter.com/playrust/status/2129954032101818672"
     ],
     "created_at": "2026-12-07T14:59:48.000Z",
-    "replies": 42,
+    "replies": 46,
     "reposts": 4,
-    "likes": 241,
-    "views": 62183,
-    "monitored_by": [
-      {
-        "account_id": "1542707718",
-        "account_type": "official"
-      }
-    ]
-  },
-  {
-    "id": "2129621849369629123",
-    "author_id": "1542707718",
-    "text": "In case you missed it, the Skin Deep Update is now live! This month's update includes the new Tattooing feature, updated rain wetness, a Tech Tree reshuffle, optimisations, and more! 🖋️☢️🌴 https://t.co/36E0ILmqlp",
-    "url": "https://x.com/playrust/status/2129621849369629123",
-    "expanded_urls": [
-      "https://twitter.com/playrust/status/2129621849369629123"
-    ],
-    "created_at": "2026-12-06T16:59:50.000Z",
-    "replies": 21,
-    "reposts": 10,
-    "likes": 140,
-    "views": 22688,
-    "monitored_by": [
-      {
-        "account_id": "1542707718",
-        "account_type": "official"
-      }
-    ]
-  },
-  {
-    "id": "2129229338625106304",
-    "author_id": "1542707718",
-    "text": "Twitch Rivals is back for one last competition of the year - Team Battle VII is almost here! ⚔️☢️☠️\n\nCheck out the exclusive Twitch Rivals Drops, available Dec 9th-13th.\n\nFull schedule and team list from Twitch here: https://t.co/QAUZfej62q\n\n@TwitchRivals https://t.co/V0UPfgxYQT",
-    "url": "https://x.com/playrust/status/2129229338625106304",
-    "expanded_urls": [
-      "https://schedule.twitchrivals.com/events/rust-team-battle-vii-JgV3e",
-      "https://twitter.com/playrust/status/2129229338625106304"
-    ],
-    "created_at": "2026-12-05T15:00:08.000Z",
-    "replies": 22,
-    "reposts": 85,
-    "likes": 660,
-    "views": 98180,
-    "monitored_by": [
-      {
-        "account_id": "1542707718",
-        "account_type": "official"
-      }
-    ]
-  },
-  {
-    "id": "2128932299853140167",
-    "author_id": "1542707718",
-    "text": "More displays of skill, more drama, and more Drops.",
-    "url": "https://x.com/playrust/status/2128932299853140167",
-    "expanded_urls": [],
-    "created_at": "2026-12-04T19:19:48.000Z",
-    "replies": 20,
-    "reposts": 6,
-    "likes": 98,
-    "views": 19499,
+    "likes": 246,
+    "views": 64260,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -379,7 +376,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 7,
-    "views": 560,
+    "views": 577,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -399,7 +396,7 @@
     "replies": 7,
     "reposts": 2,
     "likes": 80,
-    "views": 5601,
+    "views": 5612,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -419,7 +416,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 5,
-    "views": 369,
+    "views": 371,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -439,7 +436,7 @@
     "replies": 1,
     "reposts": 1,
     "likes": 3,
-    "views": 582,
+    "views": 585,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -457,10 +454,46 @@
     "replies": 1,
     "reposts": 2,
     "likes": 16,
-    "views": 1187,
+    "views": 1188,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
+        "account_type": "streamer"
+      }
+    ]
+  },
+  {
+    "id": "2130791219785593195",
+    "author_id": "3085086228",
+    "text": "RT @ivankodcerro: Ey @ROBRUNGame cuantos likes en este tweet para que pongan servers en LATAM ?",
+    "url": "https://x.com/Karinios0/status/2130791219785593195",
+    "expanded_urls": [],
+    "created_at": "2026-12-09T22:26:29.000Z",
+    "replies": 0,
+    "reposts": 40,
+    "likes": 0,
+    "views": 0,
+    "monitored_by": [
+      {
+        "account_id": "3085086228",
+        "account_type": "streamer"
+      }
+    ]
+  },
+  {
+    "id": "2130653133869080961",
+    "author_id": "3085086228",
+    "text": "RT @bloomerr_: Looking at Rust Twitch Rivals lineup, and people who put thousands of hours grinding like @toofreezyy @ezbompany1 @iRiskpvp…",
+    "url": "https://x.com/Karinios0/status/2130653133869080961",
+    "expanded_urls": [],
+    "created_at": "2026-12-09T13:17:47.000Z",
+    "replies": 0,
+    "reposts": 4,
+    "likes": 0,
+    "views": 0,
+    "monitored_by": [
+      {
+        "account_id": "3085086228",
         "account_type": "streamer"
       }
     ]
@@ -472,10 +505,10 @@
     "url": "https://x.com/Karinios0/status/2130524619773813110",
     "expanded_urls": [],
     "created_at": "2026-12-09T04:47:07.000Z",
-    "replies": 5,
+    "replies": 11,
     "reposts": 0,
-    "likes": 10,
-    "views": 728,
+    "likes": 32,
+    "views": 2391,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -513,45 +546,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 0,
-    "views": 121,
-    "monitored_by": [
-      {
-        "account_id": "3085086228",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
-    "id": "2127917862371098760",
-    "author_id": "3085086228",
-    "text": "RT @PanpotsTV: Me gustaria que todos los STREAMERS y JUGADORES de Rust que vean este post contestaran de manera honesta y dieran su opinion…",
-    "url": "https://x.com/Karinios0/status/2127917862371098760",
-    "expanded_urls": [],
-    "created_at": "2026-12-02T00:08:47.000Z",
-    "replies": 0,
-    "reposts": 13,
-    "likes": 0,
-    "views": 0,
-    "monitored_by": [
-      {
-        "account_id": "3085086228",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
-    "id": "2127588804697727188",
-    "author_id": "3085086228",
-    "text": "https://t.co/rmBU3ZbvjU HERMOSA JUGADA DE TUNG TUNG SAHUR",
-    "url": "https://x.com/Karinios0/status/2127588804697727188",
-    "expanded_urls": [
-      "https://kick.com/karinios0/clips/clip_01M8QCF1JRXE1M1VDD1GYPG5KV"
-    ],
-    "created_at": "2026-12-01T02:21:14.000Z",
-    "replies": 0,
-    "reposts": 0,
-    "likes": 3,
-    "views": 460,
+    "views": 131,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -570,8 +565,8 @@
     "created_at": "2026-12-08T17:55:28.000Z",
     "replies": 0,
     "reposts": 2,
-    "likes": 25,
-    "views": 1518,
+    "likes": 26,
+    "views": 1869,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -589,9 +584,9 @@
     ],
     "created_at": "2026-12-08T17:55:07.000Z",
     "replies": 0,
-    "reposts": 3,
+    "reposts": 4,
     "likes": 0,
-    "views": 459,
+    "views": 479,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -611,7 +606,7 @@
     "replies": 0,
     "reposts": 4,
     "likes": 33,
-    "views": 2305,
+    "views": 2474,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -631,7 +626,7 @@
     "replies": 0,
     "reposts": 3,
     "likes": 29,
-    "views": 2195,
+    "views": 2306,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -651,7 +646,7 @@
     "replies": 1,
     "reposts": 4,
     "likes": 43,
-    "views": 4221,
+    "views": 4317,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -669,7 +664,7 @@
     "replies": 6,
     "reposts": 0,
     "likes": 18,
-    "views": 1198,
+    "views": 1486,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -684,10 +679,10 @@
     "url": "https://x.com/nazegamingtv/status/2130414835061903674",
     "expanded_urls": [],
     "created_at": "2026-12-08T21:30:52.000Z",
-    "replies": 0,
+    "replies": 1,
     "reposts": 0,
-    "likes": 0,
-    "views": 42,
+    "likes": 1,
+    "views": 125,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -707,7 +702,7 @@
     "replies": 2,
     "reposts": 0,
     "likes": 4,
-    "views": 427,
+    "views": 445,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -727,7 +722,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 4,
-    "views": 193,
+    "views": 197,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -747,7 +742,7 @@
     "replies": 2,
     "reposts": 0,
     "likes": 13,
-    "views": 1383,
+    "views": 1387,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
