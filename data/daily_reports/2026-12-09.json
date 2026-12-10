@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-09",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "totals": {
+    "like": 2,
+    "reply": 1,
+    "repost": 0,
+    "analyzed": 2,
+    "failed": 0,
+    "drafted": 0,
+    "interactions": 3
+  },
+  "actions": {
+    "like": [
+      {
+        "post_id": "2130029486171394208",
+        "author": "playrust",
+        "text": "RT @TwitchRivals: Calling every doorcamp. Meet your casters:\n\n@AdamSavage, @BeccaSomething, @welyn &amp; @Reflections\n\n📍 @playrust Team Battle…",
+        "post_url": "https://x.com/playrust/status/2130029486171394208",
+        "action_url": "https://x.com/playrust/status/2130029486171394208",
+        "completed_at": "07:16:39",
+        "reply_text": null
+      },
+      {
+        "post_id": "2130360628682400094",
+        "author": "Agustabell212",
+        "text": "ESTAMOS ON 🔴\n\nPues arrancamos directito de chill ...\n\nhttps://t.co/6f3pAsop73",
+        "post_url": "https://x.com/Agustabell212/status/2130360628682400094",
+        "action_url": "https://x.com/Agustabell212/status/2130360628682400094",
+        "completed_at": "03:13:14",
+        "reply_text": null
+      }
+    ],
+    "reply": [
+      {
+        "post_id": "2130524619773813110",
+        "author": "Karinios0",
+        "text": "Hace tiempo que vengo muy inconsistente en tanto streams, contenido incluso mismo simplemente jugar y pasarla bien, ultimamente se me han cruzado miles de situaciones en la cabeza, si dejar de stremear, si retirarme de Rust y jugar cosas que me hagam sentir esa chispa que el rust solia generarme o encontrar un rumbo en el que me sienta comodo o feliz para dar mi mejor version. Agradezco y valoro muchisimo aquel que a pesar de TODOS mis defectos me sigue eligiendo todos los dias para acompañarlo en su tarde/noche.\nEsto no es una excusa o algo por el estilo, es un descargo o un pedido de ayuda como quieran tomarlo, ya no siento la misma motivacion de antes y siento que cada vez me alejo mas de todo. El fin de semana voy a tomarme unos dias para desconectar y ver si eso es lo que necesito. Como siempre, no me alcanza para agradecer a toda la gente que siempre me apoyo, pero aveces hay que saber cuando parar.\n\nKS2 ON TOP ❤️‍🩹🐻 los quiero mucho",
+        "post_url": "https://x.com/Karinios0/status/2130524619773813110",
+        "action_url": "https://x.com/i/status/2130546287338529013",
+        "completed_at": "03:13:13",
+        "reply_text": "Te re entiendo, hermano. Rust quema muchísimo y a veces hay que priorizar la cabeza y descansar. Desconectá lo que necesites, la comunidad va a estar cuando vuelvas. ¡Un abrazo grande!"
+      }
+    ],
+    "repost": []
+  }
+}
