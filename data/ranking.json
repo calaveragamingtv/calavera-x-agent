@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-10T18:06:27.882299+00:00",
+  "analyzed_at": "2026-12-11T06:05:38.297342+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
@@ -69,14 +69,6 @@
       "reason": "Retweet oficial del inicio del Día 1 de Twitch Rivals Team Battle VII. Excelente oportunidad para amplificar el contenido del evento en curso."
     },
     {
-      "post_id": "2129954032101818672",
-      "score": 85,
-      "category": "update",
-      "priority": "high",
-      "recommended_action": "reply",
-      "reason": "Publicación oficial sobre la nueva función de tatuajes en Rust, invitando a la comunidad a mostrar creaciones. Gran oportunidad para interactuar mostrando contenido propio."
-    },
-    {
       "post_id": "2128561393993457668",
       "score": 75,
       "category": "update",
@@ -115,6 +107,14 @@
       "priority": "medium",
       "recommended_action": "reply",
       "reason": "Pregunta directa sobre servidores de entrenamiento en Rust ideal para debatir y aportar la experiencia propia de CalaveraGaming."
+    },
+    {
+      "post_id": "2131131741087907987",
+      "score": 65,
+      "category": "creator",
+      "priority": "medium",
+      "recommended_action": "repost",
+      "reason": "Muestra una jugada destacada de un creador relevante relacionado con Twitch Rivals y Rust, ideal para compartir en la comunidad."
     },
     {
       "post_id": "2131027589414141952",
@@ -221,14 +221,6 @@
       "reason": "El post menciona la acción de \"quemar a los vecinos\" lo cual sugiere gameplay de Rust, pero es un anuncio personal de stream de otro usuario y no aporta información relevante, noticias o potencial de interacción directa para CalaveraGaming."
     },
     {
-      "post_id": "2129303884082339908",
-      "score": 45,
-      "category": "gameplay",
-      "priority": "medium",
-      "recommended_action": "ignore",
-      "reason": "Clip de gameplay humorístico relacionado con Rust, pero con escaso margen para un aporte sustancial por parte de la cuenta."
-    },
-    {
       "post_id": "2107596052765299159",
       "score": 40,
       "category": "creator",
@@ -299,6 +291,14 @@
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Es un aviso de stream personal de un usuario, sin mención ni relación con Rust o contenido relevante para la comunidad."
+    },
+    {
+      "post_id": "2131132060882567659",
+      "score": 10,
+      "category": "other",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "No tiene relación con el juego Rust ni con la temática de gaming específica del creador."
     },
     {
       "post_id": "2130360540061114517",

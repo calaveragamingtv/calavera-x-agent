@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T18:06:32.609714+00:00",
-  "total": 184,
+  "updated_at": "2026-12-11T06:05:39.361590+00:00",
+  "total": 186,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1289,6 +1289,20 @@
       "score": 60,
       "category": "gaming",
       "reason": "El contenido es una opinión breve y genérica sobre un juego sin aportar información profunda, entretenimiento elaborado o una oportunidad de interacción significativa."
+    },
+    "2131131741087907987": {
+      "post_id": "2131131741087907987",
+      "should_like": true,
+      "score": 85,
+      "category": "gaming",
+      "reason": "La publicación comparte un clip entretenido de Twitch Rivals que destaca habilidades de juego y etiqueta a un creador, fomentando la interacción con la comunidad."
+    },
+    "2131132060882567659": {
+      "post_id": "2131132060882567659",
+      "should_like": true,
+      "score": 82,
+      "category": "streaming",
+      "reason": "El autor, identificado como streamer, anuncia su participación en un evento presencial generando una oportunidad de conexión y conversación con su comunidad."
     }
   }
 }

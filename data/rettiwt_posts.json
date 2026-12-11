@@ -11,7 +11,7 @@
     "replies": 76,
     "reposts": 123,
     "likes": 1238,
-    "views": 386609,
+    "views": 386729,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -31,7 +31,7 @@
     "replies": 5,
     "reposts": 8,
     "likes": 119,
-    "views": 24061,
+    "views": 24065,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -87,7 +87,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 6,
-    "views": 2155,
+    "views": 2162,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -105,7 +105,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 5,
-    "views": 2240,
+    "views": 2246,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -126,7 +126,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 3,
-    "views": 1614,
+    "views": 1621,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -147,7 +147,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 35,
-    "views": 7818,
+    "views": 7823,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -185,7 +185,7 @@
     "replies": 2,
     "reposts": 2,
     "likes": 6,
-    "views": 739,
+    "views": 785,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -202,8 +202,8 @@
     "created_at": "2026-12-10T14:58:20.000Z",
     "replies": 0,
     "reposts": 0,
-    "likes": 0,
-    "views": 157,
+    "likes": 1,
+    "views": 365,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -219,7 +219,7 @@
     "expanded_urls": [],
     "created_at": "2026-12-09T19:15:24.000Z",
     "replies": 0,
-    "reposts": 8,
+    "reposts": 9,
     "likes": 0,
     "views": 17,
     "monitored_by": [
@@ -257,11 +257,31 @@
     "replies": 1,
     "reposts": 0,
     "likes": 6,
-    "views": 1010,
+    "views": 1043,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
         "account_type": "server"
+      }
+    ]
+  },
+  {
+    "id": "2131131741087907987",
+    "author_id": "1542707718",
+    "text": "RT @TwitchRivals: Dodging skills +1000 \n\n@FancyOrb_ 👏 https://t.co/Cr4Vz47Hgs",
+    "url": "https://x.com/playrust/status/2131131741087907987",
+    "expanded_urls": [
+      "https://twitter.com/TwitchRivals/status/2131122410883817824"
+    ],
+    "created_at": "2026-12-10T20:59:36.000Z",
+    "replies": 0,
+    "reposts": 4,
+    "likes": 0,
+    "views": 2492,
+    "monitored_by": [
+      {
+        "account_id": "1542707718",
+        "account_type": "official"
       }
     ]
   },
@@ -277,7 +297,7 @@
     "replies": 0,
     "reposts": 5,
     "likes": 0,
-    "views": 2832,
+    "views": 2973,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -294,10 +314,10 @@
       "https://twitch.facepunch.com/"
     ],
     "created_at": "2026-12-09T18:59:37.000Z",
-    "replies": 12,
+    "replies": 14,
     "reposts": 11,
-    "likes": 125,
-    "views": 18569,
+    "likes": 131,
+    "views": 20648,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -315,7 +335,7 @@
     "replies": 0,
     "reposts": 6,
     "likes": 0,
-    "views": 2749,
+    "views": 2864,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -333,27 +353,7 @@
     "replies": 0,
     "reposts": 4,
     "likes": 0,
-    "views": 3192,
-    "monitored_by": [
-      {
-        "account_id": "1542707718",
-        "account_type": "official"
-      }
-    ]
-  },
-  {
-    "id": "2129954032101818672",
-    "author_id": "1542707718",
-    "text": "How have you been using the new Tattooing feature? Show us your creations! 🖌️☢️🖼️ https://t.co/02Fj93TlD1",
-    "url": "https://x.com/playrust/status/2129954032101818672",
-    "expanded_urls": [
-      "https://twitter.com/playrust/status/2129954032101818672"
-    ],
-    "created_at": "2026-12-07T14:59:48.000Z",
-    "replies": 46,
-    "reposts": 4,
-    "likes": 247,
-    "views": 64787,
+    "views": 3212,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -370,10 +370,10 @@
       "https://twitter.com/deowasd/status/2131056460922523853"
     ],
     "created_at": "2026-12-10T16:00:28.000Z",
-    "replies": 6,
-    "reposts": 0,
-    "likes": 39,
-    "views": 7380,
+    "replies": 24,
+    "reposts": 4,
+    "likes": 245,
+    "views": 51805,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -390,10 +390,10 @@
       "https://kick.com/DEOWASD"
     ],
     "created_at": "2026-12-10T14:05:44.000Z",
-    "replies": 1,
+    "replies": 2,
     "reposts": 0,
-    "likes": 2,
-    "views": 767,
+    "likes": 5,
+    "views": 968,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -414,7 +414,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 7,
-    "views": 602,
+    "views": 686,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -434,7 +434,7 @@
     "replies": 7,
     "reposts": 2,
     "likes": 80,
-    "views": 5633,
+    "views": 5685,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -454,7 +454,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 5,
-    "views": 386,
+    "views": 421,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -470,7 +470,7 @@
     "expanded_urls": [],
     "created_at": "2026-12-09T22:26:29.000Z",
     "replies": 0,
-    "reposts": 55,
+    "reposts": 60,
     "likes": 0,
     "views": 0,
     "monitored_by": [
@@ -507,8 +507,8 @@
     "created_at": "2026-12-09T04:47:07.000Z",
     "replies": 11,
     "reposts": 0,
-    "likes": 33,
-    "views": 2562,
+    "likes": 34,
+    "views": 2667,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -546,7 +546,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 0,
-    "views": 134,
+    "views": 135,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -566,7 +566,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 26,
-    "views": 1960,
+    "views": 2018,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -586,7 +586,7 @@
     "replies": 0,
     "reposts": 4,
     "likes": 0,
-    "views": 487,
+    "views": 491,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -606,7 +606,7 @@
     "replies": 0,
     "reposts": 4,
     "likes": 33,
-    "views": 2514,
+    "views": 2559,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -626,7 +626,7 @@
     "replies": 0,
     "reposts": 3,
     "likes": 29,
-    "views": 2335,
+    "views": 2366,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -646,10 +646,30 @@
     "replies": 1,
     "reposts": 4,
     "likes": 43,
-    "views": 4343,
+    "views": 4372,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
+        "account_type": "streamer"
+      }
+    ]
+  },
+  {
+    "id": "2131132060882567659",
+    "author_id": "792712514429673472",
+    "text": "llegue a la ciudad de la furia, nos vemos este sabado 12 en el @BAFerialOk 🥳🙌🏻\na quien veo ahi??👀 https://t.co/tG8oDa1sEY",
+    "url": "https://x.com/nazegamingtv/status/2131132060882567659",
+    "expanded_urls": [
+      "https://twitter.com/nazegamingtv/status/2131132060882567659"
+    ],
+    "created_at": "2026-12-10T21:00:52.000Z",
+    "replies": 0,
+    "reposts": 0,
+    "likes": 10,
+    "views": 311,
+    "monitored_by": [
+      {
+        "account_id": "792712514429673472",
         "account_type": "streamer"
       }
     ]
@@ -664,7 +684,7 @@
     "replies": 6,
     "reposts": 0,
     "likes": 18,
-    "views": 1522,
+    "views": 1550,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -682,7 +702,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 1,
-    "views": 161,
+    "views": 180,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -702,7 +722,7 @@
     "replies": 2,
     "reposts": 0,
     "likes": 4,
-    "views": 448,
+    "views": 452,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -723,26 +743,6 @@
     "reposts": 0,
     "likes": 4,
     "views": 198,
-    "monitored_by": [
-      {
-        "account_id": "792712514429673472",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
-    "id": "2129303884082339908",
-    "author_id": "792712514429673472",
-    "text": "GORDO RUST CON 10K HORAS USANDO ARCO 💀 https://t.co/KQluXhwMf9",
-    "url": "https://x.com/nazegamingtv/status/2129303884082339908",
-    "expanded_urls": [
-      "https://twitter.com/nazegamingtv/status/2129303884082339908"
-    ],
-    "created_at": "2026-12-05T19:56:21.000Z",
-    "replies": 2,
-    "reposts": 0,
-    "likes": 13,
-    "views": 1387,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
