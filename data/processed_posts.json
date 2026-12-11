@@ -63,7 +63,7 @@
         }
       },
       "likes": 1238,
-      "views": 386729,
+      "views": 386762,
       "replies": 76,
       "reposts": 123
     },
@@ -133,8 +133,8 @@
           "payload": null
         }
       },
-      "likes": 119,
-      "views": 24065,
+      "likes": 118,
+      "views": 24066,
       "replies": 5,
       "reposts": 8
     },
@@ -9462,7 +9462,7 @@
         }
       },
       "likes": 6,
-      "views": 785,
+      "views": 787,
       "replies": 2,
       "reposts": 2
     },
@@ -9841,7 +9841,7 @@
         }
       },
       "likes": 80,
-      "views": 5685,
+      "views": 5691,
       "replies": 7,
       "reposts": 2
     },
@@ -9907,7 +9907,7 @@
         }
       },
       "likes": 5,
-      "views": 421,
+      "views": 427,
       "replies": 1,
       "reposts": 0
     },
@@ -10300,7 +10300,7 @@
         }
       },
       "likes": 6,
-      "views": 1043,
+      "views": 1045,
       "replies": 1,
       "reposts": 0
     },
@@ -10437,7 +10437,7 @@
         }
       },
       "likes": 43,
-      "views": 4372,
+      "views": 4378,
       "replies": 1,
       "reposts": 4
     },
@@ -10761,7 +10761,7 @@
         }
       },
       "likes": 29,
-      "views": 2366,
+      "views": 2374,
       "replies": 0,
       "reposts": 3
     },
@@ -10898,7 +10898,7 @@
         }
       },
       "likes": 33,
-      "views": 2559,
+      "views": 2566,
       "replies": 0,
       "reposts": 4
     },
@@ -10966,7 +10966,7 @@
         }
       },
       "likes": 0,
-      "views": 3212,
+      "views": 3224,
       "replies": 0,
       "reposts": 4
     },
@@ -11096,7 +11096,7 @@
         }
       },
       "likes": 7,
-      "views": 686,
+      "views": 693,
       "replies": 0,
       "reposts": 1
     },
@@ -11156,7 +11156,7 @@
         }
       },
       "likes": 18,
-      "views": 1550,
+      "views": 1552,
       "replies": 6,
       "reposts": 0
     },
@@ -11293,7 +11293,7 @@
         }
       },
       "likes": 26,
-      "views": 2018,
+      "views": 2030,
       "replies": 0,
       "reposts": 2
     },
@@ -11355,7 +11355,7 @@
         }
       },
       "likes": 0,
-      "views": 491,
+      "views": 494,
       "replies": 0,
       "reposts": 4
     },
@@ -11424,7 +11424,7 @@
         }
       },
       "likes": 34,
-      "views": 2667,
+      "views": 2678,
       "replies": 11,
       "reposts": 0
     },
@@ -11484,7 +11484,7 @@
         }
       },
       "likes": 1,
-      "views": 180,
+      "views": 183,
       "replies": 1,
       "reposts": 0
     },
@@ -11615,7 +11615,7 @@
         }
       },
       "likes": 0,
-      "views": 2973,
+      "views": 3014,
       "replies": 0,
       "reposts": 5
     },
@@ -11684,8 +11684,8 @@
           }
         }
       },
-      "likes": 131,
-      "views": 20648,
+      "likes": 130,
+      "views": 21024,
       "replies": 14,
       "reposts": 11
     },
@@ -11749,7 +11749,7 @@
         }
       },
       "likes": 0,
-      "views": 2864,
+      "views": 2902,
       "replies": 0,
       "reposts": 6
     },
@@ -11811,7 +11811,7 @@
       "likes": 0,
       "views": 0,
       "replies": 0,
-      "reposts": 60
+      "reposts": 61
     },
     "2130653133869080961": {
       "id": "2130653133869080961",
@@ -11941,10 +11941,10 @@
           }
         }
       },
-      "likes": 1,
-      "views": 365,
+      "likes": 2,
+      "views": 402,
       "replies": 0,
-      "reposts": 0
+      "reposts": 1
     },
     "2131056460922523853": {
       "id": "2131056460922523853",
@@ -12003,9 +12003,9 @@
           "payload": null
         }
       },
-      "likes": 245,
-      "views": 51805,
-      "replies": 24,
+      "likes": 254,
+      "views": 54908,
+      "replies": 26,
       "reposts": 4
     },
     "2131027589414141952": {
@@ -12074,8 +12074,8 @@
           "payload": null
         }
       },
-      "likes": 5,
-      "views": 968,
+      "likes": 6,
+      "views": 991,
       "replies": 2,
       "reposts": 0
     },
@@ -12145,9 +12145,9 @@
         }
       },
       "likes": 0,
-      "views": 2492,
+      "views": 2653,
       "replies": 0,
-      "reposts": 4
+      "reposts": 5
     },
     "2131132060882567659": {
       "id": "2131132060882567659",
@@ -12207,7 +12207,7 @@
         }
       },
       "likes": 10,
-      "views": 311,
+      "views": 315,
       "replies": 0,
       "reposts": 0
     }
