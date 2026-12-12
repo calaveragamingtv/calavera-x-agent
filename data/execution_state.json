@@ -1,7 +1,16 @@
 {
   "date": "2026-12-12",
-  "calls": 1,
-  "runs": [],
+  "calls": 2,
+  "runs": [
+    {
+      "run_id": "48960823950",
+      "status": "failed",
+      "reserved_at": "2026-12-12T07:05:25.375335-03:00",
+      "call_date": "2026-12-12",
+      "started_at": "2026-12-12T07:05:57.390991-03:00",
+      "failed_at": "2026-12-12T07:07:38.561028-03:00"
+    }
+  ],
   "call_log": [
     {
       "run_id": "48939294860",
@@ -9,6 +18,13 @@
       "status": "skipped",
       "reason": "random_skip",
       "timestamp": "2026-12-12T03:01:26.416802-03:00"
+    },
+    {
+      "run_id": "48960823950",
+      "call": 2,
+      "status": "selected",
+      "reason": "random_selection",
+      "timestamp": "2026-12-12T07:01:17.362955-03:00"
     }
   ]
 }

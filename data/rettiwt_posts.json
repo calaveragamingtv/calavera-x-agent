@@ -11,7 +11,7 @@
     "replies": 76,
     "reposts": 123,
     "likes": 1238,
-    "views": 386762,
+    "views": 387030,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -31,7 +31,7 @@
     "replies": 5,
     "reposts": 8,
     "likes": 118,
-    "views": 24066,
+    "views": 24073,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -87,7 +87,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 6,
-    "views": 2162,
+    "views": 2169,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -105,7 +105,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 5,
-    "views": 2246,
+    "views": 2252,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -126,7 +126,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 3,
-    "views": 1621,
+    "views": 1628,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -147,7 +147,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 35,
-    "views": 7823,
+    "views": 7830,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -185,7 +185,25 @@
     "replies": 2,
     "reposts": 2,
     "likes": 6,
-    "views": 787,
+    "views": 792,
+    "monitored_by": [
+      {
+        "account_id": "779120759000137728",
+        "account_type": "server"
+      }
+    ]
+  },
+  {
+    "id": "2131545091886227701",
+    "author_id": "779120759000137728",
+    "text": "RT @playrust: Thirteen years ago, Rust on PC was just a scrappy experiment. A bare-bones survival sandbox (with zombies!) where a rock, a t…",
+    "url": "https://x.com/RustSpain_com/status/2131545091886227701",
+    "expanded_urls": [],
+    "created_at": "2026-12-12T00:22:06.000Z",
+    "replies": 0,
+    "reposts": 47,
+    "likes": 0,
+    "views": 14,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -203,7 +221,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 2,
-    "views": 402,
+    "views": 458,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -221,7 +239,7 @@
     "replies": 0,
     "reposts": 9,
     "likes": 0,
-    "views": 17,
+    "views": 18,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -239,7 +257,7 @@
     "replies": 0,
     "reposts": 10,
     "likes": 0,
-    "views": 13,
+    "views": 14,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -248,20 +266,60 @@
     ]
   },
   {
-    "id": "2129380947238027504",
-    "author_id": "779120759000137728",
-    "text": "¿Qué es lo que más os gusta de los servidores de entrenamiento? Es para un amigo.",
-    "url": "https://x.com/RustSpain_com/status/2129380947238027504",
-    "expanded_urls": [],
-    "created_at": "2026-12-06T01:02:34.000Z",
-    "replies": 1,
-    "reposts": 0,
-    "likes": 6,
-    "views": 1045,
+    "id": "2131542295866753202",
+    "author_id": "1542707718",
+    "text": "RT @kick: happy holidays! https://t.co/J7DZ9hfChy",
+    "url": "https://x.com/playrust/status/2131542295866753202",
+    "expanded_urls": [
+      "https://twitter.com/kick/status/2131224577535791236"
+    ],
+    "created_at": "2026-12-12T00:11:00.000Z",
+    "replies": 0,
+    "reposts": 51,
+    "likes": 0,
+    "views": 2438,
     "monitored_by": [
       {
-        "account_id": "779120759000137728",
-        "account_type": "server"
+        "account_id": "1542707718",
+        "account_type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2131449139271536650",
+    "author_id": "1542707718",
+    "text": "Thirteen years ago, Rust on PC was just a scrappy experiment. A bare-bones survival sandbox (with zombies!) where a rock, a torch, and sheer stubbornness were all you had between you and a potentially very bad time on the beach. 1️⃣☢️3️⃣\n\nLooking at the game today, it is wild to see how far those early builds have come - and even wilder to realise how much of it has been shaped by you, the community.\n\nHere is this year's birthday and recap video, featuring so many clips sent our way, as well as stats we're so proud of.\n\n📼 https://t.co/TWDfPaAY8v",
+    "url": "https://x.com/playrust/status/2131449139271536650",
+    "expanded_urls": [
+      "https://twitter.com/safety/unsafe_link_warning?unsafe_link=https://y2u.be/_n5_jXd65gk"
+    ],
+    "created_at": "2026-12-11T18:00:49.000Z",
+    "replies": 47,
+    "reposts": 47,
+    "likes": 488,
+    "views": 31615,
+    "monitored_by": [
+      {
+        "account_id": "1542707718",
+        "account_type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2131390843655197096",
+    "author_id": "1542707718",
+    "text": "RT @play_rustmobile: 🏆 Rust Mobile has been nominated for Most Anticipated Game at the 2027 Pocket Gamer Awards!\n\n🎁 To celebrate this nomin…",
+    "url": "https://x.com/playrust/status/2131390843655197096",
+    "expanded_urls": [],
+    "created_at": "2026-12-11T14:09:11.000Z",
+    "replies": 0,
+    "reposts": 7,
+    "likes": 0,
+    "views": 2761,
+    "monitored_by": [
+      {
+        "account_id": "1542707718",
+        "account_type": "official"
       }
     ]
   },
@@ -275,9 +333,9 @@
     ],
     "created_at": "2026-12-10T20:59:36.000Z",
     "replies": 0,
-    "reposts": 5,
+    "reposts": 6,
     "likes": 0,
-    "views": 2653,
+    "views": 3044,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -295,47 +353,9 @@
     ],
     "created_at": "2026-12-09T20:33:26.000Z",
     "replies": 0,
-    "reposts": 5,
-    "likes": 0,
-    "views": 3014,
-    "monitored_by": [
-      {
-        "account_id": "1542707718",
-        "account_type": "official"
-      }
-    ]
-  },
-  {
-    "id": "2130739158536638513",
-    "author_id": "1542707718",
-    "text": "Twitch Rivals Team Battle VII starts tonight! ⚔️☢️💰\n\n150 creators from around the world compete in the 7th annual Rust Twitch Rivals for a slice of a $100,000 prize pool!\n\nTune in to claim your Drops and watch the chaos unfold.\n\nSync your accounts here: https://t.co/geukSjNebY\n\nBeware of scams. Facepunch will never DM you regarding Drops",
-    "url": "https://x.com/playrust/status/2130739158536638513",
-    "expanded_urls": [
-      "https://twitch.facepunch.com/"
-    ],
-    "created_at": "2026-12-09T18:59:37.000Z",
-    "replies": 14,
-    "reposts": 11,
-    "likes": 130,
-    "views": 21024,
-    "monitored_by": [
-      {
-        "account_id": "1542707718",
-        "account_type": "official"
-      }
-    ]
-  },
-  {
-    "id": "2130733013617049666",
-    "author_id": "1542707718",
-    "text": "RT @TwitchRivals: Fresh start. Everyone’s ready? We’re LIVE with the pre-show and all the action of Day 1. 🏝️\n\n📍 @playrust Team Battle VII…",
-    "url": "https://x.com/playrust/status/2130733013617049666",
-    "expanded_urls": [],
-    "created_at": "2026-12-09T18:35:12.000Z",
-    "replies": 0,
     "reposts": 6,
     "likes": 0,
-    "views": 2902,
+    "views": 3143,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -344,20 +364,20 @@
     ]
   },
   {
-    "id": "2130029486171394208",
-    "author_id": "1542707718",
-    "text": "RT @TwitchRivals: Calling every doorcamp. Meet your casters:\n\n@AdamSavage, @BeccaSomething, @welyn &amp; @Reflections\n\n📍 @playrust Team Battle…",
-    "url": "https://x.com/playrust/status/2130029486171394208",
+    "id": "2131532452376035548",
+    "author_id": "1262844103814983688",
+    "text": "Sali a abrir la puerta con las llaves de la casa de mi abuela en vez de la mia y no puedo entrar a mi casa. Stream prendido... CINE",
+    "url": "https://x.com/deowasd/status/2131532452376035548",
     "expanded_urls": [],
-    "created_at": "2026-12-07T19:59:38.000Z",
+    "created_at": "2026-12-11T23:31:53.000Z",
     "replies": 0,
-    "reposts": 4,
-    "likes": 0,
-    "views": 3224,
+    "reposts": 0,
+    "likes": 18,
+    "views": 733,
     "monitored_by": [
       {
-        "account_id": "1542707718",
-        "account_type": "official"
+        "account_id": "1262844103814983688",
+        "account_type": "streamer"
       }
     ]
   },
@@ -370,10 +390,10 @@
       "https://twitter.com/deowasd/status/2131056460922523853"
     ],
     "created_at": "2026-12-10T16:00:28.000Z",
-    "replies": 26,
+    "replies": 27,
     "reposts": 4,
-    "likes": 254,
-    "views": 54908,
+    "likes": 272,
+    "views": 60760,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -393,7 +413,7 @@
     "replies": 2,
     "reposts": 0,
     "likes": 6,
-    "views": 991,
+    "views": 1118,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -414,7 +434,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 7,
-    "views": 693,
+    "views": 751,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -434,27 +454,7 @@
     "replies": 7,
     "reposts": 2,
     "likes": 80,
-    "views": 5691,
-    "monitored_by": [
-      {
-        "account_id": "1262844103814983688",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
-    "id": "2128566579939905621",
-    "author_id": "1262844103814983688",
-    "text": "SALVANDO EL RUST EN VIVO https://t.co/pcHbgAf3WU JUEGO BIEN DE GUAPO, LLORONES AL ROBRUN PORFA",
-    "url": "https://x.com/deowasd/status/2128566579939905621",
-    "expanded_urls": [
-      "https://kick.com/DEOWASD"
-    ],
-    "created_at": "2026-12-03T19:06:34.000Z",
-    "replies": 1,
-    "reposts": 0,
-    "likes": 5,
-    "views": 427,
+    "views": 5714,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -470,7 +470,7 @@
     "expanded_urls": [],
     "created_at": "2026-12-09T22:26:29.000Z",
     "replies": 0,
-    "reposts": 61,
+    "reposts": 65,
     "likes": 0,
     "views": 0,
     "monitored_by": [
@@ -508,7 +508,7 @@
     "replies": 11,
     "reposts": 0,
     "likes": 34,
-    "views": 2678,
+    "views": 2743,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -546,10 +546,28 @@
     "replies": 0,
     "reposts": 0,
     "likes": 0,
-    "views": 135,
+    "views": 137,
     "monitored_by": [
       {
         "account_id": "3085086228",
+        "account_type": "streamer"
+      }
+    ]
+  },
+  {
+    "id": "2131499536098947241",
+    "author_id": "736974333424369664",
+    "text": "Prometo que hace mucho tiempo que no entro a twitch o kick a la categoria de Rust.\nHoy Viernes he dicho voy a mirar como está la cosa con el tema de Rust.\nLlamadme lo que queráis pero es muy loco a mi parecer los viwers que se mueven en un momento con estas condiciones, Viernes, Rivals, Hora etc ...\nYo al principio me reía un poco de los comentarios respecto al estado de Rust pero creo que algo está ocurriendo ...",
+    "url": "https://x.com/Agustabell212/status/2131499536098947241",
+    "expanded_urls": [],
+    "created_at": "2026-12-11T21:21:05.000Z",
+    "replies": 47,
+    "reposts": 6,
+    "likes": 304,
+    "views": 51871,
+    "monitored_by": [
+      {
+        "account_id": "736974333424369664",
         "account_type": "streamer"
       }
     ]
@@ -565,8 +583,8 @@
     "created_at": "2026-12-08T17:55:28.000Z",
     "replies": 0,
     "reposts": 2,
-    "likes": 26,
-    "views": 2030,
+    "likes": 27,
+    "views": 2604,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -586,7 +604,7 @@
     "replies": 0,
     "reposts": 4,
     "likes": 0,
-    "views": 494,
+    "views": 501,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -606,7 +624,7 @@
     "replies": 0,
     "reposts": 4,
     "likes": 33,
-    "views": 2566,
+    "views": 3028,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -626,27 +644,7 @@
     "replies": 0,
     "reposts": 3,
     "likes": 29,
-    "views": 2374,
-    "monitored_by": [
-      {
-        "account_id": "736974333424369664",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
-    "id": "2129276293585768774",
-    "author_id": "736974333424369664",
-    "text": "áESTAMOS ON 🔴\n\nPues vamos al vicio que es Sábado, jugaremos a un juego que muchos dicen que está muriendo RUST ...\n\nhttps://t.co/6f3pAsop73",
-    "url": "https://x.com/Agustabell212/status/2129276293585768774",
-    "expanded_urls": [
-      "https://kick.com/agustabell212"
-    ],
-    "created_at": "2026-12-05T18:06:43.000Z",
-    "replies": 1,
-    "reposts": 4,
-    "likes": 43,
-    "views": 4378,
+    "views": 2711,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -665,8 +663,8 @@
     "created_at": "2026-12-10T21:00:52.000Z",
     "replies": 0,
     "reposts": 0,
-    "likes": 10,
-    "views": 315,
+    "likes": 13,
+    "views": 361,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -684,7 +682,7 @@
     "replies": 6,
     "reposts": 0,
     "likes": 18,
-    "views": 1552,
+    "views": 1610,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -702,7 +700,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 1,
-    "views": 183,
+    "views": 217,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -722,7 +720,7 @@
     "replies": 2,
     "reposts": 0,
     "likes": 4,
-    "views": 452,
+    "views": 458,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -742,7 +740,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 4,
-    "views": 198,
+    "views": 202,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
