@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-11T06:05:39.361590+00:00",
-  "total": 186,
+  "updated_at": "2026-12-12T18:13:25.182255+00:00",
+  "total": 193,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1303,6 +1303,55 @@
       "score": 82,
       "category": "streaming",
       "reason": "El autor, identificado como streamer, anuncia su participación en un evento presencial generando una oportunidad de conexión y conversación con su comunidad."
+    },
+    "2131449139271536650": {
+      "post_id": "2131449139271536650",
+      "should_like": true,
+      "score": 90,
+      "category": "youtube",
+      "reason": "La publicación incluye un enlace válido a YouTube (youtu.be) correspondiente al video oficial de aniversario y recap de Rust, aplicando la prioridad de plataformas."
+    },
+    "2131499536098947241": {
+      "post_id": "2131499536098947241",
+      "should_like": true,
+      "score": 88,
+      "category": "rust",
+      "reason": "Aporte genuino y análisis interesante de un creador sobre el estado actual de los viewers y la categoría de Rust, generando conversación constructiva en la comunidad."
+    },
+    "2131532452376035548": {
+      "post_id": "2131532452376035548",
+      "should_like": true,
+      "score": 85,
+      "category": "streaming",
+      "reason": "Contenido entretenido y humorístico de un streamer relatando una situación insólita en directo, generando una oportunidad genuina de interacción y conexión con creadores."
+    },
+    "2131738691420995906": {
+      "post_id": "2131738691420995906",
+      "should_like": true,
+      "score": 82,
+      "category": "streaming",
+      "reason": "Publicación de un streamer que menciona su inspiración y motivación para hacer directos, fomentando relaciones y reconocimiento entre creadores de contenido."
+    },
+    "2131542295866753202": {
+      "post_id": "2131542295866753202",
+      "should_like": false,
+      "score": 65,
+      "category": "other",
+      "reason": "Es un retweet festivo de la cuenta oficial de Kick, pero al ser un RT sin contenido original o valor informativo profundo, se queda corto para el Like."
+    },
+    "2131390843655197096": {
+      "post_id": "2131390843655197096",
+      "should_like": false,
+      "score": 65,
+      "category": "gaming",
+      "reason": "Es un retweet sobre la nominación de Rust Mobile, pero al tratarse de un RT sin comentarios originales ni enlaces directos a plataformas prioritarias, no justifica el Like."
+    },
+    "2131545091886227701": {
+      "post_id": "2131545091886227701",
+      "should_like": false,
+      "score": 60,
+      "category": "rust",
+      "reason": "Es una publicación repetida en forma de RT sobre el aniversario de Rust, pero al ser un retweet directo sin aportes propios y con baja interacción, no alcanza el umbral necesario."
     }
   }
 }

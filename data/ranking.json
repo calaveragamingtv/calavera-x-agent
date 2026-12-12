@@ -1,7 +1,7 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-11T10:16:29.125531+00:00",
-  "model": null,
+  "analyzed_at": "2026-12-12T18:13:21.614275+00:00",
+  "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
     {
@@ -21,14 +21,6 @@
       "reason": "Presentación de la nueva arma Uzi con una mecánica única de culata. Excelente oportunidad para opinar sobre el meta de armas en Rust."
     },
     {
-      "post_id": "2130739158536638513",
-      "score": 92,
-      "category": "official_news",
-      "priority": "high",
-      "recommended_action": "repost",
-      "reason": "Anuncio oficial de PlayRust sobre el inicio de Twitch Rivals Team Battle VII, un evento masivo con 150 creadores y drops, crucial para la comunidad y con alto impacto temporal."
-    },
-    {
       "post_id": "2128549837696102767",
       "score": 90,
       "category": "official_news",
@@ -37,12 +29,12 @@
       "reason": "Rustafied transmitiendo en vivo el stream de la actualización. Excelente oportunidad para interactuar y comentar sobre las novedades del parche."
     },
     {
-      "post_id": "2130029486171394208",
+      "post_id": "2131449139271536650",
       "score": 90,
-      "category": "event",
+      "category": "official_news",
       "priority": "high",
       "recommended_action": "repost",
-      "reason": "Anuncio oficial de Twitch Rivals sobre Rust con casters destacados como Welyn. Alta relevancia para la comunidad y excelente oportunidad para difusión."
+      "reason": "Publicación oficial de Facepunch celebrando los 13 años de Rust con video resumen y estadísticas de la comunidad. Es ideal para repostear y generar conversación sobre la historia del juego."
     },
     {
       "post_id": "2131040824838570415",
@@ -61,20 +53,20 @@
       "reason": "Es un retweet del anuncio oficial de la Skin Deep Update. Aunque es relevante, al ser un RT del mismo contenido oficial, se prioriza el tuit original."
     },
     {
-      "post_id": "2130733013617049666",
-      "score": 85,
-      "category": "event",
-      "priority": "high",
-      "recommended_action": "repost",
-      "reason": "Retweet oficial del inicio del Día 1 de Twitch Rivals Team Battle VII. Excelente oportunidad para amplificar el contenido del evento en curso."
-    },
-    {
       "post_id": "2128561393993457668",
       "score": 75,
       "category": "update",
       "priority": "high",
       "recommended_action": "ignore",
       "reason": "Aviso directo de Rustafied sobre el lanzamiento del cliente y el inicio del wipe. Alta relevancia temporal pero menor capacidad de interacción original."
+    },
+    {
+      "post_id": "2131545091886227701",
+      "score": 75,
+      "category": "official_news",
+      "priority": "high",
+      "recommended_action": "reply",
+      "reason": "Retweet del post oficial del aniversario de Rust por una cuenta de la comunidad, excelente oportunidad para saludar por el aniversario desde la perspectiva de CalaveraGaming."
     },
     {
       "post_id": "2130762767754023081",
@@ -101,14 +93,6 @@
       "reason": "Anuncio de un nuevo servidor mensual sin wipes de RustSpain. Ofrece una excelente oportunidad para debatir sobre este formato de juego en la comunidad hispana."
     },
     {
-      "post_id": "2129380947238027504",
-      "score": 65,
-      "category": "discussion",
-      "priority": "medium",
-      "recommended_action": "reply",
-      "reason": "Pregunta directa sobre servidores de entrenamiento en Rust ideal para debatir y aportar la experiencia propia de CalaveraGaming."
-    },
-    {
       "post_id": "2131131741087907987",
       "score": 65,
       "category": "creator",
@@ -123,6 +107,14 @@
       "priority": "medium",
       "recommended_action": "reply",
       "reason": "Un creador comparte su directo de streaming jugando un wipe en modo Solo, lo que permite interactuar con colegas del ecosistema de Rust y generar comunidad."
+    },
+    {
+      "post_id": "2131499536098947241",
+      "score": 65,
+      "category": "discussion",
+      "priority": "medium",
+      "recommended_action": "reply",
+      "reason": "Reflexión sobre el estado actual de los viewers de Rust en Twitch y Kick (mencionando eventos tipo Rivals). Muy relevante para debatir sobre la salud del juego como creador de contenido."
     },
     {
       "post_id": "2129965851591737725",
@@ -149,12 +141,12 @@
       "reason": "Actualización de un servidor hispano de Rust Creativo sobre mejoras en menús y funcionalidades, relevante para creadores de contenido de la comunidad hispanohablante."
     },
     {
-      "post_id": "2129628221025222727",
+      "post_id": "2131390843655197096",
       "score": 55,
-      "category": "creator",
+      "category": "official_news",
       "priority": "medium",
-      "recommended_action": "reply",
-      "reason": "Publicación de otro creador anunciando directo de Rust (wipe en dúo). Permite interactuar con colegas del nicho, aunque no aporta información sobre el juego en sí."
+      "recommended_action": "ignore",
+      "reason": "Mención sobre Rust Mobile nominado a los Pocket Gamer Awards. Aunque es de Rust, la cuenta se enfoca exclusivamente en PC, por lo que la prioridad es menor."
     },
     {
       "post_id": "2129995012675100674",
@@ -165,28 +157,12 @@
       "reason": "Sorteo de skins dentro de la comunidad hispanohablante de Rust, de interés moderado pero sin aportar debate o valor analítico directo."
     },
     {
-      "post_id": "2128566579939905621",
-      "score": 50,
-      "category": "creator",
-      "priority": "medium",
-      "recommended_action": "ignore",
-      "reason": "Directo en curso de un creador jugando el parche del día del wipe con un tono informal."
-    },
-    {
       "post_id": "2129633741131661475",
       "score": 50,
       "category": "creator",
       "priority": "medium",
       "recommended_action": "ignore",
       "reason": "Twitch de un creador jugando Rust ('Domingo de vicio'). Es relevante por ser contenido del juego, pero ofrece pocas oportunidades de interacción o aporte de valor para CalaveraGaming."
-    },
-    {
-      "post_id": "2129276293585768774",
-      "score": 50,
-      "category": "community",
-      "priority": "medium",
-      "recommended_action": "ignore",
-      "reason": "Directo de un creador sobre Rust tocando el tema de si el juego está muriendo, pero no ofrece una oportunidad clara de participación única."
     },
     {
       "post_id": "2130791219785593195",
@@ -237,6 +213,14 @@
       "reason": "Mensaje genérico y entusiasta sobre la longevidad de Rust ('Rust NEVER dies'). Baja oportunidad de aporte específico."
     },
     {
+      "post_id": "2131738691420995906",
+      "score": 35,
+      "category": "creator",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "Mensaje entre creadores de contenido enfocado a un evento con Rubius, sin mención explícita al juego Rust en el texto."
+    },
+    {
       "post_id": "2102836402421387646",
       "score": 30,
       "category": "event",
@@ -253,6 +237,14 @@
       "reason": "Retweet genérico sin contexto claro en el texto."
     },
     {
+      "post_id": "2131532452376035548",
+      "score": 15,
+      "category": "other",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "Anécdota personal de un streamer sobre las llaves de su casa y mención a que prenderá stream, pero sin relación con Rust."
+    },
+    {
       "post_id": "2130080904563523912",
       "score": 15,
       "category": "other",
@@ -267,6 +259,14 @@
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Retweet de contenido exterior o ambiguo."
+    },
+    {
+      "post_id": "2131542295866753202",
+      "score": 10,
+      "category": "other",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "Retweet genérico de Kick deseando felices fiestas, sin relación directa con el contenido de Rust."
     },
     {
       "post_id": "2131056460922523853",
