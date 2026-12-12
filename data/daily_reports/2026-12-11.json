@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-11",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "totals": {
+    "like": 3,
+    "reply": 0,
+    "repost": 2,
+    "analyzed": 2,
+    "failed": 0,
+    "drafted": 0,
+    "interactions": 5
+  },
+  "actions": {
+    "like": [
+      {
+        "post_id": "2131040824838570415",
+        "author": "RustSpain_com",
+        "text": "Jueves de Wipe! Nuestros servidores Vanilla Main, Vanilla Solo Only y Modded x5 acaban de wipearse.\n\nPosiblemente sea uno de los últimos wipes de nuestro Modded x5, así que si alguna vez jugaste en el y quieres despedirte es tu momento.\n\n¡Te esperamos!",
+        "post_url": "https://x.com/RustSpain_com/status/2131040824838570415",
+        "action_url": "https://x.com/RustSpain_com/status/2131040824838570415",
+        "completed_at": "03:05:43",
+        "reply_text": null
+      },
+      {
+        "post_id": "2131027589414141952",
+        "author": "deowasd",
+        "text": "Hoy Wipe SOLO, salvando el Rust con musica mates y el chat https://t.co/pcHbgAf3WU",
+        "post_url": "https://x.com/deowasd/status/2131027589414141952",
+        "action_url": "https://x.com/deowasd/status/2131027589414141952",
+        "completed_at": "03:05:42",
+        "reply_text": null
+      },
+      {
+        "post_id": "2131131741087907987",
+        "author": "playrust",
+        "text": "RT @TwitchRivals: Dodging skills +1000 \n\n@FancyOrb_ 👏 https://t.co/Cr4Vz47Hgs",
+        "post_url": "https://x.com/playrust/status/2131131741087907987",
+        "action_url": "https://x.com/playrust/status/2131131741087907987",
+        "completed_at": "03:05:44",
+        "reply_text": null
+      }
+    ],
+    "reply": [],
+    "repost": [
+      {
+        "post_id": "2131040824838570415",
+        "author": "RustSpain_com",
+        "text": "Jueves de Wipe! Nuestros servidores Vanilla Main, Vanilla Solo Only y Modded x5 acaban de wipearse.\n\nPosiblemente sea uno de los últimos wipes de nuestro Modded x5, así que si alguna vez jugaste en el y quieres despedirte es tu momento.\n\n¡Te esperamos!",
+        "post_url": "https://x.com/RustSpain_com/status/2131040824838570415",
+        "action_url": "https://x.com/RustSpain_com/status/2131040824838570415",
+        "completed_at": "03:05:40",
+        "reply_text": null
+      },
+      {
+        "post_id": "2131131741087907987",
+        "author": "playrust",
+        "text": "RT @TwitchRivals: Dodging skills +1000 \n\n@FancyOrb_ 👏 https://t.co/Cr4Vz47Hgs",
+        "post_url": "https://x.com/playrust/status/2131131741087907987",
+        "action_url": "https://x.com/playrust/status/2131131741087907987",
+        "completed_at": "03:05:41",
+        "reply_text": null
+      }
+    ]
+  }
+}
