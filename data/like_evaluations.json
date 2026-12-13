@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T10:09:09.540721+00:00",
-  "total": 194,
+  "updated_at": "2026-12-13T14:15:32.139027+00:00",
+  "total": 195,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1359,6 +1359,13 @@
       "score": 82,
       "category": "rust",
       "reason": "La publicación comparte una experiencia personal genuina y entretenida sobre jugar en solitario en un servidor difícil de Rust, aportando valor a la comunidad del juego y generando una opinión que invita al debate."
+    },
+    "2132072294889717971": {
+      "post_id": "2132072294889717971",
+      "should_like": true,
+      "score": 90,
+      "category": "kick",
+      "reason": "La publicación incluye un enlace válido a la plataforma Kick, cumpliendo con la prioridad de enlaces a plataformas de contenido para generar oportunidades de relación."
     }
   }
 }

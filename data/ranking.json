@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-13T10:09:07.584674+00:00",
+  "analyzed_at": "2026-12-13T14:15:31.523099+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
@@ -157,14 +157,6 @@
       "reason": "Mención sobre Rust Mobile nominado a los Pocket Gamer Awards. Aunque es de Rust, la cuenta se enfoca exclusivamente en PC, por lo que la prioridad es menor."
     },
     {
-      "post_id": "2129995012675100674",
-      "score": 50,
-      "category": "community",
-      "priority": "medium",
-      "recommended_action": "ignore",
-      "reason": "Sorteo de skins dentro de la comunidad hispanohablante de Rust, de interés moderado pero sin aportar debate o valor analítico directo."
-    },
-    {
       "post_id": "2129633741131661475",
       "score": 50,
       "category": "creator",
@@ -267,6 +259,14 @@
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Retweet genérico de Kick deseando felices fiestas, sin relación directa con el contenido de Rust."
+    },
+    {
+      "post_id": "2132072294889717971",
+      "score": 10,
+      "category": "other",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "La publicación no menciona Rust ni contiene información relevante para el juego, tratándose de un enlace genérico sin contexto específico."
     },
     {
       "post_id": "2131056460922523853",
