@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12T18:13:25.182255+00:00",
-  "total": 193,
+  "updated_at": "2026-12-13T10:09:09.540721+00:00",
+  "total": 194,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1352,6 +1352,13 @@
       "score": 60,
       "category": "rust",
       "reason": "Es una publicación repetida en forma de RT sobre el aniversario de Rust, pero al ser un retweet directo sin aportes propios y con baja interacción, no alcanza el umbral necesario."
+    },
+    "2131940174640681284": {
+      "post_id": "2131940174640681284",
+      "should_like": true,
+      "score": 82,
+      "category": "rust",
+      "reason": "La publicación comparte una experiencia personal genuina y entretenida sobre jugar en solitario en un servidor difícil de Rust, aportando valor a la comunidad del juego y generando una opinión que invita al debate."
     }
   }
 }

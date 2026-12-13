@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "updated_at": "2026-12-12T18:13:19.266148+00:00",
+  "updated_at": "2026-12-13T10:08:35.984260+00:00",
   "total": 39,
   "posts": [
     {
@@ -15,7 +15,7 @@
       "replies": 76,
       "reposts": 123,
       "likes": 1238,
-      "views": 387093,
+      "views": 387246,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -35,7 +35,7 @@
       "replies": 5,
       "reposts": 8,
       "likes": 118,
-      "views": 24077,
+      "views": 24081,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -91,7 +91,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 6,
-      "views": 2172,
+      "views": 2176,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -109,7 +109,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 5,
-      "views": 2255,
+      "views": 2259,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -130,7 +130,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 3,
-      "views": 1631,
+      "views": 1635,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -151,7 +151,7 @@
       "replies": 0,
       "reposts": 2,
       "likes": 35,
-      "views": 7833,
+      "views": 7836,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -189,7 +189,7 @@
       "replies": 2,
       "reposts": 2,
       "likes": 6,
-      "views": 795,
+      "views": 797,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -205,9 +205,9 @@
       "expanded_urls": [],
       "created_at": "2026-12-12T00:22:06.000Z",
       "replies": 0,
-      "reposts": 54,
+      "reposts": 59,
       "likes": 0,
-      "views": 15,
+      "views": 17,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -225,7 +225,7 @@
       "replies": 0,
       "reposts": 1,
       "likes": 2,
-      "views": 472,
+      "views": 477,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -279,9 +279,9 @@
       ],
       "created_at": "2026-12-12T00:11:00.000Z",
       "replies": 0,
-      "reposts": 51,
+      "reposts": 54,
       "likes": 0,
-      "views": 2772,
+      "views": 2987,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -298,10 +298,10 @@
         "https://twitter.com/safety/unsafe_link_warning?unsafe_link=https://y2u.be/_n5_jXd65gk"
       ],
       "created_at": "2026-12-11T18:00:49.000Z",
-      "replies": 56,
-      "reposts": 54,
-      "likes": 552,
-      "views": 40314,
+      "replies": 60,
+      "reposts": 59,
+      "likes": 597,
+      "views": 47997,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -319,7 +319,7 @@
       "replies": 0,
       "reposts": 8,
       "likes": 0,
-      "views": 2890,
+      "views": 2999,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -339,7 +339,7 @@
       "replies": 0,
       "reposts": 6,
       "likes": 0,
-      "views": 3097,
+      "views": 3160,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -359,11 +359,29 @@
       "replies": 0,
       "reposts": 6,
       "likes": 0,
-      "views": 3171,
+      "views": 3204,
       "monitored_by": [
         {
           "account_id": "1542707718",
           "account_type": "official"
+        }
+      ]
+    },
+    {
+      "id": "2131940174640681284",
+      "author_id": "1262844103814983688",
+      "text": "Me propuse jugar Rust Solo, empece en uno de los servidores mas dificiles de US y estoy sorprendido con lo divertido y desafiante que es. La verdadera experiencia de Rust es jugar soloplayer definitivamente. Y que la cuenten como quieran",
+      "url": "https://x.com/deowasd/status/2131940174640681284",
+      "expanded_urls": [],
+      "created_at": "2026-12-13T02:32:01.000Z",
+      "replies": 7,
+      "reposts": 0,
+      "likes": 48,
+      "views": 3234,
+      "monitored_by": [
+        {
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
         }
       ]
     },
@@ -376,8 +394,8 @@
       "created_at": "2026-12-11T23:31:53.000Z",
       "replies": 2,
       "reposts": 0,
-      "likes": 25,
-      "views": 1209,
+      "likes": 30,
+      "views": 1536,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -397,7 +415,7 @@
       "replies": 28,
       "reposts": 4,
       "likes": 276,
-      "views": 61166,
+      "views": 61391,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -417,7 +435,7 @@
       "replies": 2,
       "reposts": 0,
       "likes": 6,
-      "views": 1126,
+      "views": 1148,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -438,27 +456,7 @@
       "replies": 0,
       "reposts": 1,
       "likes": 7,
-      "views": 753,
-      "monitored_by": [
-        {
-          "account_id": "1262844103814983688",
-          "account_type": "streamer"
-        }
-      ]
-    },
-    {
-      "id": "2128604543923654712",
-      "author_id": "1262844103814983688",
-      "text": "Rust NEVER dies https://t.co/XqjBIymcPj",
-      "url": "https://x.com/deowasd/status/2128604543923654712",
-      "expanded_urls": [
-        "https://twitter.com/deowasd/status/2128604543923654712"
-      ],
-      "created_at": "2026-12-03T21:37:25.000Z",
-      "replies": 7,
-      "reposts": 2,
-      "likes": 80,
-      "views": 5714,
+      "views": 765,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -512,7 +510,7 @@
       "replies": 11,
       "reposts": 0,
       "likes": 34,
-      "views": 2757,
+      "views": 2806,
       "monitored_by": [
         {
           "account_id": "3085086228",
@@ -550,7 +548,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 0,
-      "views": 137,
+      "views": 141,
       "monitored_by": [
         {
           "account_id": "3085086228",
@@ -565,10 +563,10 @@
       "url": "https://x.com/Agustabell212/status/2131499536098947241",
       "expanded_urls": [],
       "created_at": "2026-12-11T21:21:05.000Z",
-      "replies": 62,
-      "reposts": 8,
-      "likes": 353,
-      "views": 64843,
+      "replies": 64,
+      "reposts": 9,
+      "likes": 385,
+      "views": 72836,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -588,7 +586,7 @@
       "replies": 0,
       "reposts": 2,
       "likes": 27,
-      "views": 2751,
+      "views": 2866,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -628,7 +626,7 @@
       "replies": 0,
       "reposts": 4,
       "likes": 33,
-      "views": 3148,
+      "views": 3235,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -648,7 +646,7 @@
       "replies": 0,
       "reposts": 3,
       "likes": 29,
-      "views": 2802,
+      "views": 2860,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -667,8 +665,8 @@
       "created_at": "2026-12-12T13:11:24.000Z",
       "replies": 0,
       "reposts": 0,
-      "likes": 42,
-      "views": 731,
+      "likes": 51,
+      "views": 993,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -688,7 +686,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 13,
-      "views": 379,
+      "views": 387,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -706,7 +704,7 @@
       "replies": 6,
       "reposts": 0,
       "likes": 18,
-      "views": 1631,
+      "views": 1638,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -724,7 +722,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 1,
-      "views": 234,
+      "views": 237,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -744,7 +742,7 @@
       "replies": 2,
       "reposts": 0,
       "likes": 4,
-      "views": 462,
+      "views": 466,
       "monitored_by": [
         {
           "account_id": "792712514429673472",

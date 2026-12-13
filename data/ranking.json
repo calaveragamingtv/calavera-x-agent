@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-12T18:13:21.614275+00:00",
+  "analyzed_at": "2026-12-13T10:09:07.584674+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
@@ -75,6 +75,14 @@
       "priority": "high",
       "recommended_action": "repost",
       "reason": "Contenido multimedia oficial relacionado con Twitch Rivals y creadores participando en el torneo de Rust, ideal para conectar con la audiencia del evento."
+    },
+    {
+      "post_id": "2131940174640681284",
+      "score": 75,
+      "category": "community",
+      "priority": "high",
+      "recommended_action": "reply",
+      "reason": "Es un debate clásico sobre la experiencia de jugar Solo en Rust en servidores difíciles. Al ser CalaveraGaming un creador de contenido de Rust, ofrece una excelente oportunidad para debatir y compartir opiniones sobre el modo soloplayer frente a clanes."
     },
     {
       "post_id": "2128555154915881020",
@@ -203,14 +211,6 @@
       "priority": "medium",
       "recommended_action": "ignore",
       "reason": "Creación ingeniosa dentro del juego por parte de un creador."
-    },
-    {
-      "post_id": "2128604543923654712",
-      "score": 40,
-      "category": "discussion",
-      "priority": "medium",
-      "recommended_action": "ignore",
-      "reason": "Mensaje genérico y entusiasta sobre la longevidad de Rust ('Rust NEVER dies'). Baja oportunidad de aporte específico."
     },
     {
       "post_id": "2131738691420995906",
