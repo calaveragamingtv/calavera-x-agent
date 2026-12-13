@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-12",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "totals": {
+    "like": 3,
+    "reply": 2,
+    "repost": 1,
+    "analyzed": 7,
+    "failed": 0,
+    "drafted": 0,
+    "interactions": 6
+  },
+  "actions": {
+    "like": [
+      {
+        "post_id": "2131449139271536650",
+        "author": "playrust",
+        "text": "Thirteen years ago, Rust on PC was just a scrappy experiment. A bare-bones survival sandbox (with zombies!) where a rock, a torch, and sheer stubbornness were all you had between you and a potentially very bad time on the beach. 1️⃣☢️3️⃣\n\nLooking at the game today, it is wild to see how far those early builds have come - and even wilder to realise how much of it has been shaped by you, the community.\n\nHere is this year's birthday and recap video, featuring so many clips sent our way, as well as stats we're so proud of.\n\n📼 https://t.co/TWDfPaAY8v",
+        "post_url": "https://x.com/playrust/status/2131449139271536650",
+        "action_url": "https://x.com/playrust/status/2131449139271536650",
+        "completed_at": "15:13:28",
+        "reply_text": null
+      },
+      {
+        "post_id": "2131532452376035548",
+        "author": "deowasd",
+        "text": "Sali a abrir la puerta con las llaves de la casa de mi abuela en vez de la mia y no puedo entrar a mi casa. Stream prendido... CINE",
+        "post_url": "https://x.com/deowasd/status/2131532452376035548",
+        "action_url": "https://x.com/deowasd/status/2131532452376035548",
+        "completed_at": "15:13:31",
+        "reply_text": null
+      },
+      {
+        "post_id": "2131499536098947241",
+        "author": "Agustabell212",
+        "text": "Prometo que hace mucho tiempo que no entro a twitch o kick a la categoria de Rust.\nHoy Viernes he dicho voy a mirar como está la cosa con el tema de Rust.\nLlamadme lo que queráis pero es muy loco a mi parecer los viwers que se mueven en un momento con estas condiciones, Viernes, Rivals, Hora etc ...\nYo al principio me reía un poco de los comentarios respecto al estado de Rust pero creo que algo está ocurriendo ...",
+        "post_url": "https://x.com/Agustabell212/status/2131499536098947241",
+        "action_url": "https://x.com/Agustabell212/status/2131499536098947241",
+        "completed_at": "15:13:30",
+        "reply_text": null
+      }
+    ],
+    "reply": [
+      {
+        "post_id": "2131545091886227701",
+        "author": "RustSpain_com",
+        "text": "RT @playrust: Thirteen years ago, Rust on PC was just a scrappy experiment. A bare-bones survival sandbox (with zombies!) where a rock, a t…",
+        "post_url": "https://x.com/RustSpain_com/status/2131545091886227701",
+        "action_url": "https://x.com/i/status/2131814699150856381",
+        "completed_at": "15:13:26",
+        "reply_text": "Man, I still miss those legacy zombie nights. What a journey this game has been."
+      },
+      {
+        "post_id": "2131499536098947241",
+        "author": "Agustabell212",
+        "text": "Prometo que hace mucho tiempo que no entro a twitch o kick a la categoria de Rust.\nHoy Viernes he dicho voy a mirar como está la cosa con el tema de Rust.\nLlamadme lo que queráis pero es muy loco a mi parecer los viwers que se mueven en un momento con estas condiciones, Viernes, Rivals, Hora etc ...\nYo al principio me reía un poco de los comentarios respecto al estado de Rust pero creo que algo está ocurriendo ...",
+        "post_url": "https://x.com/Agustabell212/status/2131499536098947241",
+        "action_url": "https://x.com/i/status/2131814702296543311",
+        "completed_at": "15:13:27",
+        "reply_text": "Mal, los Rivals siempre mueven una locura de gente. Te alejas un par de meses y cuando volvés a mirar te sorprende la cantidad de comunidad que sigue metida ahí."
+      }
+    ],
+    "repost": [
+      {
+        "post_id": "2131449139271536650",
+        "author": "playrust",
+        "text": "Thirteen years ago, Rust on PC was just a scrappy experiment. A bare-bones survival sandbox (with zombies!) where a rock, a torch, and sheer stubbornness were all you had between you and a potentially very bad time on the beach. 1️⃣☢️3️⃣\n\nLooking at the game today, it is wild to see how far those early builds have come - and even wilder to realise how much of it has been shaped by you, the community.\n\nHere is this year's birthday and recap video, featuring so many clips sent our way, as well as stats we're so proud of.\n\n📼 https://t.co/TWDfPaAY8v",
+        "post_url": "https://x.com/playrust/status/2131449139271536650",
+        "action_url": "https://x.com/playrust/status/2131449139271536650",
+        "completed_at": "15:13:27",
+        "reply_text": null
+      }
+    ]
+  }
+}
