@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-13T14:15:32.139027+00:00",
-  "total": 195,
+  "updated_at": "2026-12-14T06:13:41.831866+00:00",
+  "total": 199,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1366,6 +1366,34 @@
       "score": 90,
       "category": "kick",
       "reason": "La publicación incluye un enlace válido a la plataforma Kick, cumpliendo con la prioridad de enlaces a plataformas de contenido para generar oportunidades de relación."
+    },
+    "2132196577301475452": {
+      "post_id": "2132196577301475452",
+      "should_like": true,
+      "score": 95,
+      "category": "youtube",
+      "reason": "La publicación incluye un enlace válido a YouTube (youtube.com), cumpliendo con la prioridad de plataformas de contenido."
+    },
+    "2132158641365012810": {
+      "post_id": "2132158641365012810",
+      "should_like": true,
+      "score": 85,
+      "category": "rust",
+      "reason": "La publicación aporta información oficial y útil sobre mejoras en la estabilidad y corrección de errores en la aplicación Rust+."
+    },
+    "2132186699203547460": {
+      "post_id": "2132186699203547460",
+      "should_like": true,
+      "score": 82,
+      "category": "streaming",
+      "reason": "Comparte un logro personal y una experiencia destacada participando en un show junto a reconocidos creadores de contenido."
+    },
+    "2132188601047773277": {
+      "post_id": "2132188601047773277",
+      "should_like": false,
+      "score": 50,
+      "category": "other",
+      "reason": "El contenido es demasiado genérico y breve, ofreciendo escaso valor informativo o de interacción."
     }
   }
 }

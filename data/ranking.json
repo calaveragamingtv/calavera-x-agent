@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-13T14:15:31.523099+00:00",
+  "analyzed_at": "2026-12-14T06:13:39.729007+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
@@ -27,6 +27,14 @@
       "priority": "high",
       "recommended_action": "reply",
       "reason": "Rustafied transmitiendo en vivo el stream de la actualización. Excelente oportunidad para interactuar y comentar sobre las novedades del parche."
+    },
+    {
+      "post_id": "2132158641365012810",
+      "score": 90,
+      "category": "update",
+      "priority": "high",
+      "recommended_action": "repost",
+      "reason": "Es una noticia oficial de Facepunch sobre mejoras directas en la estabilidad de Rust+ y solución de problemas con servidores moddeados, información muy útil para toda la comunidad de Rust."
     },
     {
       "post_id": "2131449139271536650",
@@ -67,14 +75,6 @@
       "priority": "high",
       "recommended_action": "reply",
       "reason": "Retweet del post oficial del aniversario de Rust por una cuenta de la comunidad, excelente oportunidad para saludar por el aniversario desde la perspectiva de CalaveraGaming."
-    },
-    {
-      "post_id": "2130762767754023081",
-      "score": 75,
-      "category": "event",
-      "priority": "high",
-      "recommended_action": "repost",
-      "reason": "Contenido multimedia oficial relacionado con Twitch Rivals y creadores participando en el torneo de Rust, ideal para conectar con la audiencia del evento."
     },
     {
       "post_id": "2131940174640681284",
@@ -125,12 +125,12 @@
       "reason": "Reflexión sobre el estado actual de los viewers de Rust en Twitch y Kick (mencionando eventos tipo Rivals). Muy relevante para debatir sobre la salud del juego como creador de contenido."
     },
     {
-      "post_id": "2129965851591737725",
-      "score": 65,
-      "category": "gameplay",
+      "post_id": "2132196577301475452",
+      "score": 60,
+      "category": "creator",
       "priority": "medium",
       "recommended_action": "reply",
-      "reason": "Contenido de gameplay y trucos en Rust por parte de un creador. Permite generar conversación sobre mecánicas del juego."
+      "reason": "Contenido de gaming/Rust de otro creador sobre bases recicladoras, ideal para interactuar dentro del nicho y generar comunidad, aunque no sea información oficial."
     },
     {
       "post_id": "2130653133869080961",
@@ -229,20 +229,20 @@
       "reason": "Retweet genérico sin contexto claro en el texto."
     },
     {
+      "post_id": "2132186699203547460",
+      "score": 25,
+      "category": "community",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "Menciona a creadores conocidos (Spreen y Rubius), pero el contenido principal trata sobre un evento musical y no guarda relación directa con Rust."
+    },
+    {
       "post_id": "2131532452376035548",
       "score": 15,
       "category": "other",
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Anécdota personal de un streamer sobre las llaves de su casa y mención a que prenderá stream, pero sin relación con Rust."
-    },
-    {
-      "post_id": "2130080904563523912",
-      "score": 15,
-      "category": "other",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Publicación personal sobre un viaje y encuentro de streamers sin mención directa ni relación con el juego Rust."
     },
     {
       "post_id": "2106695712423788928",
@@ -301,20 +301,20 @@
       "reason": "No tiene relación con el juego Rust ni con la temática de gaming específica del creador."
     },
     {
+      "post_id": "2132188601047773277",
+      "score": 5,
+      "category": "other",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "Publicación completamente ajena al videojuego Rust y al contenido de gaming, enfocada en un stream de Luzu."
+    },
+    {
       "post_id": "2130360540061114517",
       "score": 0,
       "category": "other",
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Es un retweet sobre Call of Duty (COD Points) totalmente ajeno a Rust y sin relevancia para la cuenta de CalaveraGaming."
-    },
-    {
-      "post_id": "2130414835061903674",
-      "score": 0,
-      "category": "other",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "La publicación trata sobre una consulta acerca de la compra de entradas para un festival de música local. No guarda ninguna relación con el juego Rust ni con el nicho de CalaveraGaming, por lo que debe ser ignorada."
     }
   ]
 }

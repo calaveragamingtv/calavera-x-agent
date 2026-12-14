@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "updated_at": "2026-12-13T14:15:30.662311+00:00",
+  "updated_at": "2026-12-14T06:13:38.196834+00:00",
   "total": 39,
   "posts": [
     {
@@ -14,8 +14,8 @@
       "created_at": "2026-09-23T19:04:01.000Z",
       "replies": 76,
       "reposts": 123,
-      "likes": 1238,
-      "views": 387269,
+      "likes": 1239,
+      "views": 387425,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -35,7 +35,7 @@
       "replies": 5,
       "reposts": 8,
       "likes": 118,
-      "views": 24081,
+      "views": 24087,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -91,7 +91,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 6,
-      "views": 2179,
+      "views": 2187,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -109,7 +109,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 6,
-      "views": 2262,
+      "views": 2269,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -130,7 +130,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 3,
-      "views": 1638,
+      "views": 1646,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -151,7 +151,7 @@
       "replies": 0,
       "reposts": 2,
       "likes": 35,
-      "views": 7838,
+      "views": 7846,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -188,8 +188,8 @@
       "created_at": "2026-12-03T22:13:59.000Z",
       "replies": 2,
       "reposts": 2,
-      "likes": 6,
-      "views": 797,
+      "likes": 7,
+      "views": 803,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -205,9 +205,9 @@
       "expanded_urls": [],
       "created_at": "2026-12-12T00:22:06.000Z",
       "replies": 0,
-      "reposts": 61,
+      "reposts": 66,
       "likes": 0,
-      "views": 17,
+      "views": 18,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -225,7 +225,7 @@
       "replies": 0,
       "reposts": 1,
       "likes": 2,
-      "views": 478,
+      "views": 484,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -243,7 +243,7 @@
       "replies": 0,
       "reposts": 9,
       "likes": 0,
-      "views": 18,
+      "views": 19,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -270,6 +270,26 @@
       ]
     },
     {
+      "id": "2132158641365012810",
+      "author_id": "1542707718",
+      "text": "We made changes this month to improve Rust+'s stability. 📲☢️🎯\n\nOur backend infrastructure has been updated to keep a more reliable connection to Rust servers, so you should see fewer pairing failures.\n\nWe also tracked down an issue specific to some modded servers that stopped the app from pairing with them entirely. This is now fixed, those servers should work as normal now.\n\nhttps://t.co/Wpd6YDBKeC",
+      "url": "https://x.com/playrust/status/2132158641365012810",
+      "expanded_urls": [
+        "https://rust.facepunch.com/companion"
+      ],
+      "created_at": "2026-12-13T17:00:08.000Z",
+      "replies": 12,
+      "reposts": 4,
+      "likes": 78,
+      "views": 11428,
+      "monitored_by": [
+        {
+          "account_id": "1542707718",
+          "account_type": "official"
+        }
+      ]
+    },
+    {
       "id": "2131542295866753202",
       "author_id": "1542707718",
       "text": "RT @kick: happy holidays! https://t.co/J7DZ9hfChy",
@@ -281,7 +301,7 @@
       "replies": 0,
       "reposts": 54,
       "likes": 0,
-      "views": 3016,
+      "views": 3137,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -298,10 +318,10 @@
         "https://twitter.com/safety/unsafe_link_warning?unsafe_link=https://y2u.be/_n5_jXd65gk"
       ],
       "created_at": "2026-12-11T18:00:49.000Z",
-      "replies": 60,
-      "reposts": 61,
-      "likes": 611,
-      "views": 49538,
+      "replies": 62,
+      "reposts": 66,
+      "likes": 642,
+      "views": 54637,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -319,7 +339,7 @@
       "replies": 0,
       "reposts": 8,
       "likes": 0,
-      "views": 3018,
+      "views": 3101,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -339,27 +359,7 @@
       "replies": 0,
       "reposts": 6,
       "likes": 0,
-      "views": 3170,
-      "monitored_by": [
-        {
-          "account_id": "1542707718",
-          "account_type": "official"
-        }
-      ]
-    },
-    {
-      "id": "2130762767754023081",
-      "author_id": "1542707718",
-      "text": "RT @TwitchRivals: Team @jun1nj 🇧🇷 living every gamer's dream... Until it's time to work 😅🏠🎮 https://t.co/Px3TBjkJqT",
-      "url": "https://x.com/playrust/status/2130762767754023081",
-      "expanded_urls": [
-        "https://twitter.com/TwitchRivals/status/2130738952269095187"
-      ],
-      "created_at": "2026-12-09T20:33:26.000Z",
-      "replies": 0,
-      "reposts": 6,
-      "likes": 0,
-      "views": 3211,
+      "views": 3224,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -378,8 +378,8 @@
       "created_at": "2026-12-13T11:17:01.000Z",
       "replies": 0,
       "reposts": 0,
-      "likes": 2,
-      "views": 192,
+      "likes": 4,
+      "views": 323,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -394,10 +394,10 @@
       "url": "https://x.com/deowasd/status/2131940174640681284",
       "expanded_urls": [],
       "created_at": "2026-12-13T02:32:01.000Z",
-      "replies": 11,
+      "replies": 14,
       "reposts": 0,
-      "likes": 65,
-      "views": 5157,
+      "likes": 89,
+      "views": 7420,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -414,8 +414,8 @@
       "created_at": "2026-12-11T23:31:53.000Z",
       "replies": 2,
       "reposts": 0,
-      "likes": 30,
-      "views": 1560,
+      "likes": 31,
+      "views": 1629,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -435,7 +435,7 @@
       "replies": 28,
       "reposts": 4,
       "likes": 276,
-      "views": 61427,
+      "views": 61632,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -455,7 +455,7 @@
       "replies": 2,
       "reposts": 0,
       "likes": 6,
-      "views": 1155,
+      "views": 1171,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -509,7 +509,7 @@
       "replies": 11,
       "reposts": 0,
       "likes": 34,
-      "views": 2819,
+      "views": 2907,
       "monitored_by": [
         {
           "account_id": "3085086228",
@@ -547,7 +547,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 0,
-      "views": 141,
+      "views": 146,
       "monitored_by": [
         {
           "account_id": "3085086228",
@@ -562,10 +562,10 @@
       "url": "https://x.com/Agustabell212/status/2131499536098947241",
       "expanded_urls": [],
       "created_at": "2026-12-11T21:21:05.000Z",
-      "replies": 64,
+      "replies": 66,
       "reposts": 9,
-      "likes": 389,
-      "views": 73588,
+      "likes": 396,
+      "views": 75893,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -585,7 +585,7 @@
       "replies": 0,
       "reposts": 2,
       "likes": 27,
-      "views": 2878,
+      "views": 2955,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -605,7 +605,7 @@
       "replies": 0,
       "reposts": 4,
       "likes": 0,
-      "views": 502,
+      "views": 503,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -625,7 +625,7 @@
       "replies": 0,
       "reposts": 4,
       "likes": 33,
-      "views": 3244,
+      "views": 3298,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -645,10 +645,70 @@
       "replies": 0,
       "reposts": 3,
       "likes": 29,
-      "views": 2867,
+      "views": 2894,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
+          "account_type": "streamer"
+        }
+      ]
+    },
+    {
+      "id": "2132196577301475452",
+      "author_id": "792712514429673472",
+      "text": "CONSTRUI UNA BASE RECICLADORA Y TODOS ME ODIAN 😂 https://t.co/YUMBTKfOM0 vía @YouTube",
+      "url": "https://x.com/nazegamingtv/status/2132196577301475452",
+      "expanded_urls": [
+        "https://www.youtube.com/watch?si=OuA_L7eDBBW4wTel&v=0SoAuQhXwgk&feature=youtu.be"
+      ],
+      "created_at": "2026-12-13T19:30:52.000Z",
+      "replies": 0,
+      "reposts": 0,
+      "likes": 4,
+      "views": 314,
+      "monitored_by": [
+        {
+          "account_id": "792712514429673472",
+          "account_type": "streamer"
+        }
+      ]
+    },
+    {
+      "id": "2132188601047773277",
+      "author_id": "792712514429673472",
+      "text": "SI AL VINITO BARATO DE LUZU🗣️ https://t.co/RQbEJjbVmD",
+      "url": "https://x.com/nazegamingtv/status/2132188601047773277",
+      "expanded_urls": [
+        "https://twitter.com/nazegamingtv/status/2132188601047773277"
+      ],
+      "created_at": "2026-12-13T18:59:11.000Z",
+      "replies": 0,
+      "reposts": 1,
+      "likes": 10,
+      "views": 294,
+      "monitored_by": [
+        {
+          "account_id": "792712514429673472",
+          "account_type": "streamer"
+        }
+      ]
+    },
+    {
+      "id": "2132186699203547460",
+      "author_id": "792712514429673472",
+      "text": "PUDE CANTAR MINERO EN EL SHOW DE SPREEN Y RUBIUS ES UN SUEÑO CUMPLIDO @Rubiu5 @SpreenDMC https://t.co/shoUe3M3yJ",
+      "url": "https://x.com/nazegamingtv/status/2132186699203547460",
+      "expanded_urls": [
+        "https://twitter.com/nazegamingtv/status/2132186699203547460"
+      ],
+      "created_at": "2026-12-13T18:51:37.000Z",
+      "replies": 0,
+      "reposts": 0,
+      "likes": 69,
+      "views": 1159,
+      "monitored_by": [
+        {
+          "account_id": "792712514429673472",
           "account_type": "streamer"
         }
       ]
@@ -665,7 +725,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 53,
-      "views": 1010,
+      "views": 1053,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -685,63 +745,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 13,
-      "views": 388,
-      "monitored_by": [
-        {
-          "account_id": "792712514429673472",
-          "account_type": "streamer"
-        }
-      ]
-    },
-    {
-      "id": "2130080904563523912",
-      "author_id": "792712514429673472",
-      "text": "hoy fue mi ultimo directo ya que en 1 día viajo para buenos aires, voy a ver a algunos streamers que tengo ganas de conocer y recorrer un poco la city...\nclaramente voy a grabar un vlog para el canal asi ven un poco todo el viaje, un epic vlog xd\n\nhubiera sido increíble poder comprar una entrada para conocer a spreen y el rubius pero no tuve suerte ya que casi desde que salieron estaban agotadas, si alguien sabe de algo me manda un md que de momento no tuve suerte :,)\n\nva a ser un largo viajecito de 25 horitas pero tengo ganas de capaz poder ver a alguno de ustedes por ahí, nos vemos pronto cracks!!!",
-      "url": "https://x.com/nazegamingtv/status/2130080904563523912",
-      "expanded_urls": [],
-      "created_at": "2026-12-07T23:23:57.000Z",
-      "replies": 6,
-      "reposts": 0,
-      "likes": 18,
-      "views": 1639,
-      "monitored_by": [
-        {
-          "account_id": "792712514429673472",
-          "account_type": "streamer"
-        }
-      ]
-    },
-    {
-      "id": "2130414835061903674",
-      "author_id": "792712514429673472",
-      "text": "hola necesito su ayuda consegui entrada para el festival generacion que me vende una chica, hay alguna forma de comprarlas modo seguro por @BAFerialOk en la pagina? que me transfieran las entradas o algo asi vi, pero ella me dice que no le sale la opcion, o me quieren cagar la gita o no existe eso, cualquier ser del bien que sepa algo de esto que me conteste o mande md",
-      "url": "https://x.com/nazegamingtv/status/2130414835061903674",
-      "expanded_urls": [],
-      "created_at": "2026-12-08T21:30:52.000Z",
-      "replies": 1,
-      "reposts": 0,
-      "likes": 1,
-      "views": 237,
-      "monitored_by": [
-        {
-          "account_id": "792712514429673472",
-          "account_type": "streamer"
-        }
-      ]
-    },
-    {
-      "id": "2129965851591737725",
-      "author_id": "792712514429673472",
-      "text": "NUEVO VIDEO AMIGOS!!!!\nABUSÉ de este NUEVO TRUCO para volverme INVISIBLE en Rust 😂 https://t.co/ZQ8MlUbDhD vía @YouTube",
-      "url": "https://x.com/nazegamingtv/status/2129965851591737725",
-      "expanded_urls": [
-        "https://www.youtube.com/watch?si=DIx7fh5UwByYcq6Z&v=PIlOg1K65cQ&feature=youtu.be"
-      ],
-      "created_at": "2026-12-07T15:46:46.000Z",
-      "replies": 2,
-      "reposts": 0,
-      "likes": 4,
-      "views": 466,
+      "views": 393,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
