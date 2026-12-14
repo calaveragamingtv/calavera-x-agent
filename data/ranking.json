@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-14T06:13:39.729007+00:00",
+  "analyzed_at": "2026-12-14T18:12:05.828918+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
@@ -19,6 +19,14 @@
       "priority": "high",
       "recommended_action": "reply",
       "reason": "Presentación de la nueva arma Uzi con una mecánica única de culata. Excelente oportunidad para opinar sobre el meta de armas en Rust."
+    },
+    {
+      "post_id": "2132490708497960992",
+      "score": 92,
+      "category": "official_news",
+      "priority": "high",
+      "recommended_action": "repost",
+      "reason": "Es un anuncio oficial directo de la cuenta de Rust sobre una nueva suscripción y objetos exclusivos (Founder's Doors), lo cual es de máxima relevancia para la comunidad y los creadores de contenido del juego."
     },
     {
       "post_id": "2128549837696102767",
@@ -99,14 +107,6 @@
       "priority": "medium",
       "recommended_action": "reply",
       "reason": "Anuncio de un nuevo servidor mensual sin wipes de RustSpain. Ofrece una excelente oportunidad para debatir sobre este formato de juego en la comunidad hispana."
-    },
-    {
-      "post_id": "2131131741087907987",
-      "score": 65,
-      "category": "creator",
-      "priority": "medium",
-      "recommended_action": "repost",
-      "reason": "Muestra una jugada destacada de un creador relevante relacionado con Twitch Rivals y Rust, ideal para compartir en la comunidad."
     },
     {
       "post_id": "2131027589414141952",

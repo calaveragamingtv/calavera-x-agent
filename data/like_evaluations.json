@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T06:13:41.831866+00:00",
-  "total": 199,
+  "updated_at": "2026-12-14T18:12:15.781847+00:00",
+  "total": 200,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1394,6 +1394,13 @@
       "score": 50,
       "category": "other",
       "reason": "El contenido es demasiado genérico y breve, ofreciendo escaso valor informativo o de interacción."
+    },
+    "2132490708497960992": {
+      "post_id": "2132490708497960992",
+      "should_like": true,
+      "score": 85,
+      "category": "rust",
+      "reason": "Es un anuncio oficial de Facepunch sobre una nueva característica y suscripción para Rust (Rust Premium), lo cual aporta información muy relevante y de interés directo para la comunidad del juego."
     }
   }
 }
