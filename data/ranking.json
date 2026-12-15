@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-15T10:09:55.591227+00:00",
+  "analyzed_at": "2026-12-15T18:14:31.695693+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
@@ -85,12 +85,12 @@
       "reason": "Retweet del post oficial del aniversario de Rust por una cuenta de la comunidad, excelente oportunidad para saludar por el aniversario desde la perspectiva de CalaveraGaming."
     },
     {
-      "post_id": "2132566010129768948",
+      "post_id": "2132825479312793622",
       "score": 75,
-      "category": "gameplay",
+      "category": "creator",
       "priority": "high",
-      "recommended_action": "repost",
-      "reason": "Anuncia directo/sesión de Wipe Mondays jugando exclusivamente a Rust, alineado perfectamente con el contenido del canal de CalaveraGaming."
+      "recommended_action": "reply",
+      "reason": "Anuncia una serie de Rust para creadores en febrero de 2027, lo cual es muy relevante para CalaveraGaming por las posibles oportunidades de colaboración o cobertura."
     },
     {
       "post_id": "2128555154915881020",
@@ -107,6 +107,14 @@
       "priority": "medium",
       "recommended_action": "reply",
       "reason": "Anuncio de un nuevo servidor mensual sin wipes de RustSpain. Ofrece una excelente oportunidad para debatir sobre este formato de juego en la comunidad hispana."
+    },
+    {
+      "post_id": "2132819554514371045",
+      "score": 65,
+      "category": "gameplay",
+      "priority": "medium",
+      "recommended_action": "reply",
+      "reason": "Menciona directamente el 'wipe' de Rust, generando oportunidad de debate y conexión con la comunidad sobre el estado de los servidores."
     },
     {
       "post_id": "2131499536098947241",
@@ -157,12 +165,28 @@
       "reason": "Trata sobre polémicas de eventos y creadores en la comunidad hispana, pero al ser un RT con poco contexto directo del creador, no ofrece una oportunidad clara de aporte constructivo."
     },
     {
+      "post_id": "2132829772698804374",
+      "score": 50,
+      "category": "creator",
+      "priority": "medium",
+      "recommended_action": "ignore",
+      "reason": "Es un tuit promocional de directo de otro creador jugando Rust, sin aportar una novedad crítica o disparador de debate profundo."
+    },
+    {
       "post_id": "2129633741131661475",
       "score": 50,
       "category": "creator",
       "priority": "medium",
       "recommended_action": "ignore",
       "reason": "Twitch de un creador jugando Rust ('Domingo de vicio'). Es relevante por ser contenido del juego, pero ofrece pocas oportunidades de interacción o aporte de valor para CalaveraGaming."
+    },
+    {
+      "post_id": "2132806118451696029",
+      "score": 45,
+      "category": "discussion",
+      "priority": "medium",
+      "recommended_action": "reply",
+      "reason": "Habla sobre los cheaters, un problema constante y transversal en el gaming y muy presente en Rust, permitiendo aportar una opinión propia."
     },
     {
       "post_id": "2130791219785593195",
@@ -229,12 +253,12 @@
       "reason": "Retweet genérico sin contexto claro en el texto."
     },
     {
-      "post_id": "2132566198613324040",
+      "post_id": "2132856874769035322",
       "score": 25,
-      "category": "other",
+      "category": "community",
       "priority": "low",
       "recommended_action": "ignore",
-      "reason": "Habla de los Game Awards y BioShock. Aunque es gaming general, no tiene relación directa con Rust."
+      "reason": "Agradecimientos generales sobre clips y TikToks de streams, sin mención específica a Rust ni relevancia directa para el nicho."
     },
     {
       "post_id": "2132186699203547460",
@@ -269,36 +293,12 @@
       "reason": "Es una exclamación genérica sin contexto ni mención a Rust o contenido relevante."
     },
     {
-      "post_id": "2132072294889717971",
-      "score": 10,
-      "category": "other",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "La publicación no menciona Rust ni contiene información relevante para el juego, tratándose de un enlace genérico sin contexto específico."
-    },
-    {
-      "post_id": "2128292863343513852",
-      "score": 10,
-      "category": "other",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "La publicación no menciona explícitamente contenido de Rust ni aporta información relevante para el nicho del creador, por lo que recibe una puntuación baja."
-    },
-    {
       "post_id": "2130360628682400094",
       "score": 10,
       "category": "other",
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Es un aviso de stream personal de un usuario, sin mención ni relación con Rust o contenido relevante para la comunidad."
-    },
-    {
-      "post_id": "2131132060882567659",
-      "score": 10,
-      "category": "other",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "No tiene relación con el juego Rust ni con la temática de gaming específica del creador."
     },
     {
       "post_id": "2132188601047773277",

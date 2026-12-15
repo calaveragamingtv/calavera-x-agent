@@ -11,7 +11,7 @@
     "replies": 76,
     "reposts": 123,
     "likes": 1239,
-    "views": 387715,
+    "views": 387788,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -31,7 +31,7 @@
     "replies": 5,
     "reposts": 8,
     "likes": 118,
-    "views": 24128,
+    "views": 24130,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -87,7 +87,7 @@
     "replies": 2,
     "reposts": 0,
     "likes": 6,
-    "views": 2202,
+    "views": 2203,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -105,7 +105,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 6,
-    "views": 2280,
+    "views": 2282,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -126,7 +126,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 3,
-    "views": 1657,
+    "views": 1658,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -147,7 +147,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 35,
-    "views": 7856,
+    "views": 7857,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -275,10 +275,10 @@
       "https://twitter.com/playrust/status/2132490708497960992"
     ],
     "created_at": "2026-12-14T14:59:39.000Z",
-    "replies": 16,
+    "replies": 17,
     "reposts": 5,
-    "likes": 69,
-    "views": 14496,
+    "likes": 74,
+    "views": 16054,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -297,8 +297,8 @@
     "created_at": "2026-12-13T17:00:08.000Z",
     "replies": 15,
     "reposts": 5,
-    "likes": 108,
-    "views": 17032,
+    "likes": 110,
+    "views": 17544,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -318,7 +318,7 @@
     "replies": 0,
     "reposts": 55,
     "likes": 0,
-    "views": 3237,
+    "views": 3248,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -337,8 +337,8 @@
     "created_at": "2026-12-11T18:00:49.000Z",
     "replies": 62,
     "reposts": 66,
-    "likes": 661,
-    "views": 58545,
+    "likes": 663,
+    "views": 59097,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -356,11 +356,67 @@
     "replies": 0,
     "reposts": 8,
     "likes": 0,
-    "views": 3181,
+    "views": 3190,
     "monitored_by": [
       {
         "account_id": "1542707718",
         "account_type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2132856874769035322",
+    "author_id": "1262844103814983688",
+    "text": "Muchas gracias a todos los que clipean el stream, el 90% del contenido de tiktok y redes es gracias a que ustedes captan los mejores momentos de los directos. Los quiero mucho familia",
+    "url": "https://x.com/deowasd/status/2132856874769035322",
+    "expanded_urls": [],
+    "created_at": "2026-12-15T15:14:40.000Z",
+    "replies": 1,
+    "reposts": 0,
+    "likes": 24,
+    "views": 552,
+    "monitored_by": [
+      {
+        "account_id": "1262844103814983688",
+        "account_type": "streamer"
+      }
+    ]
+  },
+  {
+    "id": "2132829772698804374",
+    "author_id": "1262844103814983688",
+    "text": "En vivo. RUST. Sin salseo. Sin lloros. Simplemente GAMING. https://t.co/6Cy8BrGj1y",
+    "url": "https://x.com/deowasd/status/2132829772698804374",
+    "expanded_urls": [
+      "https://kick.com/deowasd"
+    ],
+    "created_at": "2026-12-15T13:26:58.000Z",
+    "replies": 3,
+    "reposts": 0,
+    "likes": 12,
+    "views": 648,
+    "monitored_by": [
+      {
+        "account_id": "1262844103814983688",
+        "account_type": "streamer"
+      }
+    ]
+  },
+  {
+    "id": "2132819554514371045",
+    "author_id": "1262844103814983688",
+    "text": "Buen dia, levantamos el Wipe o que?",
+    "url": "https://x.com/deowasd/status/2132819554514371045",
+    "expanded_urls": [],
+    "created_at": "2026-12-15T12:46:22.000Z",
+    "replies": 4,
+    "reposts": 0,
+    "likes": 4,
+    "views": 482,
+    "monitored_by": [
+      {
+        "account_id": "1262844103814983688",
+        "account_type": "streamer"
       }
     ]
   },
@@ -373,8 +429,8 @@
     "created_at": "2026-12-15T03:59:04.000Z",
     "replies": 0,
     "reposts": 0,
-    "likes": 0,
-    "views": 139,
+    "likes": 2,
+    "views": 238,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -391,8 +447,8 @@
     "created_at": "2026-12-15T02:59:15.000Z",
     "replies": 3,
     "reposts": 0,
-    "likes": 22,
-    "views": 1247,
+    "likes": 33,
+    "views": 1982,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -401,59 +457,19 @@
     ]
   },
   {
-    "id": "2132566198613324040",
-    "author_id": "1262844103814983688",
-    "text": "Que les parecieron los Game awards? Vuelve BIOSHOCK",
-    "url": "https://x.com/deowasd/status/2132566198613324040",
+    "id": "2132806118451696029",
+    "author_id": "3085086228",
+    "text": "Caso de estudio psicologico grave, los que chitean en cualquier cosa y se creen BUENOS",
+    "url": "https://x.com/Karinios0/status/2132806118451696029",
     "expanded_urls": [],
-    "created_at": "2026-12-14T19:59:37.000Z",
+    "created_at": "2026-12-15T11:52:58.000Z",
     "replies": 1,
     "reposts": 0,
-    "likes": 4,
-    "views": 542,
+    "likes": 6,
+    "views": 353,
     "monitored_by": [
       {
-        "account_id": "1262844103814983688",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
-    "id": "2132566010129768948",
-    "author_id": "1262844103814983688",
-    "text": "Wipe Mondays SOLO a puro RUST https://t.co/pcHbgAfBMs",
-    "url": "https://x.com/deowasd/status/2132566010129768948",
-    "expanded_urls": [
-      "https://kick.com/DEOWASD"
-    ],
-    "created_at": "2026-12-14T19:58:52.000Z",
-    "replies": 1,
-    "reposts": 0,
-    "likes": 3,
-    "views": 334,
-    "monitored_by": [
-      {
-        "account_id": "1262844103814983688",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
-    "id": "2132072294889717971",
-    "author_id": "1262844103814983688",
-    "text": "TE SALVO EL DOMINGO: https://t.co/pcHbgAfBMs",
-    "url": "https://x.com/deowasd/status/2132072294889717971",
-    "expanded_urls": [
-      "https://kick.com/DEOWASD"
-    ],
-    "created_at": "2026-12-13T11:17:01.000Z",
-    "replies": 0,
-    "reposts": 0,
-    "likes": 5,
-    "views": 390,
-    "monitored_by": [
-      {
-        "account_id": "1262844103814983688",
+        "account_id": "3085086228",
         "account_type": "streamer"
       }
     ]
@@ -504,7 +520,7 @@
     "replies": 11,
     "reposts": 0,
     "likes": 34,
-    "views": 2992,
+    "views": 3033,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -531,26 +547,6 @@
     ]
   },
   {
-    "id": "2128292863343513852",
-    "author_id": "3085086228",
-    "text": "Algo hiciste en mi wacho @kidknak ❤️‍🩹 https://t.co/BXYVuexjtK",
-    "url": "https://x.com/Karinios0/status/2128292863343513852",
-    "expanded_urls": [
-      "https://twitter.com/Karinios0/status/2128292863343513852"
-    ],
-    "created_at": "2026-12-03T00:58:55.000Z",
-    "replies": 0,
-    "reposts": 0,
-    "likes": 0,
-    "views": 149,
-    "monitored_by": [
-      {
-        "account_id": "3085086228",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
     "id": "2131499536098947241",
     "author_id": "736974333424369664",
     "text": "Prometo que hace mucho tiempo que no entro a twitch o kick a la categoria de Rust.\nHoy Viernes he dicho voy a mirar como está la cosa con el tema de Rust.\nLlamadme lo que queráis pero es muy loco a mi parecer los viwers que se mueven en un momento con estas condiciones, Viernes, Rivals, Hora etc ...\nYo al principio me reía un poco de los comentarios respecto al estado de Rust pero creo que algo está ocurriendo ...",
@@ -559,8 +555,8 @@
     "created_at": "2026-12-11T21:21:05.000Z",
     "replies": 67,
     "reposts": 8,
-    "likes": 395,
-    "views": 77111,
+    "likes": 396,
+    "views": 77354,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -580,7 +576,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 27,
-    "views": 3125,
+    "views": 3167,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -620,7 +616,7 @@
     "replies": 0,
     "reposts": 4,
     "likes": 33,
-    "views": 3417,
+    "views": 3448,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -640,10 +636,28 @@
     "replies": 0,
     "reposts": 3,
     "likes": 29,
-    "views": 2963,
+    "views": 2981,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
+        "account_type": "streamer"
+      }
+    ]
+  },
+  {
+    "id": "2132825479312793622",
+    "author_id": "792712514429673472",
+    "text": "viaje mas de 24 horas hasta buenos aires pero creanme que valió cada segundo, vivi el show de spreen y rubius, tuve la suerte de conocer a estos chads, y que me firmen la waifu, fue un fin de semana bastante irrealista para mi, pasar de estar sentado en la pc a vivir todo esto me deja pensando mucho, también muy motivado y quiero dejar acá mis metas para cumplir este 2027 así vuelvo a fin de año<3\n1 - LLEGAR A 1 MILLON DE SUSCRIPTORES\n2 - HACER SERIE DE RUST PARA CREADORES (FEBRERO)\n3 - DROP DE REMERAS X NAZE\n4 - MAS CONTENT EN TIKTOK\n5 - VOLVER A MI PRIME DE MINECRAFT\n6 - CONOCER A SPREEN\n7 - LOGRAR PAGARLE UN VIAJE A MI MAMA Y PAPA",
+    "url": "https://x.com/nazegamingtv/status/2132825479312793622",
+    "expanded_urls": [],
+    "created_at": "2026-12-15T13:09:54.000Z",
+    "replies": 4,
+    "reposts": 0,
+    "likes": 24,
+    "views": 1043,
+    "monitored_by": [
+      {
+        "account_id": "792712514429673472",
         "account_type": "streamer"
       }
     ]
@@ -657,10 +671,10 @@
       "https://www.youtube.com/watch?si=OuA_L7eDBBW4wTel&v=0SoAuQhXwgk&feature=youtu.be"
     ],
     "created_at": "2026-12-13T19:30:52.000Z",
-    "replies": 1,
+    "replies": 0,
     "reposts": 0,
     "likes": 6,
-    "views": 402,
+    "views": 419,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -679,8 +693,8 @@
     "created_at": "2026-12-13T18:59:11.000Z",
     "replies": 0,
     "reposts": 1,
-    "likes": 12,
-    "views": 354,
+    "likes": 13,
+    "views": 366,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -700,7 +714,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 83,
-    "views": 1359,
+    "views": 1378,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -720,27 +734,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 54,
-    "views": 1061,
-    "monitored_by": [
-      {
-        "account_id": "792712514429673472",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
-    "id": "2131132060882567659",
-    "author_id": "792712514429673472",
-    "text": "llegue a la ciudad de la furia, nos vemos este sabado 12 en el @BAFerialOk 🥳🙌🏻\na quien veo ahi??👀 https://t.co/tG8oDa1sEY",
-    "url": "https://x.com/nazegamingtv/status/2131132060882567659",
-    "expanded_urls": [
-      "https://twitter.com/nazegamingtv/status/2131132060882567659"
-    ],
-    "created_at": "2026-12-10T21:00:52.000Z",
-    "replies": 0,
-    "reposts": 0,
-    "likes": 13,
-    "views": 396,
+    "views": 1069,
     "monitored_by": [
       {
         "account_id": "792712514429673472",

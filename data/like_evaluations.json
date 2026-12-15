@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T18:12:15.781847+00:00",
-  "total": 200,
+  "updated_at": "2026-12-15T18:14:46.443361+00:00",
+  "total": 208,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1401,6 +1401,62 @@
       "score": 85,
       "category": "rust",
       "reason": "Es un anuncio oficial de Facepunch sobre una nueva característica y suscripción para Rust (Rust Premium), lo cual aporta información muy relevante y de interés directo para la comunidad del juego."
+    },
+    "2132829772698804374": {
+      "post_id": "2132829772698804374",
+      "should_like": true,
+      "score": 95,
+      "category": "kick",
+      "reason": "La publicación contiene un enlace válido a la plataforma Kick, cumpliendo con la prioridad de enlaces para conectar con creadores."
+    },
+    "2132825479312793622": {
+      "post_id": "2132825479312793622",
+      "should_like": true,
+      "score": 90,
+      "category": "professional",
+      "reason": "El creador comparte metas personales y profesionales muy claras, motivadoras y detalladas para el próximo año tras un evento importante, generando una excelente oportunidad de relación y apoyo."
+    },
+    "2132671800899228123": {
+      "post_id": "2132671800899228123",
+      "should_like": true,
+      "score": 88,
+      "category": "rust",
+      "reason": "Comparte una experiencia personal muy trabajada y de gran esfuerzo dentro de Rust con 13k horas, reflejando perseverancia y generando conexión genuina con jugadores."
+    },
+    "2132856874769035322": {
+      "post_id": "2132856874769035322",
+      "should_like": true,
+      "score": 85,
+      "category": "streaming",
+      "reason": "El creador reconoce y agradece genuinamente a su comunidad por los clips, fomentando una interacción positiva y cercana con sus seguidores."
+    },
+    "2132819554514371045": {
+      "post_id": "2132819554514371045",
+      "should_like": true,
+      "score": 78,
+      "category": "rust",
+      "reason": "Es una interacción casual de un streamer sobre un wipe de Rust, invitando a una conversación directa con su comunidad de juego."
+    },
+    "2132806118451696029": {
+      "post_id": "2132806118451696029",
+      "should_like": false,
+      "score": 50,
+      "category": "gaming",
+      "reason": "Es una queja general sobre los cheaters en los juegos que, aunque comprensible, no genera una conversación constructiva ni aporta valor original."
+    },
+    "2132686855543918680": {
+      "post_id": "2132686855543918680",
+      "should_like": false,
+      "score": 45,
+      "category": "gaming",
+      "reason": "El contenido es demasiado genérico y breve ('OH SHIT'), sin aportar información relevante o entretenimiento sustancial."
+    },
+    "2132605536978018478": {
+      "post_id": "2132605536978018478",
+      "should_like": false,
+      "score": 30,
+      "category": "excluded_content",
+      "reason": "La publicación promueve la discusión sobre conflictos y desmerecimientos entre eventos, generando polémica sin aportar un valor constructivo."
     }
   }
 }

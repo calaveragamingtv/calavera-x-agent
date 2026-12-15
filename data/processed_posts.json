@@ -63,7 +63,7 @@
         }
       },
       "likes": 1239,
-      "views": 387715,
+      "views": 387788,
       "replies": 76,
       "reposts": 123
     },
@@ -134,7 +134,7 @@
         }
       },
       "likes": 118,
-      "views": 24128,
+      "views": 24130,
       "replies": 5,
       "reposts": 8
     },
@@ -8885,7 +8885,7 @@
         }
       },
       "likes": 3,
-      "views": 1657,
+      "views": 1658,
       "replies": 1,
       "reposts": 0
     },
@@ -8956,7 +8956,7 @@
         }
       },
       "likes": 35,
-      "views": 7856,
+      "views": 7857,
       "replies": 0,
       "reposts": 2
     },
@@ -9337,7 +9337,7 @@
         }
       },
       "likes": 6,
-      "views": 2202,
+      "views": 2203,
       "replies": 2,
       "reposts": 0
     },
@@ -9401,7 +9401,7 @@
         }
       },
       "likes": 6,
-      "views": 2280,
+      "views": 2282,
       "replies": 0,
       "reposts": 0
     },
@@ -10765,7 +10765,7 @@
         }
       },
       "likes": 29,
-      "views": 2963,
+      "views": 2981,
       "replies": 0,
       "reposts": 3
     },
@@ -10902,7 +10902,7 @@
         }
       },
       "likes": 33,
-      "views": 3417,
+      "views": 3448,
       "replies": 0,
       "reposts": 4
     },
@@ -11297,7 +11297,7 @@
         }
       },
       "likes": 27,
-      "views": 3125,
+      "views": 3167,
       "replies": 0,
       "reposts": 2
     },
@@ -11428,7 +11428,7 @@
         }
       },
       "likes": 34,
-      "views": 2992,
+      "views": 3033,
       "replies": 11,
       "reposts": 0
     },
@@ -12338,7 +12338,7 @@
         }
       },
       "likes": 0,
-      "views": 3237,
+      "views": 3248,
       "replies": 0,
       "reposts": 55
     },
@@ -12407,8 +12407,8 @@
           }
         }
       },
-      "likes": 661,
-      "views": 58545,
+      "likes": 663,
+      "views": 59097,
       "replies": 62,
       "reposts": 66
     },
@@ -12468,7 +12468,7 @@
         }
       },
       "likes": 0,
-      "views": 3181,
+      "views": 3190,
       "replies": 0,
       "reposts": 8
     },
@@ -12600,8 +12600,8 @@
           "payload": null
         }
       },
-      "likes": 395,
-      "views": 77111,
+      "likes": 396,
+      "views": 77354,
       "replies": 67,
       "reposts": 8
     },
@@ -12667,7 +12667,7 @@
         }
       },
       "likes": 54,
-      "views": 1061,
+      "views": 1069,
       "replies": 0,
       "reposts": 0
     },
@@ -12871,8 +12871,8 @@
           }
         }
       },
-      "likes": 108,
-      "views": 17032,
+      "likes": 110,
+      "views": 17544,
       "replies": 15,
       "reposts": 5
     },
@@ -12943,8 +12943,8 @@
         }
       },
       "likes": 6,
-      "views": 402,
-      "replies": 1,
+      "views": 419,
+      "replies": 0,
       "reposts": 0
     },
     "2132188601047773277": {
@@ -13004,8 +13004,8 @@
           "payload": null
         }
       },
-      "likes": 12,
-      "views": 354,
+      "likes": 13,
+      "views": 366,
       "replies": 0,
       "reposts": 1
     },
@@ -13067,7 +13067,7 @@
         }
       },
       "likes": 83,
-      "views": 1359,
+      "views": 1378,
       "replies": 0,
       "reposts": 0
     },
@@ -13102,13 +13102,17 @@
       },
       "actions": {
         "like": {
-          "status": "not_started",
-          "attempts": 0,
-          "last_attempt_at": null,
-          "completed_at": null,
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-15T18:14:50.265311+00:00",
+          "completed_at": "2026-12-15T18:14:51.376925+00:00",
           "error": null,
-          "external_id": null,
-          "payload": null
+          "external_id": "2132490708497960992",
+          "payload": {
+            "post_id": "2132490708497960992",
+            "mode": "live",
+            "stage": "completed"
+          }
         },
         "reply": {
           "status": "not_started",
@@ -13133,9 +13137,9 @@
           }
         }
       },
-      "likes": 69,
-      "views": 14496,
-      "replies": 16,
+      "likes": 74,
+      "views": 16054,
+      "replies": 17,
       "reposts": 5
     },
     "2132605536978018478": {
@@ -13253,8 +13257,8 @@
           "payload": null
         }
       },
-      "likes": 0,
-      "views": 139,
+      "likes": 2,
+      "views": 238,
       "replies": 0,
       "reposts": 0
     },
@@ -13295,17 +13299,17 @@
           "payload": null
         },
         "reply": {
-          "status": "drafted",
-          "attempts": 0,
-          "last_attempt_at": null,
-          "completed_at": null,
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-15T18:14:46.476796+00:00",
+          "completed_at": "2026-12-15T18:14:47.147900+00:00",
           "error": null,
-          "external_id": null,
+          "external_id": "2132902201857335443",
           "payload": {
             "post_id": "2132671800899228123",
             "reply_text": "13k horas y todavía sufrimos igual los arranques jajaja. Mal ahí si costó tanto el spot, pero una vez que metés tier ya es otra cosa. Éxitos mañana en la petro, a ver si sale buen contenido.",
-            "generated_at": "2026-12-15T10:10:26.853250+00:00",
-            "stage": "drafted"
+            "mode": "live",
+            "stage": "completed"
           }
         },
         "repost": {
@@ -13318,8 +13322,8 @@
           "payload": null
         }
       },
-      "likes": 22,
-      "views": 1247,
+      "likes": 33,
+      "views": 1982,
       "replies": 3,
       "reposts": 0
     },
@@ -13447,6 +13451,326 @@
       "likes": 3,
       "views": 334,
       "replies": 1,
+      "reposts": 0
+    },
+    "2132856874769035322": {
+      "id": "2132856874769035322",
+      "author_id": "1262844103814983688",
+      "text": "Muchas gracias a todos los que clipean el stream, el 90% del contenido de tiktok y redes es gracias a que ustedes captan los mejores momentos de los directos. Los quiero mucho familia",
+      "url": "https://x.com/deowasd/status/2132856874769035322",
+      "created_at": "2026-12-15T15:14:40.000Z",
+      "expanded_urls": [],
+      "monitored_by": [
+        {
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-15T18:13:27.283501+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2132856874769035322",
+          "score": 25,
+          "category": "community",
+          "priority": "low",
+          "recommended_action": "ignore",
+          "reason": "Agradecimientos generales sobre clips y TikToks de streams, sin mención específica a Rust ni relevancia directa para el nicho."
+        },
+        "completed_at": "2026-12-15T18:14:31.647133+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 24,
+      "views": 552,
+      "replies": 1,
+      "reposts": 0
+    },
+    "2132829772698804374": {
+      "id": "2132829772698804374",
+      "author_id": "1262844103814983688",
+      "text": "En vivo. RUST. Sin salseo. Sin lloros. Simplemente GAMING. https://t.co/6Cy8BrGj1y",
+      "url": "https://x.com/deowasd/status/2132829772698804374",
+      "created_at": "2026-12-15T13:26:58.000Z",
+      "expanded_urls": [
+        "https://kick.com/deowasd"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-15T18:13:27.283520+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2132829772698804374",
+          "score": 50,
+          "category": "creator",
+          "priority": "medium",
+          "recommended_action": "ignore",
+          "reason": "Es un tuit promocional de directo de otro creador jugando Rust, sin aportar una novedad crítica o disparador de debate profundo."
+        },
+        "completed_at": "2026-12-15T18:14:31.657553+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-15T18:14:48.473084+00:00",
+          "completed_at": "2026-12-15T18:14:49.295341+00:00",
+          "error": null,
+          "external_id": "2132829772698804374",
+          "payload": {
+            "post_id": "2132829772698804374",
+            "mode": "live",
+            "stage": "completed"
+          }
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 12,
+      "views": 648,
+      "replies": 3,
+      "reposts": 0
+    },
+    "2132819554514371045": {
+      "id": "2132819554514371045",
+      "author_id": "1262844103814983688",
+      "text": "Buen dia, levantamos el Wipe o que?",
+      "url": "https://x.com/deowasd/status/2132819554514371045",
+      "created_at": "2026-12-15T12:46:22.000Z",
+      "expanded_urls": [],
+      "monitored_by": [
+        {
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-15T18:13:27.283527+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2132819554514371045",
+          "score": 65,
+          "category": "gameplay",
+          "priority": "medium",
+          "recommended_action": "reply",
+          "reason": "Menciona directamente el 'wipe' de Rust, generando oportunidad de debate y conexión con la comunidad sobre el estado de los servidores."
+        },
+        "completed_at": "2026-12-15T18:14:31.667117+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 4,
+      "views": 482,
+      "replies": 4,
+      "reposts": 0
+    },
+    "2132806118451696029": {
+      "id": "2132806118451696029",
+      "author_id": "3085086228",
+      "text": "Caso de estudio psicologico grave, los que chitean en cualquier cosa y se creen BUENOS",
+      "url": "https://x.com/Karinios0/status/2132806118451696029",
+      "created_at": "2026-12-15T11:52:58.000Z",
+      "expanded_urls": [],
+      "monitored_by": [
+        {
+          "account_id": "3085086228",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-15T18:13:27.283538+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2132806118451696029",
+          "score": 45,
+          "category": "discussion",
+          "priority": "medium",
+          "recommended_action": "reply",
+          "reason": "Habla sobre los cheaters, un problema constante y transversal en el gaming y muy presente en Rust, permitiendo aportar una opinión propia."
+        },
+        "completed_at": "2026-12-15T18:14:31.676855+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-15T18:14:47.836634+00:00",
+          "completed_at": "2026-12-15T18:14:48.462471+00:00",
+          "error": null,
+          "external_id": "2132902207410553160",
+          "payload": {
+            "post_id": "2132806118451696029",
+            "reply_text": "Mal, lo peor es cuando te tiran 'ez' después de vaciarte el cargador con no-recoil de 150 metros. Tienen la realidad totalmente alterada.",
+            "mode": "live",
+            "stage": "completed"
+          }
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 6,
+      "views": 353,
+      "replies": 1,
+      "reposts": 0
+    },
+    "2132825479312793622": {
+      "id": "2132825479312793622",
+      "author_id": "792712514429673472",
+      "text": "viaje mas de 24 horas hasta buenos aires pero creanme que valió cada segundo, vivi el show de spreen y rubius, tuve la suerte de conocer a estos chads, y que me firmen la waifu, fue un fin de semana bastante irrealista para mi, pasar de estar sentado en la pc a vivir todo esto me deja pensando mucho, también muy motivado y quiero dejar acá mis metas para cumplir este 2027 así vuelvo a fin de año<3\n1 - LLEGAR A 1 MILLON DE SUSCRIPTORES\n2 - HACER SERIE DE RUST PARA CREADORES (FEBRERO)\n3 - DROP DE REMERAS X NAZE\n4 - MAS CONTENT EN TIKTOK\n5 - VOLVER A MI PRIME DE MINECRAFT\n6 - CONOCER A SPREEN\n7 - LOGRAR PAGARLE UN VIAJE A MI MAMA Y PAPA",
+      "url": "https://x.com/nazegamingtv/status/2132825479312793622",
+      "created_at": "2026-12-15T13:09:54.000Z",
+      "expanded_urls": [],
+      "monitored_by": [
+        {
+          "account_id": "792712514429673472",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-15T18:13:27.283569+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2132825479312793622",
+          "score": 75,
+          "category": "creator",
+          "priority": "high",
+          "recommended_action": "reply",
+          "reason": "Anuncia una serie de Rust para creadores en febrero de 2027, lo cual es muy relevante para CalaveraGaming por las posibles oportunidades de colaboración o cobertura."
+        },
+        "completed_at": "2026-12-15T18:14:31.686266+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-15T18:14:49.305596+00:00",
+          "completed_at": "2026-12-15T18:14:50.255079+00:00",
+          "error": null,
+          "external_id": "2132825479312793622",
+          "payload": {
+            "post_id": "2132825479312793622",
+            "mode": "live",
+            "stage": "completed"
+          }
+        },
+        "reply": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-15T18:14:47.158158+00:00",
+          "completed_at": "2026-12-15T18:14:47.826426+00:00",
+          "error": null,
+          "external_id": "2132902204520669280",
+          "payload": {
+            "post_id": "2132825479312793622",
+            "reply_text": "Tremendas metas, che. Arrancar febrero con serie de Rust para creadores suena manija total, éxito con eso y con el resto de los objetivos!",
+            "mode": "live",
+            "stage": "completed"
+          }
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 24,
+      "views": 1043,
+      "replies": 4,
       "reposts": 0
     }
   }
