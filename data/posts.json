@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "updated_at": "2026-12-14T18:10:56.024620+00:00",
+  "updated_at": "2026-12-15T10:08:11.115688+00:00",
   "total": 39,
   "posts": [
     {
@@ -15,7 +15,7 @@
       "replies": 76,
       "reposts": 123,
       "likes": 1239,
-      "views": 387511,
+      "views": 387715,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -35,7 +35,7 @@
       "replies": 5,
       "reposts": 8,
       "likes": 118,
-      "views": 24102,
+      "views": 24128,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -88,10 +88,10 @@
       "url": "https://x.com/Rustafied/status/2128561393993457668",
       "expanded_urls": [],
       "created_at": "2026-12-03T18:45:57.000Z",
-      "replies": 1,
+      "replies": 2,
       "reposts": 0,
       "likes": 6,
-      "views": 2195,
+      "views": 2202,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -109,7 +109,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 6,
-      "views": 2274,
+      "views": 2280,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -130,7 +130,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 3,
-      "views": 1651,
+      "views": 1657,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -151,7 +151,7 @@
       "replies": 0,
       "reposts": 2,
       "likes": 35,
-      "views": 7850,
+      "views": 7856,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -198,6 +198,24 @@
       ]
     },
     {
+      "id": "2132605536978018478",
+      "author_id": "779120759000137728",
+      "text": "RT @zonetvES: De verdad es necesario estar todo el rato desmereciendo a otros eventos y a compañeros? Es muy triste ver la situación.\n\nTodo…",
+      "url": "https://x.com/RustSpain_com/status/2132605536978018478",
+      "expanded_urls": [],
+      "created_at": "2026-12-14T22:35:56.000Z",
+      "replies": 0,
+      "reposts": 5,
+      "likes": 0,
+      "views": 21,
+      "monitored_by": [
+        {
+          "account_id": "779120759000137728",
+          "account_type": "server"
+        }
+      ]
+    },
+    {
       "id": "2131545091886227701",
       "author_id": "779120759000137728",
       "text": "RT @playrust: Thirteen years ago, Rust on PC was just a scrappy experiment. A bare-bones survival sandbox (with zombies!) where a rock, a t…",
@@ -225,7 +243,7 @@
       "replies": 0,
       "reposts": 1,
       "likes": 2,
-      "views": 486,
+      "views": 487,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -252,24 +270,6 @@
       ]
     },
     {
-      "id": "2129626343419830486",
-      "author_id": "779120759000137728",
-      "text": "RT @playrust: In case you missed it, the Skin Deep Update is now live! This month's update includes the new Tattooing feature, updated rain…",
-      "url": "https://x.com/RustSpain_com/status/2129626343419830486",
-      "expanded_urls": [],
-      "created_at": "2026-12-06T17:17:41.000Z",
-      "replies": 0,
-      "reposts": 10,
-      "likes": 0,
-      "views": 14,
-      "monitored_by": [
-        {
-          "account_id": "779120759000137728",
-          "account_type": "server"
-        }
-      ]
-    },
-    {
       "id": "2132490708497960992",
       "author_id": "1542707718",
       "text": "Rust Premium - the subscription that brings a drop of new exclusive items and more every month! 🔓☢️🔫\n\nLearn more about it here - Founder’s Doors are available for month one.\n\nSign up here: https://t.co/aIluk923tD https://t.co/sT8he91pT9",
@@ -279,10 +279,10 @@
         "https://twitter.com/playrust/status/2132490708497960992"
       ],
       "created_at": "2026-12-14T14:59:39.000Z",
-      "replies": 8,
-      "reposts": 3,
-      "likes": 38,
-      "views": 7409,
+      "replies": 16,
+      "reposts": 5,
+      "likes": 69,
+      "views": 14496,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -299,10 +299,10 @@
         "https://rust.facepunch.com/companion"
       ],
       "created_at": "2026-12-13T17:00:08.000Z",
-      "replies": 13,
+      "replies": 15,
       "reposts": 5,
-      "likes": 104,
-      "views": 15369,
+      "likes": 108,
+      "views": 17032,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -322,7 +322,7 @@
       "replies": 0,
       "reposts": 55,
       "likes": 0,
-      "views": 3188,
+      "views": 3237,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -341,8 +341,8 @@
       "created_at": "2026-12-11T18:00:49.000Z",
       "replies": 62,
       "reposts": 66,
-      "likes": 655,
-      "views": 57040,
+      "likes": 661,
+      "views": 58545,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -360,11 +360,85 @@
       "replies": 0,
       "reposts": 8,
       "likes": 0,
-      "views": 3143,
+      "views": 3181,
       "monitored_by": [
         {
           "account_id": "1542707718",
           "account_type": "official"
+        }
+      ]
+    },
+    {
+      "id": "2132686855543918680",
+      "author_id": "1262844103814983688",
+      "text": "OH SHIT",
+      "url": "https://x.com/deowasd/status/2132686855543918680",
+      "expanded_urls": [],
+      "created_at": "2026-12-15T03:59:04.000Z",
+      "replies": 0,
+      "reposts": 0,
+      "likes": 0,
+      "views": 139,
+      "monitored_by": [
+        {
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
+        }
+      ]
+    },
+    {
+      "id": "2132671800899228123",
+      "author_id": "1262844103814983688",
+      "text": "El wipe mas duro de mis 13k de horas lo vivi hoy, despues de casi 7 horas logre plantar en el spot que queria y tener horno y tier. Bajar los brazos jamas, mañana seguimos se viene cine en la petro",
+      "url": "https://x.com/deowasd/status/2132671800899228123",
+      "expanded_urls": [],
+      "created_at": "2026-12-15T02:59:15.000Z",
+      "replies": 3,
+      "reposts": 0,
+      "likes": 22,
+      "views": 1247,
+      "monitored_by": [
+        {
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
+        }
+      ]
+    },
+    {
+      "id": "2132566198613324040",
+      "author_id": "1262844103814983688",
+      "text": "Que les parecieron los Game awards? Vuelve BIOSHOCK",
+      "url": "https://x.com/deowasd/status/2132566198613324040",
+      "expanded_urls": [],
+      "created_at": "2026-12-14T19:59:37.000Z",
+      "replies": 1,
+      "reposts": 0,
+      "likes": 4,
+      "views": 542,
+      "monitored_by": [
+        {
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
+        }
+      ]
+    },
+    {
+      "id": "2132566010129768948",
+      "author_id": "1262844103814983688",
+      "text": "Wipe Mondays SOLO a puro RUST https://t.co/pcHbgAfBMs",
+      "url": "https://x.com/deowasd/status/2132566010129768948",
+      "expanded_urls": [
+        "https://kick.com/DEOWASD"
+      ],
+      "created_at": "2026-12-14T19:58:52.000Z",
+      "replies": 1,
+      "reposts": 0,
+      "likes": 3,
+      "views": 334,
+      "monitored_by": [
+        {
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
         }
       ]
     },
@@ -380,83 +454,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 5,
-      "views": 357,
-      "monitored_by": [
-        {
-          "account_id": "1262844103814983688",
-          "account_type": "streamer"
-        }
-      ]
-    },
-    {
-      "id": "2131940174640681284",
-      "author_id": "1262844103814983688",
-      "text": "Me propuse jugar Rust Solo, empece en uno de los servidores mas dificiles de US y estoy sorprendido con lo divertido y desafiante que es. La verdadera experiencia de Rust es jugar soloplayer definitivamente. Y que la cuenten como quieran",
-      "url": "https://x.com/deowasd/status/2131940174640681284",
-      "expanded_urls": [],
-      "created_at": "2026-12-13T02:32:01.000Z",
-      "replies": 14,
-      "reposts": 0,
-      "likes": 94,
-      "views": 7656,
-      "monitored_by": [
-        {
-          "account_id": "1262844103814983688",
-          "account_type": "streamer"
-        }
-      ]
-    },
-    {
-      "id": "2131532452376035548",
-      "author_id": "1262844103814983688",
-      "text": "Sali a abrir la puerta con las llaves de la casa de mi abuela en vez de la mia y no puedo entrar a mi casa. Stream prendido... CINE",
-      "url": "https://x.com/deowasd/status/2131532452376035548",
-      "expanded_urls": [],
-      "created_at": "2026-12-11T23:31:53.000Z",
-      "replies": 2,
-      "reposts": 0,
-      "likes": 31,
-      "views": 1640,
-      "monitored_by": [
-        {
-          "account_id": "1262844103814983688",
-          "account_type": "streamer"
-        }
-      ]
-    },
-    {
-      "id": "2131056460922523853",
-      "author_id": "1262844103814983688",
-      "text": "Por favor desinstalen Rob Run https://t.co/h5Z0JceWHH",
-      "url": "https://x.com/deowasd/status/2131056460922523853",
-      "expanded_urls": [
-        "https://twitter.com/deowasd/status/2131056460922523853"
-      ],
-      "created_at": "2026-12-10T16:00:28.000Z",
-      "replies": 28,
-      "reposts": 4,
-      "likes": 276,
-      "views": 61719,
-      "monitored_by": [
-        {
-          "account_id": "1262844103814983688",
-          "account_type": "streamer"
-        }
-      ]
-    },
-    {
-      "id": "2131027589414141952",
-      "author_id": "1262844103814983688",
-      "text": "Hoy Wipe SOLO, salvando el Rust con musica mates y el chat https://t.co/pcHbgAf3WU",
-      "url": "https://x.com/deowasd/status/2131027589414141952",
-      "expanded_urls": [
-        "https://kick.com/DEOWASD"
-      ],
-      "created_at": "2026-12-10T14:05:44.000Z",
-      "replies": 2,
-      "reposts": 0,
-      "likes": 6,
-      "views": 1177,
+      "views": 390,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -510,7 +508,7 @@
       "replies": 11,
       "reposts": 0,
       "likes": 34,
-      "views": 2944,
+      "views": 2992,
       "monitored_by": [
         {
           "account_id": "3085086228",
@@ -548,7 +546,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 0,
-      "views": 146,
+      "views": 149,
       "monitored_by": [
         {
           "account_id": "3085086228",
@@ -563,10 +561,10 @@
       "url": "https://x.com/Agustabell212/status/2131499536098947241",
       "expanded_urls": [],
       "created_at": "2026-12-11T21:21:05.000Z",
-      "replies": 66,
-      "reposts": 9,
+      "replies": 67,
+      "reposts": 8,
       "likes": 395,
-      "views": 76417,
+      "views": 77111,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -586,7 +584,7 @@
       "replies": 0,
       "reposts": 2,
       "likes": 27,
-      "views": 3003,
+      "views": 3125,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -626,7 +624,7 @@
       "replies": 0,
       "reposts": 4,
       "likes": 33,
-      "views": 3334,
+      "views": 3417,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -646,7 +644,7 @@
       "replies": 0,
       "reposts": 3,
       "likes": 29,
-      "views": 2910,
+      "views": 2963,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -666,7 +664,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 6,
-      "views": 379,
+      "views": 402,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -685,8 +683,8 @@
       "created_at": "2026-12-13T18:59:11.000Z",
       "replies": 0,
       "reposts": 1,
-      "likes": 11,
-      "views": 333,
+      "likes": 12,
+      "views": 354,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -706,7 +704,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 83,
-      "views": 1318,
+      "views": 1359,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -726,7 +724,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 54,
-      "views": 1057,
+      "views": 1061,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -746,7 +744,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 13,
-      "views": 395,
+      "views": 396,
       "monitored_by": [
         {
           "account_id": "792712514429673472",

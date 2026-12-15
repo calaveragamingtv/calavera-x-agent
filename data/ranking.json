@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-14T18:12:05.828918+00:00",
+  "analyzed_at": "2026-12-15T10:09:55.591227+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
@@ -61,12 +61,12 @@
       "reason": "Anuncia el wipe de servidores importantes de Rust en español (Vanilla Main, Solo Only y Modded x5), incluyendo un posible cierre definitivo del x5, lo cual es de gran interés para la comunidad hispanohablante."
     },
     {
-      "post_id": "2129626343419830486",
+      "post_id": "2132671800899228123",
       "score": 85,
-      "category": "official_news",
+      "category": "gameplay",
       "priority": "high",
-      "recommended_action": "ignore",
-      "reason": "Es un retweet del anuncio oficial de la Skin Deep Update. Aunque es relevante, al ser un RT del mismo contenido oficial, se prioriza el tuit original."
+      "recommended_action": "reply",
+      "reason": "Comparte una experiencia muy genuina y dura de un wipe de Rust con muchas horas jugadas, ideal para conectar con la comunidad y generar conversación sobre las dificultades del juego."
     },
     {
       "post_id": "2128561393993457668",
@@ -85,12 +85,12 @@
       "reason": "Retweet del post oficial del aniversario de Rust por una cuenta de la comunidad, excelente oportunidad para saludar por el aniversario desde la perspectiva de CalaveraGaming."
     },
     {
-      "post_id": "2131940174640681284",
+      "post_id": "2132566010129768948",
       "score": 75,
-      "category": "community",
+      "category": "gameplay",
       "priority": "high",
-      "recommended_action": "reply",
-      "reason": "Es un debate clásico sobre la experiencia de jugar Solo en Rust en servidores difíciles. Al ser CalaveraGaming un creador de contenido de Rust, ofrece una excelente oportunidad para debatir y compartir opiniones sobre el modo soloplayer frente a clanes."
+      "recommended_action": "repost",
+      "reason": "Anuncia directo/sesión de Wipe Mondays jugando exclusivamente a Rust, alineado perfectamente con el contenido del canal de CalaveraGaming."
     },
     {
       "post_id": "2128555154915881020",
@@ -107,14 +107,6 @@
       "priority": "medium",
       "recommended_action": "reply",
       "reason": "Anuncio de un nuevo servidor mensual sin wipes de RustSpain. Ofrece una excelente oportunidad para debatir sobre este formato de juego en la comunidad hispana."
-    },
-    {
-      "post_id": "2131027589414141952",
-      "score": 65,
-      "category": "creator",
-      "priority": "medium",
-      "recommended_action": "reply",
-      "reason": "Un creador comparte su directo de streaming jugando un wipe en modo Solo, lo que permite interactuar con colegas del ecosistema de Rust y generar comunidad."
     },
     {
       "post_id": "2131499536098947241",
@@ -155,6 +147,14 @@
       "priority": "medium",
       "recommended_action": "ignore",
       "reason": "Mención sobre Rust Mobile nominado a los Pocket Gamer Awards. Aunque es de Rust, la cuenta se enfoca exclusivamente en PC, por lo que la prioridad es menor."
+    },
+    {
+      "post_id": "2132605536978018478",
+      "score": 50,
+      "category": "discussion",
+      "priority": "medium",
+      "recommended_action": "ignore",
+      "reason": "Trata sobre polémicas de eventos y creadores en la comunidad hispana, pero al ser un RT con poco contexto directo del creador, no ofrece una oportunidad clara de aporte constructivo."
     },
     {
       "post_id": "2129633741131661475",
@@ -229,20 +229,20 @@
       "reason": "Retweet genérico sin contexto claro en el texto."
     },
     {
+      "post_id": "2132566198613324040",
+      "score": 25,
+      "category": "other",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "Habla de los Game Awards y BioShock. Aunque es gaming general, no tiene relación directa con Rust."
+    },
+    {
       "post_id": "2132186699203547460",
       "score": 25,
       "category": "community",
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Menciona a creadores conocidos (Spreen y Rubius), pero el contenido principal trata sobre un evento musical y no guarda relación directa con Rust."
-    },
-    {
-      "post_id": "2131532452376035548",
-      "score": 15,
-      "category": "other",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Anécdota personal de un streamer sobre las llaves de su casa y mención a que prenderá stream, pero sin relación con Rust."
     },
     {
       "post_id": "2106695712423788928",
@@ -261,20 +261,20 @@
       "reason": "Retweet genérico de Kick deseando felices fiestas, sin relación directa con el contenido de Rust."
     },
     {
+      "post_id": "2132686855543918680",
+      "score": 10,
+      "category": "other",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "Es una exclamación genérica sin contexto ni mención a Rust o contenido relevante."
+    },
+    {
       "post_id": "2132072294889717971",
       "score": 10,
       "category": "other",
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "La publicación no menciona Rust ni contiene información relevante para el juego, tratándose de un enlace genérico sin contexto específico."
-    },
-    {
-      "post_id": "2131056460922523853",
-      "score": 10,
-      "category": "other",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "No contiene información relevante sobre Rust ni sobre gaming que amerite la atención de la cuenta."
     },
     {
       "post_id": "2128292863343513852",

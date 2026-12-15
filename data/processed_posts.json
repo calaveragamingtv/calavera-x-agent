@@ -63,7 +63,7 @@
         }
       },
       "likes": 1239,
-      "views": 387511,
+      "views": 387715,
       "replies": 76,
       "reposts": 123
     },
@@ -134,7 +134,7 @@
         }
       },
       "likes": 118,
-      "views": 24102,
+      "views": 24128,
       "replies": 5,
       "reposts": 8
     },
@@ -8813,7 +8813,7 @@
         }
       },
       "likes": 0,
-      "views": 146,
+      "views": 149,
       "replies": 0,
       "reposts": 0
     },
@@ -8885,7 +8885,7 @@
         }
       },
       "likes": 3,
-      "views": 1651,
+      "views": 1657,
       "replies": 1,
       "reposts": 0
     },
@@ -8956,7 +8956,7 @@
         }
       },
       "likes": 35,
-      "views": 7850,
+      "views": 7856,
       "replies": 0,
       "reposts": 2
     },
@@ -9337,8 +9337,8 @@
         }
       },
       "likes": 6,
-      "views": 2195,
-      "replies": 1,
+      "views": 2202,
+      "replies": 2,
       "reposts": 0
     },
     "2128555154915881020": {
@@ -9401,7 +9401,7 @@
         }
       },
       "likes": 6,
-      "views": 2274,
+      "views": 2280,
       "replies": 0,
       "reposts": 0
     },
@@ -10765,7 +10765,7 @@
         }
       },
       "likes": 29,
-      "views": 2910,
+      "views": 2963,
       "replies": 0,
       "reposts": 3
     },
@@ -10902,7 +10902,7 @@
         }
       },
       "likes": 33,
-      "views": 3334,
+      "views": 3417,
       "replies": 0,
       "reposts": 4
     },
@@ -11297,7 +11297,7 @@
         }
       },
       "likes": 27,
-      "views": 3003,
+      "views": 3125,
       "replies": 0,
       "reposts": 2
     },
@@ -11428,7 +11428,7 @@
         }
       },
       "likes": 34,
-      "views": 2944,
+      "views": 2992,
       "replies": 11,
       "reposts": 0
     },
@@ -11946,7 +11946,7 @@
         }
       },
       "likes": 2,
-      "views": 486,
+      "views": 487,
       "replies": 0,
       "reposts": 1
     },
@@ -12211,7 +12211,7 @@
         }
       },
       "likes": 13,
-      "views": 395,
+      "views": 396,
       "replies": 0,
       "reposts": 0
     },
@@ -12338,7 +12338,7 @@
         }
       },
       "likes": 0,
-      "views": 3188,
+      "views": 3237,
       "replies": 0,
       "reposts": 55
     },
@@ -12407,8 +12407,8 @@
           }
         }
       },
-      "likes": 655,
-      "views": 57040,
+      "likes": 661,
+      "views": 58545,
       "replies": 62,
       "reposts": 66
     },
@@ -12468,7 +12468,7 @@
         }
       },
       "likes": 0,
-      "views": 3143,
+      "views": 3181,
       "replies": 0,
       "reposts": 8
     },
@@ -12601,9 +12601,9 @@
         }
       },
       "likes": 395,
-      "views": 76417,
-      "replies": 66,
-      "reposts": 9
+      "views": 77111,
+      "replies": 67,
+      "reposts": 8
     },
     "2131738691420995906": {
       "id": "2131738691420995906",
@@ -12667,7 +12667,7 @@
         }
       },
       "likes": 54,
-      "views": 1057,
+      "views": 1061,
       "replies": 0,
       "reposts": 0
     },
@@ -12802,7 +12802,7 @@
         }
       },
       "likes": 5,
-      "views": 357,
+      "views": 390,
       "replies": 0,
       "reposts": 0
     },
@@ -12871,9 +12871,9 @@
           }
         }
       },
-      "likes": 104,
-      "views": 15369,
-      "replies": 13,
+      "likes": 108,
+      "views": 17032,
+      "replies": 15,
       "reposts": 5
     },
     "2132196577301475452": {
@@ -12943,7 +12943,7 @@
         }
       },
       "likes": 6,
-      "views": 379,
+      "views": 402,
       "replies": 1,
       "reposts": 0
     },
@@ -13004,8 +13004,8 @@
           "payload": null
         }
       },
-      "likes": 11,
-      "views": 333,
+      "likes": 12,
+      "views": 354,
       "replies": 0,
       "reposts": 1
     },
@@ -13067,7 +13067,7 @@
         }
       },
       "likes": 83,
-      "views": 1318,
+      "views": 1359,
       "replies": 0,
       "reposts": 0
     },
@@ -13133,10 +13133,321 @@
           }
         }
       },
-      "likes": 38,
-      "views": 7409,
-      "replies": 8,
-      "reposts": 3
+      "likes": 69,
+      "views": 14496,
+      "replies": 16,
+      "reposts": 5
+    },
+    "2132605536978018478": {
+      "id": "2132605536978018478",
+      "author_id": "779120759000137728",
+      "text": "RT @zonetvES: De verdad es necesario estar todo el rato desmereciendo a otros eventos y a compañeros? Es muy triste ver la situación.\n\nTodo…",
+      "url": "https://x.com/RustSpain_com/status/2132605536978018478",
+      "created_at": "2026-12-14T22:35:56.000Z",
+      "expanded_urls": [],
+      "monitored_by": [
+        {
+          "account_id": "779120759000137728",
+          "account_type": "server"
+        }
+      ],
+      "first_seen_at": "2026-12-15T10:08:11.123810+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2132605536978018478",
+          "score": 50,
+          "category": "discussion",
+          "priority": "medium",
+          "recommended_action": "ignore",
+          "reason": "Trata sobre polémicas de eventos y creadores en la comunidad hispana, pero al ser un RT con poco contexto directo del creador, no ofrece una oportunidad clara de aporte constructivo."
+        },
+        "completed_at": "2026-12-15T10:09:55.521863+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 0,
+      "views": 21,
+      "replies": 0,
+      "reposts": 5
+    },
+    "2132686855543918680": {
+      "id": "2132686855543918680",
+      "author_id": "1262844103814983688",
+      "text": "OH SHIT",
+      "url": "https://x.com/deowasd/status/2132686855543918680",
+      "created_at": "2026-12-15T03:59:04.000Z",
+      "expanded_urls": [],
+      "monitored_by": [
+        {
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-15T10:08:11.123865+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2132686855543918680",
+          "score": 10,
+          "category": "other",
+          "priority": "low",
+          "recommended_action": "ignore",
+          "reason": "Es una exclamación genérica sin contexto ni mención a Rust o contenido relevante."
+        },
+        "completed_at": "2026-12-15T10:09:55.536541+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 0,
+      "views": 139,
+      "replies": 0,
+      "reposts": 0
+    },
+    "2132671800899228123": {
+      "id": "2132671800899228123",
+      "author_id": "1262844103814983688",
+      "text": "El wipe mas duro de mis 13k de horas lo vivi hoy, despues de casi 7 horas logre plantar en el spot que queria y tener horno y tier. Bajar los brazos jamas, mañana seguimos se viene cine en la petro",
+      "url": "https://x.com/deowasd/status/2132671800899228123",
+      "created_at": "2026-12-15T02:59:15.000Z",
+      "expanded_urls": [],
+      "monitored_by": [
+        {
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-15T10:08:11.123879+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2132671800899228123",
+          "score": 85,
+          "category": "gameplay",
+          "priority": "high",
+          "recommended_action": "reply",
+          "reason": "Comparte una experiencia muy genuina y dura de un wipe de Rust con muchas horas jugadas, ideal para conectar con la comunidad y generar conversación sobre las dificultades del juego."
+        },
+        "completed_at": "2026-12-15T10:09:55.550397+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "drafted",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": {
+            "post_id": "2132671800899228123",
+            "reply_text": "13k horas y todavía sufrimos igual los arranques jajaja. Mal ahí si costó tanto el spot, pero una vez que metés tier ya es otra cosa. Éxitos mañana en la petro, a ver si sale buen contenido.",
+            "generated_at": "2026-12-15T10:10:26.853250+00:00",
+            "stage": "drafted"
+          }
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 22,
+      "views": 1247,
+      "replies": 3,
+      "reposts": 0
+    },
+    "2132566198613324040": {
+      "id": "2132566198613324040",
+      "author_id": "1262844103814983688",
+      "text": "Que les parecieron los Game awards? Vuelve BIOSHOCK",
+      "url": "https://x.com/deowasd/status/2132566198613324040",
+      "created_at": "2026-12-14T19:59:37.000Z",
+      "expanded_urls": [],
+      "monitored_by": [
+        {
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-15T10:08:11.123885+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2132566198613324040",
+          "score": 25,
+          "category": "other",
+          "priority": "low",
+          "recommended_action": "ignore",
+          "reason": "Habla de los Game Awards y BioShock. Aunque es gaming general, no tiene relación directa con Rust."
+        },
+        "completed_at": "2026-12-15T10:09:55.563953+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 4,
+      "views": 542,
+      "replies": 1,
+      "reposts": 0
+    },
+    "2132566010129768948": {
+      "id": "2132566010129768948",
+      "author_id": "1262844103814983688",
+      "text": "Wipe Mondays SOLO a puro RUST https://t.co/pcHbgAfBMs",
+      "url": "https://x.com/deowasd/status/2132566010129768948",
+      "created_at": "2026-12-14T19:58:52.000Z",
+      "expanded_urls": [
+        "https://kick.com/DEOWASD"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-15T10:08:11.123891+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2132566010129768948",
+          "score": 75,
+          "category": "gameplay",
+          "priority": "high",
+          "recommended_action": "repost",
+          "reason": "Anuncia directo/sesión de Wipe Mondays jugando exclusivamente a Rust, alineado perfectamente con el contenido del canal de CalaveraGaming."
+        },
+        "completed_at": "2026-12-15T10:09:55.577621+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "drafted",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": {
+            "post_id": "2132566010129768948",
+            "generated_at": "2026-12-15T10:10:26.867366+00:00",
+            "stage": "drafted"
+          }
+        }
+      },
+      "likes": 3,
+      "views": 334,
+      "replies": 1,
+      "reposts": 0
     }
   }
 }
