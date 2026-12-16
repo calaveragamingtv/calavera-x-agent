@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15T18:14:46.443361+00:00",
-  "total": 208,
+  "updated_at": "2026-12-16T14:04:41.318339+00:00",
+  "total": 211,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1457,6 +1457,27 @@
       "score": 30,
       "category": "excluded_content",
       "reason": "La publicación promueve la discusión sobre conflictos y desmerecimientos entre eventos, generando polémica sin aportar un valor constructivo."
+    },
+    "2132946822578499922": {
+      "post_id": "2132946822578499922",
+      "should_like": true,
+      "score": 95,
+      "category": "kick",
+      "reason": "La publicación contiene un enlace válido a la plataforma Kick en sus URLs expandidas, aplicando la prioridad correspondiente."
+    },
+    "2132958351952675095": {
+      "post_id": "2132958351952675095",
+      "should_like": true,
+      "score": 80,
+      "category": "rust",
+      "reason": "La publicación propone una pregunta abierta constructiva dirigida a la comunidad de Rust para mejorar un servidor de entrenamiento, fomentando la interacción y el debate."
+    },
+    "2132945592909476205": {
+      "post_id": "2132945592909476205",
+      "should_like": true,
+      "score": 78,
+      "category": "gaming",
+      "reason": "Es un post oficial sobre momentos destacados de Twitch Rivals en Rust, aportando valor de entretenimiento y visibilidad a eventos de creadores."
     }
   }
 }

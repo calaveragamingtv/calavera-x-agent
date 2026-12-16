@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "updated_at": "2026-12-15T18:13:27.277891+00:00",
+  "updated_at": "2026-12-16T14:02:41.773298+00:00",
   "total": 39,
   "posts": [
     {
@@ -15,7 +15,7 @@
       "replies": 76,
       "reposts": 123,
       "likes": 1239,
-      "views": 387788,
+      "views": 387984,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -34,8 +34,8 @@
       "created_at": "2026-10-28T17:07:17.000Z",
       "replies": 5,
       "reposts": 8,
-      "likes": 118,
-      "views": 24130,
+      "likes": 119,
+      "views": 24137,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -91,7 +91,7 @@
       "replies": 2,
       "reposts": 0,
       "likes": 6,
-      "views": 2203,
+      "views": 2206,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -109,7 +109,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 6,
-      "views": 2282,
+      "views": 2285,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -130,7 +130,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 3,
-      "views": 1658,
+      "views": 1661,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -151,7 +151,7 @@
       "replies": 0,
       "reposts": 2,
       "likes": 35,
-      "views": 7857,
+      "views": 7859,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -189,7 +189,25 @@
       "replies": 2,
       "reposts": 2,
       "likes": 7,
-      "views": 806,
+      "views": 813,
+      "monitored_by": [
+        {
+          "account_id": "779120759000137728",
+          "account_type": "server"
+        }
+      ]
+    },
+    {
+      "id": "2132958351952675095",
+      "author_id": "779120759000137728",
+      "text": "¿Qué os faltaría por añadir o mejorar en un server de entrenamiento? 🤔",
+      "url": "https://x.com/RustSpain_com/status/2132958351952675095",
+      "expanded_urls": [],
+      "created_at": "2026-12-15T21:57:54.000Z",
+      "replies": 0,
+      "reposts": 0,
+      "likes": 3,
+      "views": 300,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -207,7 +225,7 @@
       "replies": 0,
       "reposts": 5,
       "likes": 0,
-      "views": 21,
+      "views": 22,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -223,7 +241,7 @@
       "expanded_urls": [],
       "created_at": "2026-12-12T00:22:06.000Z",
       "replies": 0,
-      "reposts": 66,
+      "reposts": 67,
       "likes": 0,
       "views": 18,
       "monitored_by": [
@@ -243,7 +261,7 @@
       "replies": 0,
       "reposts": 1,
       "likes": 2,
-      "views": 487,
+      "views": 493,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -252,20 +270,20 @@
       ]
     },
     {
-      "id": "2130743132124004858",
-      "author_id": "779120759000137728",
-      "text": "RT @sinmasburgos: 😗Hemos estado trabajando en mejorar los menús y funcionalidades de nuestro servidor de Rust Creativo. \n\nOs hemos escuchad…",
-      "url": "https://x.com/RustSpain_com/status/2130743132124004858",
+      "id": "2132945592909476205",
+      "author_id": "1542707718",
+      "text": "RT @TwitchRivals: 5 moments when @playrust Team Battle VII at Twitch Rivals was pure Rust chaos. 🔥 From the island to your mobile.\n\nFeaturi…",
+      "url": "https://x.com/playrust/status/2132945592909476205",
       "expanded_urls": [],
-      "created_at": "2026-12-09T19:15:24.000Z",
+      "created_at": "2026-12-15T21:07:12.000Z",
       "replies": 0,
-      "reposts": 9,
+      "reposts": 7,
       "likes": 0,
-      "views": 19,
+      "views": 2768,
       "monitored_by": [
         {
-          "account_id": "779120759000137728",
-          "account_type": "server"
+          "account_id": "1542707718",
+          "account_type": "official"
         }
       ]
     },
@@ -279,10 +297,10 @@
         "https://twitter.com/playrust/status/2132490708497960992"
       ],
       "created_at": "2026-12-14T14:59:39.000Z",
-      "replies": 17,
+      "replies": 18,
       "reposts": 5,
-      "likes": 74,
-      "views": 16054,
+      "likes": 80,
+      "views": 17780,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -302,7 +320,7 @@
       "replies": 15,
       "reposts": 5,
       "likes": 110,
-      "views": 17544,
+      "views": 18225,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -322,7 +340,7 @@
       "replies": 0,
       "reposts": 55,
       "likes": 0,
-      "views": 3248,
+      "views": 3274,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -340,27 +358,9 @@
       ],
       "created_at": "2026-12-11T18:00:49.000Z",
       "replies": 62,
-      "reposts": 66,
-      "likes": 663,
-      "views": 59097,
-      "monitored_by": [
-        {
-          "account_id": "1542707718",
-          "account_type": "official"
-        }
-      ]
-    },
-    {
-      "id": "2131390843655197096",
-      "author_id": "1542707718",
-      "text": "RT @play_rustmobile: 🏆 Rust Mobile has been nominated for Most Anticipated Game at the 2027 Pocket Gamer Awards!\n\n🎁 To celebrate this nomin…",
-      "url": "https://x.com/playrust/status/2131390843655197096",
-      "expanded_urls": [],
-      "created_at": "2026-12-11T14:09:11.000Z",
-      "replies": 0,
-      "reposts": 8,
-      "likes": 0,
-      "views": 3190,
+      "reposts": 67,
+      "likes": 665,
+      "views": 60020,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -377,8 +377,8 @@
       "created_at": "2026-12-15T15:14:40.000Z",
       "replies": 1,
       "reposts": 0,
-      "likes": 24,
-      "views": 552,
+      "likes": 49,
+      "views": 1145,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -397,8 +397,8 @@
       "created_at": "2026-12-15T13:26:58.000Z",
       "replies": 3,
       "reposts": 0,
-      "likes": 12,
-      "views": 648,
+      "likes": 17,
+      "views": 916,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -413,10 +413,10 @@
       "url": "https://x.com/deowasd/status/2132819554514371045",
       "expanded_urls": [],
       "created_at": "2026-12-15T12:46:22.000Z",
-      "replies": 4,
+      "replies": 5,
       "reposts": 0,
-      "likes": 4,
-      "views": 482,
+      "likes": 8,
+      "views": 617,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -433,8 +433,8 @@
       "created_at": "2026-12-15T03:59:04.000Z",
       "replies": 0,
       "reposts": 0,
-      "likes": 2,
-      "views": 238,
+      "likes": 3,
+      "views": 290,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -449,10 +449,10 @@
       "url": "https://x.com/deowasd/status/2132671800899228123",
       "expanded_urls": [],
       "created_at": "2026-12-15T02:59:15.000Z",
-      "replies": 3,
+      "replies": 4,
       "reposts": 0,
-      "likes": 33,
-      "views": 1982,
+      "likes": 41,
+      "views": 2346,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -467,10 +467,10 @@
       "url": "https://x.com/Karinios0/status/2132806118451696029",
       "expanded_urls": [],
       "created_at": "2026-12-15T11:52:58.000Z",
-      "replies": 1,
+      "replies": 2,
       "reposts": 0,
-      "likes": 6,
-      "views": 353,
+      "likes": 7,
+      "views": 571,
       "monitored_by": [
         {
           "account_id": "3085086228",
@@ -524,7 +524,7 @@
       "replies": 11,
       "reposts": 0,
       "likes": 34,
-      "views": 3033,
+      "views": 3058,
       "monitored_by": [
         {
           "account_id": "3085086228",
@@ -551,16 +551,36 @@
       ]
     },
     {
+      "id": "2132946822578499922",
+      "author_id": "736974333424369664",
+      "text": "ESTAMOS ON 🔴\n\nPues un poco de vicio de chill con la tropa mientras charlamos ...\n\nhttps://t.co/6f3pAsop73",
+      "url": "https://x.com/Agustabell212/status/2132946822578499922",
+      "expanded_urls": [
+        "https://kick.com/agustabell212"
+      ],
+      "created_at": "2026-12-15T21:12:05.000Z",
+      "replies": 0,
+      "reposts": 0,
+      "likes": 29,
+      "views": 2216,
+      "monitored_by": [
+        {
+          "account_id": "736974333424369664",
+          "account_type": "streamer"
+        }
+      ]
+    },
+    {
       "id": "2131499536098947241",
       "author_id": "736974333424369664",
       "text": "Prometo que hace mucho tiempo que no entro a twitch o kick a la categoria de Rust.\nHoy Viernes he dicho voy a mirar como está la cosa con el tema de Rust.\nLlamadme lo que queráis pero es muy loco a mi parecer los viwers que se mueven en un momento con estas condiciones, Viernes, Rivals, Hora etc ...\nYo al principio me reía un poco de los comentarios respecto al estado de Rust pero creo que algo está ocurriendo ...",
       "url": "https://x.com/Agustabell212/status/2131499536098947241",
       "expanded_urls": [],
       "created_at": "2026-12-11T21:21:05.000Z",
-      "replies": 67,
+      "replies": 68,
       "reposts": 8,
       "likes": 396,
-      "views": 77354,
+      "views": 77730,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -580,7 +600,7 @@
       "replies": 0,
       "reposts": 2,
       "likes": 27,
-      "views": 3167,
+      "views": 3213,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -620,27 +640,7 @@
       "replies": 0,
       "reposts": 4,
       "likes": 33,
-      "views": 3448,
-      "monitored_by": [
-        {
-          "account_id": "736974333424369664",
-          "account_type": "streamer"
-        }
-      ]
-    },
-    {
-      "id": "2129633741131661475",
-      "author_id": "736974333424369664",
-      "text": "ESTAMOS ON 🔴\n\nPues Domingo de vicio, a por los vecinos ....\n\nhttps://t.co/6f3pAsop73",
-      "url": "https://x.com/Agustabell212/status/2129633741131661475",
-      "expanded_urls": [
-        "https://kick.com/agustabell212"
-      ],
-      "created_at": "2026-12-06T17:47:05.000Z",
-      "replies": 0,
-      "reposts": 3,
-      "likes": 29,
-      "views": 2981,
+      "views": 3478,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -655,10 +655,10 @@
       "url": "https://x.com/nazegamingtv/status/2132825479312793622",
       "expanded_urls": [],
       "created_at": "2026-12-15T13:09:54.000Z",
-      "replies": 4,
-      "reposts": 0,
-      "likes": 24,
-      "views": 1043,
+      "replies": 5,
+      "reposts": 1,
+      "likes": 35,
+      "views": 1517,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -678,7 +678,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 6,
-      "views": 419,
+      "views": 424,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -698,7 +698,7 @@
       "replies": 0,
       "reposts": 1,
       "likes": 13,
-      "views": 366,
+      "views": 375,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -718,7 +718,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 83,
-      "views": 1378,
+      "views": 1388,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -738,7 +738,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 54,
-      "views": 1069,
+      "views": 1073,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
