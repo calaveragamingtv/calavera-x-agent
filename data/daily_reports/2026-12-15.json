@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-15",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "totals": {
+    "like": 3,
+    "reply": 3,
+    "repost": 0,
+    "analyzed": 10,
+    "failed": 0,
+    "drafted": 1,
+    "interactions": 6
+  },
+  "actions": {
+    "like": [
+      {
+        "post_id": "2132490708497960992",
+        "author": "playrust",
+        "text": "Rust Premium - the subscription that brings a drop of new exclusive items and more every month! 🔓☢️🔫\n\nLearn more about it here - Founder’s Doors are available for month one.\n\nSign up here: https://t.co/aIluk923tD https://t.co/sT8he91pT9",
+        "post_url": "https://x.com/playrust/status/2132490708497960992",
+        "action_url": "https://x.com/playrust/status/2132490708497960992",
+        "completed_at": "15:14:51",
+        "reply_text": null
+      },
+      {
+        "post_id": "2132829772698804374",
+        "author": "deowasd",
+        "text": "En vivo. RUST. Sin salseo. Sin lloros. Simplemente GAMING. https://t.co/6Cy8BrGj1y",
+        "post_url": "https://x.com/deowasd/status/2132829772698804374",
+        "action_url": "https://x.com/deowasd/status/2132829772698804374",
+        "completed_at": "15:14:49",
+        "reply_text": null
+      },
+      {
+        "post_id": "2132825479312793622",
+        "author": "nazegamingtv",
+        "text": "viaje mas de 24 horas hasta buenos aires pero creanme que valió cada segundo, vivi el show de spreen y rubius, tuve la suerte de conocer a estos chads, y que me firmen la waifu, fue un fin de semana bastante irrealista para mi, pasar de estar sentado en la pc a vivir todo esto me deja pensando mucho, también muy motivado y quiero dejar acá mis metas para cumplir este 2027 así vuelvo a fin de año<3\n1 - LLEGAR A 1 MILLON DE SUSCRIPTORES\n2 - HACER SERIE DE RUST PARA CREADORES (FEBRERO)\n3 - DROP DE REMERAS X NAZE\n4 - MAS CONTENT EN TIKTOK\n5 - VOLVER A MI PRIME DE MINECRAFT\n6 - CONOCER A SPREEN\n7 - LOGRAR PAGARLE UN VIAJE A MI MAMA Y PAPA",
+        "post_url": "https://x.com/nazegamingtv/status/2132825479312793622",
+        "action_url": "https://x.com/nazegamingtv/status/2132825479312793622",
+        "completed_at": "15:14:50",
+        "reply_text": null
+      }
+    ],
+    "reply": [
+      {
+        "post_id": "2132671800899228123",
+        "author": "deowasd",
+        "text": "El wipe mas duro de mis 13k de horas lo vivi hoy, despues de casi 7 horas logre plantar en el spot que queria y tener horno y tier. Bajar los brazos jamas, mañana seguimos se viene cine en la petro",
+        "post_url": "https://x.com/deowasd/status/2132671800899228123",
+        "action_url": "https://x.com/i/status/2132902201857335443",
+        "completed_at": "15:14:47",
+        "reply_text": "13k horas y todavía sufrimos igual los arranques jajaja. Mal ahí si costó tanto el spot, pero una vez que metés tier ya es otra cosa. Éxitos mañana en la petro, a ver si sale buen contenido."
+      },
+      {
+        "post_id": "2132806118451696029",
+        "author": "Karinios0",
+        "text": "Caso de estudio psicologico grave, los que chitean en cualquier cosa y se creen BUENOS",
+        "post_url": "https://x.com/Karinios0/status/2132806118451696029",
+        "action_url": "https://x.com/i/status/2132902207410553160",
+        "completed_at": "15:14:48",
+        "reply_text": "Mal, lo peor es cuando te tiran 'ez' después de vaciarte el cargador con no-recoil de 150 metros. Tienen la realidad totalmente alterada."
+      },
+      {
+        "post_id": "2132825479312793622",
+        "author": "nazegamingtv",
+        "text": "viaje mas de 24 horas hasta buenos aires pero creanme que valió cada segundo, vivi el show de spreen y rubius, tuve la suerte de conocer a estos chads, y que me firmen la waifu, fue un fin de semana bastante irrealista para mi, pasar de estar sentado en la pc a vivir todo esto me deja pensando mucho, también muy motivado y quiero dejar acá mis metas para cumplir este 2027 así vuelvo a fin de año<3\n1 - LLEGAR A 1 MILLON DE SUSCRIPTORES\n2 - HACER SERIE DE RUST PARA CREADORES (FEBRERO)\n3 - DROP DE REMERAS X NAZE\n4 - MAS CONTENT EN TIKTOK\n5 - VOLVER A MI PRIME DE MINECRAFT\n6 - CONOCER A SPREEN\n7 - LOGRAR PAGARLE UN VIAJE A MI MAMA Y PAPA",
+        "post_url": "https://x.com/nazegamingtv/status/2132825479312793622",
+        "action_url": "https://x.com/i/status/2132902204520669280",
+        "completed_at": "15:14:47",
+        "reply_text": "Tremendas metas, che. Arrancar febrero con serie de Rust para creadores suena manija total, éxito con eso y con el resto de los objetivos!"
+      }
+    ],
+    "repost": []
+  }
+}
