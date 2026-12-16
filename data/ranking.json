@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-16T14:04:36.403770+00:00",
+  "analyzed_at": "2026-12-16T18:06:54.788846+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
@@ -59,14 +59,6 @@
       "priority": "high",
       "recommended_action": "repost",
       "reason": "Anuncia el wipe de servidores importantes de Rust en español (Vanilla Main, Solo Only y Modded x5), incluyendo un posible cierre definitivo del x5, lo cual es de gran interés para la comunidad hispanohablante."
-    },
-    {
-      "post_id": "2132671800899228123",
-      "score": 85,
-      "category": "gameplay",
-      "priority": "high",
-      "recommended_action": "reply",
-      "reason": "Comparte una experiencia muy genuina y dura de un wipe de Rust con muchas horas jugadas, ideal para conectar con la comunidad y generar conversación sobre las dificultades del juego."
     },
     {
       "post_id": "2128561393993457668",
@@ -171,6 +163,14 @@
       "priority": "medium",
       "recommended_action": "ignore",
       "reason": "Es un tuit promocional de directo de otro creador jugando Rust, sin aportar una novedad crítica o disparador de debate profundo."
+    },
+    {
+      "post_id": "2133203297460687039",
+      "score": 45,
+      "category": "community",
+      "priority": "medium",
+      "recommended_action": "reply",
+      "reason": "Es un post de un usuario disfrutando de Rust con una imagen, ideal para que CalaveraGaming responda compartiendo también su experiencia o generando comunidad."
     },
     {
       "post_id": "2132806118451696029",

@@ -63,7 +63,7 @@
         }
       },
       "likes": 1239,
-      "views": 387984,
+      "views": 388038,
       "replies": 76,
       "reposts": 123
     },
@@ -134,7 +134,7 @@
         }
       },
       "likes": 119,
-      "views": 24137,
+      "views": 24139,
       "replies": 5,
       "reposts": 8
     },
@@ -8885,7 +8885,7 @@
         }
       },
       "likes": 3,
-      "views": 1661,
+      "views": 1663,
       "replies": 1,
       "reposts": 0
     },
@@ -8956,7 +8956,7 @@
         }
       },
       "likes": 35,
-      "views": 7859,
+      "views": 7861,
       "replies": 0,
       "reposts": 2
     },
@@ -9337,7 +9337,7 @@
         }
       },
       "likes": 6,
-      "views": 2206,
+      "views": 2209,
       "replies": 2,
       "reposts": 0
     },
@@ -9401,7 +9401,7 @@
         }
       },
       "likes": 6,
-      "views": 2285,
+      "views": 2287,
       "replies": 0,
       "reposts": 0
     },
@@ -9466,7 +9466,7 @@
         }
       },
       "likes": 7,
-      "views": 813,
+      "views": 814,
       "replies": 2,
       "reposts": 2
     },
@@ -10902,7 +10902,7 @@
         }
       },
       "likes": 33,
-      "views": 3478,
+      "views": 3483,
       "replies": 0,
       "reposts": 4
     },
@@ -11297,7 +11297,7 @@
         }
       },
       "likes": 27,
-      "views": 3213,
+      "views": 3224,
       "replies": 0,
       "reposts": 2
     },
@@ -11946,7 +11946,7 @@
         }
       },
       "likes": 2,
-      "views": 493,
+      "views": 494,
       "replies": 0,
       "reposts": 1
     },
@@ -12338,7 +12338,7 @@
         }
       },
       "likes": 0,
-      "views": 3274,
+      "views": 3277,
       "replies": 0,
       "reposts": 55
     },
@@ -12408,7 +12408,7 @@
         }
       },
       "likes": 665,
-      "views": 60020,
+      "views": 60175,
       "replies": 62,
       "reposts": 67
     },
@@ -12601,7 +12601,7 @@
         }
       },
       "likes": 396,
-      "views": 77730,
+      "views": 77792,
       "replies": 68,
       "reposts": 8
     },
@@ -12872,7 +12872,7 @@
         }
       },
       "likes": 110,
-      "views": 18225,
+      "views": 18350,
       "replies": 15,
       "reposts": 5
     },
@@ -13070,8 +13070,8 @@
           "payload": null
         }
       },
-      "likes": 83,
-      "views": 1388,
+      "likes": 84,
+      "views": 1393,
       "replies": 0,
       "reposts": 0
     },
@@ -13141,9 +13141,9 @@
           }
         }
       },
-      "likes": 80,
-      "views": 17780,
-      "replies": 18,
+      "likes": 81,
+      "views": 17986,
+      "replies": 20,
       "reposts": 5
     },
     "2132605536978018478": {
@@ -13261,8 +13261,8 @@
           "payload": null
         }
       },
-      "likes": 3,
-      "views": 290,
+      "likes": 4,
+      "views": 292,
       "replies": 0,
       "reposts": 0
     },
@@ -13516,8 +13516,8 @@
           "payload": null
         }
       },
-      "likes": 49,
-      "views": 1145,
+      "likes": 50,
+      "views": 1202,
       "replies": 1,
       "reposts": 0
     },
@@ -13583,7 +13583,7 @@
         }
       },
       "likes": 17,
-      "views": 916,
+      "views": 948,
       "replies": 3,
       "reposts": 0
     },
@@ -13648,8 +13648,8 @@
         }
       },
       "likes": 8,
-      "views": 617,
-      "replies": 5,
+      "views": 624,
+      "replies": 6,
       "reposts": 0
     },
     "2132806118451696029": {
@@ -13713,7 +13713,7 @@
         }
       },
       "likes": 7,
-      "views": 571,
+      "views": 587,
       "replies": 2,
       "reposts": 0
     },
@@ -13782,7 +13782,7 @@
         }
       },
       "likes": 35,
-      "views": 1517,
+      "views": 1568,
       "replies": 5,
       "reposts": 1
     },
@@ -13847,8 +13847,8 @@
         }
       },
       "likes": 3,
-      "views": 300,
-      "replies": 0,
+      "views": 554,
+      "replies": 3,
       "reposts": 0
     },
     "2132945592909476205": {
@@ -13911,9 +13911,9 @@
         }
       },
       "likes": 0,
-      "views": 2768,
+      "views": 2871,
       "replies": 0,
-      "reposts": 7
+      "reposts": 8
     },
     "2132946822578499922": {
       "id": "2132946822578499922",
@@ -13976,9 +13976,71 @@
           "payload": null
         }
       },
-      "likes": 29,
-      "views": 2216,
+      "likes": 31,
+      "views": 2352,
       "replies": 0,
+      "reposts": 0
+    },
+    "2133203297460687039": {
+      "id": "2133203297460687039",
+      "author_id": "1262844103814983688",
+      "text": "Otro año disfrutando @playrust https://t.co/EKiGdW3zyC",
+      "url": "https://x.com/deowasd/status/2133203297460687039",
+      "created_at": "2026-12-16T14:11:13.000Z",
+      "expanded_urls": [
+        "https://twitter.com/deowasd/status/2133203297460687039"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-16T18:06:53.813619+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2133203297460687039",
+          "score": 45,
+          "category": "community",
+          "priority": "medium",
+          "recommended_action": "reply",
+          "reason": "Es un post de un usuario disfrutando de Rust con una imagen, ideal para que CalaveraGaming responda compartiendo también su experiencia o generando comunidad."
+        },
+        "completed_at": "2026-12-16T18:06:54.756869+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 15,
+      "views": 608,
+      "replies": 2,
       "reposts": 0
     }
   }

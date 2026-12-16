@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "calls": 3,
+  "calls": 4,
   "runs": [
     {
       "run_id": "49814279609",
@@ -9,6 +9,14 @@
       "call_date": "2026-12-16",
       "started_at": "2026-12-16T11:02:40.961987-03:00",
       "completed_at": "2026-12-16T11:04:48.001886-03:00"
+    },
+    {
+      "run_id": "49866405458",
+      "status": "completed",
+      "reserved_at": "2026-12-16T15:06:17.188354-03:00",
+      "call_date": "2026-12-16",
+      "started_at": "2026-12-16T15:06:52.970607-03:00",
+      "completed_at": "2026-12-16T15:06:55.829121-03:00"
     }
   ],
   "call_log": [
@@ -32,6 +40,13 @@
       "status": "selected",
       "reason": "mandatory_execution",
       "timestamp": "2026-12-16T11:01:28.150961-03:00"
+    },
+    {
+      "run_id": "49866405458",
+      "call": 4,
+      "status": "selected",
+      "reason": "mandatory_execution",
+      "timestamp": "2026-12-16T15:01:24.183169-03:00"
     }
   ]
 }

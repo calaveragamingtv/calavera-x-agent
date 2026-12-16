@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T14:04:41.318339+00:00",
-  "total": 211,
+  "updated_at": "2026-12-16T18:06:55.632401+00:00",
+  "total": 212,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1478,6 +1478,13 @@
       "score": 78,
       "category": "gaming",
       "reason": "Es un post oficial sobre momentos destacados de Twitch Rivals en Rust, aportando valor de entretenimiento y visibilidad a eventos de creadores."
+    },
+    "2133203297460687039": {
+      "post_id": "2133203297460687039",
+      "should_like": true,
+      "score": 80,
+      "category": "rust",
+      "reason": "La publicación refleja una experiencia positiva y genuina disfrutando de Rust, conectando bien con la comunidad de jugadores y generando una oportunidad de interacción afín."
     }
   }
 }

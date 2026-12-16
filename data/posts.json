@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "updated_at": "2026-12-16T14:02:41.773298+00:00",
+  "updated_at": "2026-12-16T18:06:53.806856+00:00",
   "total": 39,
   "posts": [
     {
@@ -15,7 +15,7 @@
       "replies": 76,
       "reposts": 123,
       "likes": 1239,
-      "views": 387984,
+      "views": 388038,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -35,7 +35,7 @@
       "replies": 5,
       "reposts": 8,
       "likes": 119,
-      "views": 24137,
+      "views": 24139,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -91,7 +91,7 @@
       "replies": 2,
       "reposts": 0,
       "likes": 6,
-      "views": 2206,
+      "views": 2209,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -109,7 +109,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 6,
-      "views": 2285,
+      "views": 2287,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -130,7 +130,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 3,
-      "views": 1661,
+      "views": 1663,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -151,7 +151,7 @@
       "replies": 0,
       "reposts": 2,
       "likes": 35,
-      "views": 7859,
+      "views": 7861,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -189,7 +189,7 @@
       "replies": 2,
       "reposts": 2,
       "likes": 7,
-      "views": 813,
+      "views": 814,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -204,10 +204,10 @@
       "url": "https://x.com/RustSpain_com/status/2132958351952675095",
       "expanded_urls": [],
       "created_at": "2026-12-15T21:57:54.000Z",
-      "replies": 0,
+      "replies": 3,
       "reposts": 0,
       "likes": 3,
-      "views": 300,
+      "views": 554,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -261,7 +261,7 @@
       "replies": 0,
       "reposts": 1,
       "likes": 2,
-      "views": 493,
+      "views": 494,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -277,9 +277,9 @@
       "expanded_urls": [],
       "created_at": "2026-12-15T21:07:12.000Z",
       "replies": 0,
-      "reposts": 7,
+      "reposts": 8,
       "likes": 0,
-      "views": 2768,
+      "views": 2871,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -297,10 +297,10 @@
         "https://twitter.com/playrust/status/2132490708497960992"
       ],
       "created_at": "2026-12-14T14:59:39.000Z",
-      "replies": 18,
+      "replies": 20,
       "reposts": 5,
-      "likes": 80,
-      "views": 17780,
+      "likes": 81,
+      "views": 17986,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -320,7 +320,7 @@
       "replies": 15,
       "reposts": 5,
       "likes": 110,
-      "views": 18225,
+      "views": 18350,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -340,7 +340,7 @@
       "replies": 0,
       "reposts": 55,
       "likes": 0,
-      "views": 3274,
+      "views": 3277,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -360,11 +360,31 @@
       "replies": 62,
       "reposts": 67,
       "likes": 665,
-      "views": 60020,
+      "views": 60175,
       "monitored_by": [
         {
           "account_id": "1542707718",
           "account_type": "official"
+        }
+      ]
+    },
+    {
+      "id": "2133203297460687039",
+      "author_id": "1262844103814983688",
+      "text": "Otro año disfrutando @playrust https://t.co/EKiGdW3zyC",
+      "url": "https://x.com/deowasd/status/2133203297460687039",
+      "expanded_urls": [
+        "https://twitter.com/deowasd/status/2133203297460687039"
+      ],
+      "created_at": "2026-12-16T14:11:13.000Z",
+      "replies": 2,
+      "reposts": 0,
+      "likes": 15,
+      "views": 608,
+      "monitored_by": [
+        {
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
         }
       ]
     },
@@ -377,8 +397,8 @@
       "created_at": "2026-12-15T15:14:40.000Z",
       "replies": 1,
       "reposts": 0,
-      "likes": 49,
-      "views": 1145,
+      "likes": 50,
+      "views": 1202,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -398,7 +418,7 @@
       "replies": 3,
       "reposts": 0,
       "likes": 17,
-      "views": 916,
+      "views": 948,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -413,10 +433,10 @@
       "url": "https://x.com/deowasd/status/2132819554514371045",
       "expanded_urls": [],
       "created_at": "2026-12-15T12:46:22.000Z",
-      "replies": 5,
+      "replies": 6,
       "reposts": 0,
       "likes": 8,
-      "views": 617,
+      "views": 624,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -433,26 +453,8 @@
       "created_at": "2026-12-15T03:59:04.000Z",
       "replies": 0,
       "reposts": 0,
-      "likes": 3,
-      "views": 290,
-      "monitored_by": [
-        {
-          "account_id": "1262844103814983688",
-          "account_type": "streamer"
-        }
-      ]
-    },
-    {
-      "id": "2132671800899228123",
-      "author_id": "1262844103814983688",
-      "text": "El wipe mas duro de mis 13k de horas lo vivi hoy, despues de casi 7 horas logre plantar en el spot que queria y tener horno y tier. Bajar los brazos jamas, mañana seguimos se viene cine en la petro",
-      "url": "https://x.com/deowasd/status/2132671800899228123",
-      "expanded_urls": [],
-      "created_at": "2026-12-15T02:59:15.000Z",
-      "replies": 4,
-      "reposts": 0,
-      "likes": 41,
-      "views": 2346,
+      "likes": 4,
+      "views": 292,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -470,7 +472,7 @@
       "replies": 2,
       "reposts": 0,
       "likes": 7,
-      "views": 571,
+      "views": 587,
       "monitored_by": [
         {
           "account_id": "3085086228",
@@ -561,8 +563,8 @@
       "created_at": "2026-12-15T21:12:05.000Z",
       "replies": 0,
       "reposts": 0,
-      "likes": 29,
-      "views": 2216,
+      "likes": 31,
+      "views": 2352,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -580,7 +582,7 @@
       "replies": 68,
       "reposts": 8,
       "likes": 396,
-      "views": 77730,
+      "views": 77792,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -600,7 +602,7 @@
       "replies": 0,
       "reposts": 2,
       "likes": 27,
-      "views": 3213,
+      "views": 3224,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -640,7 +642,7 @@
       "replies": 0,
       "reposts": 4,
       "likes": 33,
-      "views": 3478,
+      "views": 3483,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -658,7 +660,7 @@
       "replies": 5,
       "reposts": 1,
       "likes": 35,
-      "views": 1517,
+      "views": 1568,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -717,8 +719,8 @@
       "created_at": "2026-12-13T18:51:37.000Z",
       "replies": 0,
       "reposts": 0,
-      "likes": 83,
-      "views": 1388,
+      "likes": 84,
+      "views": 1393,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
