@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T10:04:06.498931+00:00",
-  "total": 214,
+  "updated_at": "2026-12-17T18:02:31.254150+00:00",
+  "total": 215,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1499,6 +1499,13 @@
       "score": 90,
       "category": "rust",
       "reason": "La publicación incluye menciones a Kick y al evento NaviRust con premios, representando una excelente oportunidad de relación con la comunidad de creadores."
+    },
+    "2133563836531654686": {
+      "post_id": "2133563836531654686",
+      "should_like": true,
+      "score": 95,
+      "category": "kick",
+      "reason": "La publicación incluye un enlace válido a la plataforma Kick, cumpliendo con la prioridad de enlaces y ofreciendo una oportunidad directa de interacción con un creador de contenido de Rust."
     }
   }
 }

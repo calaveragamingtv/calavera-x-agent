@@ -5,13 +5,13 @@
     "text": "We're proud to share what we've built for Rust Isles, the upcoming event by Abe 🏝️\n\nOne of our most ambitious projects yet. We can't wait for you to experience it. https://t.co/7PzSjcmy9h",
     "url": "https://x.com/RustoriaServers/status/2102836402421387646",
     "expanded_urls": [
-      "https://twitter.com/RustoriaServers/status/2102836402421387646"
+      "https://twitter.com/RustoriaServers/status/2102836402421387646/video/1"
     ],
     "created_at": "2026-09-23T19:04:01.000Z",
     "replies": 76,
     "reposts": 123,
     "likes": 1238,
-    "views": 388470,
+    "views": 388620,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -25,13 +25,13 @@
     "text": "New Weapon coming to Rust: UZI 🔫\n\nSMG, fires pistol ammo and has a unique new feature: Changing fire-mode folds / unfolds the stock allowing you to ADS.\n\nWhat do you think? 👇 https://t.co/m2q5PrfGSU",
     "url": "https://x.com/RustoriaServers/status/2115490600191688909",
     "expanded_urls": [
-      "https://twitter.com/RustoriaServers/status/2115490600191688909/video/1"
+      "https://twitter.com/RustoriaServers/status/2115490600191688909"
     ],
     "created_at": "2026-10-28T17:07:17.000Z",
     "replies": 5,
     "reposts": 8,
     "likes": 119,
-    "views": 24146,
+    "views": 24150,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -87,7 +87,7 @@
     "replies": 2,
     "reposts": 0,
     "likes": 6,
-    "views": 2213,
+    "views": 2223,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -105,7 +105,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 6,
-    "views": 2290,
+    "views": 2298,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -126,7 +126,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 3,
-    "views": 1666,
+    "views": 1673,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -147,7 +147,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 35,
-    "views": 7864,
+    "views": 7867,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -185,7 +185,7 @@
     "replies": 2,
     "reposts": 2,
     "likes": 7,
-    "views": 820,
+    "views": 823,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -202,8 +202,8 @@
     "created_at": "2026-12-15T21:57:54.000Z",
     "replies": 3,
     "reposts": 0,
-    "likes": 3,
-    "views": 788,
+    "likes": 4,
+    "views": 817,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -237,7 +237,7 @@
     "expanded_urls": [],
     "created_at": "2026-12-12T00:22:06.000Z",
     "replies": 0,
-    "reposts": 67,
+    "reposts": 68,
     "likes": 0,
     "views": 18,
     "monitored_by": [
@@ -257,7 +257,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 2,
-    "views": 499,
+    "views": 501,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -275,7 +275,7 @@
     "replies": 0,
     "reposts": 8,
     "likes": 0,
-    "views": 3054,
+    "views": 3111,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -293,10 +293,10 @@
       "https://twitter.com/playrust/status/2132490708497960992"
     ],
     "created_at": "2026-12-14T14:59:39.000Z",
-    "replies": 20,
+    "replies": 21,
     "reposts": 5,
     "likes": 83,
-    "views": 18521,
+    "views": 18786,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -316,7 +316,7 @@
     "replies": 15,
     "reposts": 5,
     "likes": 111,
-    "views": 18695,
+    "views": 18883,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -336,7 +336,7 @@
     "replies": 0,
     "reposts": 55,
     "likes": 0,
-    "views": 3299,
+    "views": 3306,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -354,13 +354,33 @@
     ],
     "created_at": "2026-12-11T18:00:49.000Z",
     "replies": 62,
-    "reposts": 67,
+    "reposts": 68,
     "likes": 667,
-    "views": 60695,
+    "views": 60973,
     "monitored_by": [
       {
         "account_id": "1542707718",
         "account_type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2133563836531654686",
+    "author_id": "1262844103814983688",
+    "text": "NaviRust dia 1 | 🎁 DROPS 🎁| https://t.co/WPSF3MicYj",
+    "url": "https://x.com/deowasd/status/2133563836531654686",
+    "expanded_urls": [
+      "https://kick.com/deowasd"
+    ],
+    "created_at": "2026-12-17T14:03:52.000Z",
+    "replies": 2,
+    "reposts": 0,
+    "likes": 9,
+    "views": 311,
+    "monitored_by": [
+      {
+        "account_id": "1262844103814983688",
+        "account_type": "streamer"
       }
     ]
   },
@@ -373,10 +393,10 @@
       "https://twitter.com/deowasd/status/2133203297460687039"
     ],
     "created_at": "2026-12-16T14:11:13.000Z",
-    "replies": 2,
+    "replies": 3,
     "reposts": 0,
-    "likes": 20,
-    "views": 996,
+    "likes": 21,
+    "views": 1085,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -393,8 +413,8 @@
     "created_at": "2026-12-15T15:14:40.000Z",
     "replies": 1,
     "reposts": 0,
-    "likes": 51,
-    "views": 1382,
+    "likes": 53,
+    "views": 1409,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -414,7 +434,7 @@
     "replies": 3,
     "reposts": 0,
     "likes": 17,
-    "views": 999,
+    "views": 1013,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -432,25 +452,7 @@
     "replies": 6,
     "reposts": 0,
     "likes": 8,
-    "views": 653,
-    "monitored_by": [
-      {
-        "account_id": "1262844103814983688",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
-    "id": "2132686855543918680",
-    "author_id": "1262844103814983688",
-    "text": "OH SHIT",
-    "url": "https://x.com/deowasd/status/2132686855543918680",
-    "expanded_urls": [],
-    "created_at": "2026-12-15T03:59:04.000Z",
-    "replies": 0,
-    "reposts": 0,
-    "likes": 4,
-    "views": 303,
+    "views": 659,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -468,7 +470,7 @@
     ],
     "created_at": "2026-12-16T20:02:32.000Z",
     "replies": 0,
-    "reposts": 33,
+    "reposts": 35,
     "likes": 0,
     "views": 0,
     "monitored_by": [
@@ -488,7 +490,7 @@
     "replies": 2,
     "reposts": 0,
     "likes": 7,
-    "views": 601,
+    "views": 605,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -561,8 +563,8 @@
     "created_at": "2026-12-16T21:12:43.000Z",
     "replies": 0,
     "reposts": 2,
-    "likes": 27,
-    "views": 1656,
+    "likes": 29,
+    "views": 1932,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -582,7 +584,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 31,
-    "views": 2604,
+    "views": 2647,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -600,7 +602,7 @@
     "replies": 68,
     "reposts": 8,
     "likes": 396,
-    "views": 77992,
+    "views": 78072,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -620,7 +622,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 27,
-    "views": 3250,
+    "views": 3254,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -658,7 +660,7 @@
     "replies": 5,
     "reposts": 1,
     "likes": 36,
-    "views": 1601,
+    "views": 1611,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -698,7 +700,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 13,
-    "views": 375,
+    "views": 376,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -718,7 +720,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 84,
-    "views": 1396,
+    "views": 1397,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -732,13 +734,13 @@
     "text": "nos vemos hoy rubius, vos me motivaste a esto https://t.co/KNGCfuXEJr",
     "url": "https://x.com/nazegamingtv/status/2131738691420995906",
     "expanded_urls": [
-      "https://twitter.com/nazegamingtv/status/2131738691420995906"
+      "https://twitter.com/nazegamingtv/status/2131738691420995906/photo/1"
     ],
     "created_at": "2026-12-12T13:11:24.000Z",
     "replies": 0,
     "reposts": 0,
     "likes": 54,
-    "views": 1073,
+    "views": 1074,
     "monitored_by": [
       {
         "account_id": "792712514429673472",

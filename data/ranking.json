@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-17T10:03:33.440320+00:00",
+  "analyzed_at": "2026-12-17T18:02:26.275298+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
@@ -59,6 +59,14 @@
       "priority": "high",
       "recommended_action": "repost",
       "reason": "Anuncia el wipe de servidores importantes de Rust en español (Vanilla Main, Solo Only y Modded x5), incluyendo un posible cierre definitivo del x5, lo cual es de gran interés para la comunidad hispanohablante."
+    },
+    {
+      "post_id": "2133563836531654686",
+      "score": 85,
+      "category": "event",
+      "priority": "high",
+      "recommended_action": "repost",
+      "reason": "Anuncia el inicio de un evento de Rust (NaviRust) con drops activos, lo cual es de gran interés para la comunidad y relevante para un creador de contenido de Rust."
     },
     {
       "post_id": "2133291706195816892",
@@ -283,14 +291,6 @@
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Retweet genérico de Kick deseando felices fiestas, sin relación directa con el contenido de Rust."
-    },
-    {
-      "post_id": "2132686855543918680",
-      "score": 10,
-      "category": "other",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Es una exclamación genérica sin contexto ni mención a Rust o contenido relevante."
     },
     {
       "post_id": "2130360628682400094",
