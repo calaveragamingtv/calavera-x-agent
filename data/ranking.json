@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-16T18:06:54.788846+00:00",
+  "analyzed_at": "2026-12-17T10:03:33.440320+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
@@ -59,6 +59,14 @@
       "priority": "high",
       "recommended_action": "repost",
       "reason": "Anuncia el wipe de servidores importantes de Rust en español (Vanilla Main, Solo Only y Modded x5), incluyendo un posible cierre definitivo del x5, lo cual es de gran interés para la comunidad hispanohablante."
+    },
+    {
+      "post_id": "2133291706195816892",
+      "score": 85,
+      "category": "event",
+      "priority": "high",
+      "recommended_action": "repost",
+      "reason": "Anuncia un evento importante de Rust (NaviRust 2026) con premios en efectivo y transmisión en Kick, lo cual es altamente relevante para la comunidad hispanohablante del juego."
     },
     {
       "post_id": "2128561393993457668",
@@ -197,22 +205,6 @@
       "reason": "Es un post de un creador relacionado con Rust expresando frustración y dudas sobre seguir jugando o stremeando el juego. Para CalaveraGaming, que es un creador de contenido de Rust, representa una oportunidad de mostrar empatía, apoyar a un colega del ecosistema y generar conversación genuina en la comunidad."
     },
     {
-      "post_id": "2128495372263653666",
-      "score": 45,
-      "category": "community",
-      "priority": "medium",
-      "recommended_action": "ignore",
-      "reason": "Retweet de la publicación sobre el wipe tryhard. Al ser un RT, no aporta valor adicional respecto al tuit original."
-    },
-    {
-      "post_id": "2129934864296362103",
-      "score": 45,
-      "category": "gameplay",
-      "priority": "medium",
-      "recommended_action": "ignore",
-      "reason": "El post menciona la acción de \"quemar a los vecinos\" lo cual sugiere gameplay de Rust, pero es un anuncio personal de stream de otro usuario y no aporta información relevante, noticias o potencial de interacción directa para CalaveraGaming."
-    },
-    {
       "post_id": "2107596052765299159",
       "score": 40,
       "category": "creator",
@@ -267,6 +259,14 @@
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Menciona a creadores conocidos (Spreen y Rubius), pero el contenido principal trata sobre un evento musical y no guarda relación directa con Rust."
+    },
+    {
+      "post_id": "2133309369584345298",
+      "score": 15,
+      "category": "other",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "Es un aviso genérico de directo sin mención explícita al juego Rust, por lo que no aporta valor directo al nicho de la cuenta."
     },
     {
       "post_id": "2106695712423788928",

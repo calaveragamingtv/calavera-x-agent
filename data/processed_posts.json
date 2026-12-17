@@ -62,8 +62,8 @@
           "payload": null
         }
       },
-      "likes": 1239,
-      "views": 388038,
+      "likes": 1238,
+      "views": 388470,
       "replies": 76,
       "reposts": 123
     },
@@ -74,7 +74,7 @@
       "url": "https://x.com/RustoriaServers/status/2115490600191688909",
       "created_at": "2026-10-28T17:07:17.000Z",
       "expanded_urls": [
-        "https://twitter.com/RustoriaServers/status/2115490600191688909"
+        "https://twitter.com/RustoriaServers/status/2115490600191688909/video/1"
       ],
       "monitored_by": [
         {
@@ -134,7 +134,7 @@
         }
       },
       "likes": 119,
-      "views": 24139,
+      "views": 24146,
       "replies": 5,
       "reposts": 8
     },
@@ -8885,7 +8885,7 @@
         }
       },
       "likes": 3,
-      "views": 1663,
+      "views": 1666,
       "replies": 1,
       "reposts": 0
     },
@@ -8956,7 +8956,7 @@
         }
       },
       "likes": 35,
-      "views": 7861,
+      "views": 7864,
       "replies": 0,
       "reposts": 2
     },
@@ -9337,7 +9337,7 @@
         }
       },
       "likes": 6,
-      "views": 2209,
+      "views": 2213,
       "replies": 2,
       "reposts": 0
     },
@@ -9401,7 +9401,7 @@
         }
       },
       "likes": 6,
-      "views": 2287,
+      "views": 2290,
       "replies": 0,
       "reposts": 0
     },
@@ -9466,7 +9466,7 @@
         }
       },
       "likes": 7,
-      "views": 814,
+      "views": 820,
       "replies": 2,
       "reposts": 2
     },
@@ -11297,7 +11297,7 @@
         }
       },
       "likes": 27,
-      "views": 3224,
+      "views": 3250,
       "replies": 0,
       "reposts": 2
     },
@@ -11428,7 +11428,7 @@
         }
       },
       "likes": 34,
-      "views": 3058,
+      "views": 3065,
       "replies": 11,
       "reposts": 0
     },
@@ -11946,7 +11946,7 @@
         }
       },
       "likes": 2,
-      "views": 494,
+      "views": 499,
       "replies": 0,
       "reposts": 1
     },
@@ -12338,7 +12338,7 @@
         }
       },
       "likes": 0,
-      "views": 3277,
+      "views": 3299,
       "replies": 0,
       "reposts": 55
     },
@@ -12407,8 +12407,8 @@
           }
         }
       },
-      "likes": 665,
-      "views": 60175,
+      "likes": 667,
+      "views": 60695,
       "replies": 62,
       "reposts": 67
     },
@@ -12601,7 +12601,7 @@
         }
       },
       "likes": 396,
-      "views": 77792,
+      "views": 77992,
       "replies": 68,
       "reposts": 8
     },
@@ -12871,8 +12871,8 @@
           }
         }
       },
-      "likes": 110,
-      "views": 18350,
+      "likes": 111,
+      "views": 18695,
       "replies": 15,
       "reposts": 5
     },
@@ -12943,7 +12943,7 @@
         }
       },
       "likes": 6,
-      "views": 424,
+      "views": 425,
       "replies": 0,
       "reposts": 0
     },
@@ -13071,7 +13071,7 @@
         }
       },
       "likes": 84,
-      "views": 1393,
+      "views": 1396,
       "replies": 0,
       "reposts": 0
     },
@@ -13141,8 +13141,8 @@
           }
         }
       },
-      "likes": 81,
-      "views": 17986,
+      "likes": 83,
+      "views": 18521,
       "replies": 20,
       "reposts": 5
     },
@@ -13262,7 +13262,7 @@
         }
       },
       "likes": 4,
-      "views": 292,
+      "views": 303,
       "replies": 0,
       "reposts": 0
     },
@@ -13489,13 +13489,17 @@
       },
       "actions": {
         "like": {
-          "status": "not_started",
-          "attempts": 0,
-          "last_attempt_at": null,
-          "completed_at": null,
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-17T10:04:10.441543+00:00",
+          "completed_at": "2026-12-17T10:04:11.575555+00:00",
           "error": null,
-          "external_id": null,
-          "payload": null
+          "external_id": "2132856874769035322",
+          "payload": {
+            "post_id": "2132856874769035322",
+            "mode": "live",
+            "stage": "completed"
+          }
         },
         "reply": {
           "status": "not_started",
@@ -13516,8 +13520,8 @@
           "payload": null
         }
       },
-      "likes": 50,
-      "views": 1202,
+      "likes": 51,
+      "views": 1382,
       "replies": 1,
       "reposts": 0
     },
@@ -13583,7 +13587,7 @@
         }
       },
       "likes": 17,
-      "views": 948,
+      "views": 999,
       "replies": 3,
       "reposts": 0
     },
@@ -13648,7 +13652,7 @@
         }
       },
       "likes": 8,
-      "views": 624,
+      "views": 653,
       "replies": 6,
       "reposts": 0
     },
@@ -13713,7 +13717,7 @@
         }
       },
       "likes": 7,
-      "views": 587,
+      "views": 601,
       "replies": 2,
       "reposts": 0
     },
@@ -13781,8 +13785,8 @@
           "payload": null
         }
       },
-      "likes": 35,
-      "views": 1568,
+      "likes": 36,
+      "views": 1601,
       "replies": 5,
       "reposts": 1
     },
@@ -13847,7 +13851,7 @@
         }
       },
       "likes": 3,
-      "views": 554,
+      "views": 788,
       "replies": 3,
       "reposts": 0
     },
@@ -13911,7 +13915,7 @@
         }
       },
       "likes": 0,
-      "views": 2871,
+      "views": 3054,
       "replies": 0,
       "reposts": 8
     },
@@ -13977,7 +13981,7 @@
         }
       },
       "likes": 31,
-      "views": 2352,
+      "views": 2604,
       "replies": 0,
       "reposts": 0
     },
@@ -14020,6 +14024,147 @@
           "payload": null
         },
         "reply": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-17T10:04:06.545729+00:00",
+          "completed_at": "2026-12-17T10:04:07.327922+00:00",
+          "error": null,
+          "external_id": "2133503498109251632",
+          "payload": {
+            "post_id": "2133203297460687039",
+            "reply_text": "Mal, es un viaje de ida este juego. ¿Cuántas horas metiste este año?",
+            "mode": "live",
+            "stage": "completed"
+          }
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 20,
+      "views": 996,
+      "replies": 2,
+      "reposts": 0
+    },
+    "2133291706195816892": {
+      "id": "2133291706195816892",
+      "author_id": "3085086228",
+      "text": "RT @latampower: Trailer NaviRust 2026 🎄\n\n2k usd en premios!\n\n17/12 x kick\n\n@kickespanol @kick https://t.co/1ITrohgdIl",
+      "url": "https://x.com/Karinios0/status/2133291706195816892",
+      "created_at": "2026-12-16T20:02:32.000Z",
+      "expanded_urls": [
+        "https://twitter.com/latampower/status/2133234464478360044"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "3085086228",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-17T10:03:32.357084+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2133291706195816892",
+          "score": 85,
+          "category": "event",
+          "priority": "high",
+          "recommended_action": "repost",
+          "reason": "Anuncia un evento importante de Rust (NaviRust 2026) con premios en efectivo y transmisión en Kick, lo cual es altamente relevante para la comunidad hispanohablante del juego."
+        },
+        "completed_at": "2026-12-17T10:03:33.412725+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-17T10:04:09.241764+00:00",
+          "completed_at": "2026-12-17T10:04:10.427405+00:00",
+          "error": null,
+          "external_id": "2133291706195816892",
+          "payload": {
+            "post_id": "2133291706195816892",
+            "mode": "live",
+            "stage": "completed"
+          }
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-17T10:04:07.342189+00:00",
+          "completed_at": "2026-12-17T10:04:08.075448+00:00",
+          "error": null,
+          "external_id": "2133291706195816892",
+          "payload": {
+            "post_id": "2133291706195816892",
+            "mode": "live",
+            "stage": "completed"
+          }
+        }
+      },
+      "likes": 0,
+      "views": 0,
+      "replies": 0,
+      "reposts": 33
+    },
+    "2133309369584345298": {
+      "id": "2133309369584345298",
+      "author_id": "736974333424369664",
+      "text": "ESTAMOS ON 🔴\n\nPues directito de chill nocturno con la tropa ...\n\nhttps://t.co/6f3pAsop73",
+      "url": "https://x.com/Agustabell212/status/2133309369584345298",
+      "created_at": "2026-12-16T21:12:43.000Z",
+      "expanded_urls": [
+        "https://kick.com/agustabell212"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "736974333424369664",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-17T10:03:32.357120+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2133309369584345298",
+          "score": 15,
+          "category": "other",
+          "priority": "low",
+          "recommended_action": "ignore",
+          "reason": "Es un aviso genérico de directo sin mención explícita al juego Rust, por lo que no aporta valor directo al nicho de la cuenta."
+        },
+        "completed_at": "2026-12-17T10:03:33.426802+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-17T10:04:08.089834+00:00",
+          "completed_at": "2026-12-17T10:04:09.227155+00:00",
+          "error": null,
+          "external_id": "2133309369584345298",
+          "payload": {
+            "post_id": "2133309369584345298",
+            "mode": "live",
+            "stage": "completed"
+          }
+        },
+        "reply": {
           "status": "not_started",
           "attempts": 0,
           "last_attempt_at": null,
@@ -14038,10 +14183,10 @@
           "payload": null
         }
       },
-      "likes": 15,
-      "views": 608,
-      "replies": 2,
-      "reposts": 0
+      "likes": 27,
+      "views": 1656,
+      "replies": 0,
+      "reposts": 2
     }
   }
 }

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T18:06:55.632401+00:00",
-  "total": 212,
+  "updated_at": "2026-12-17T10:04:06.498931+00:00",
+  "total": 214,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1485,6 +1485,20 @@
       "score": 80,
       "category": "rust",
       "reason": "La publicación refleja una experiencia positiva y genuina disfrutando de Rust, conectando bien con la comunidad de jugadores y generando una oportunidad de interacción afín."
+    },
+    "2133309369584345298": {
+      "post_id": "2133309369584345298",
+      "should_like": true,
+      "score": 95,
+      "category": "kick",
+      "reason": "La publicación contiene un enlace válido a la plataforma Kick (kick.com/agustabell212), cumpliendo con la prioridad de enlaces a plataformas de contenido."
+    },
+    "2133291706195816892": {
+      "post_id": "2133291706195816892",
+      "should_like": true,
+      "score": 90,
+      "category": "rust",
+      "reason": "La publicación incluye menciones a Kick y al evento NaviRust con premios, representando una excelente oportunidad de relación con la comunidad de creadores."
     }
   }
 }
