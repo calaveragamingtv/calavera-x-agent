@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-17",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "totals": {
+    "like": 3,
+    "reply": 1,
+    "repost": 2,
+    "analyzed": 3,
+    "failed": 0,
+    "drafted": 0,
+    "interactions": 6
+  },
+  "actions": {
+    "like": [
+      {
+        "post_id": "2132856874769035322",
+        "author": "deowasd",
+        "text": "Muchas gracias a todos los que clipean el stream, el 90% del contenido de tiktok y redes es gracias a que ustedes captan los mejores momentos de los directos. Los quiero mucho familia",
+        "post_url": "https://x.com/deowasd/status/2132856874769035322",
+        "action_url": "https://x.com/deowasd/status/2132856874769035322",
+        "completed_at": "07:04:11",
+        "reply_text": null
+      },
+      {
+        "post_id": "2133291706195816892",
+        "author": "Karinios0",
+        "text": "RT @latampower: Trailer NaviRust 2026 🎄\n\n2k usd en premios!\n\n17/12 x kick\n\n@kickespanol @kick https://t.co/1ITrohgdIl",
+        "post_url": "https://x.com/Karinios0/status/2133291706195816892",
+        "action_url": "https://x.com/Karinios0/status/2133291706195816892",
+        "completed_at": "07:04:10",
+        "reply_text": null
+      },
+      {
+        "post_id": "2133309369584345298",
+        "author": "Agustabell212",
+        "text": "ESTAMOS ON 🔴\n\nPues directito de chill nocturno con la tropa ...\n\nhttps://t.co/6f3pAsop73",
+        "post_url": "https://x.com/Agustabell212/status/2133309369584345298",
+        "action_url": "https://x.com/Agustabell212/status/2133309369584345298",
+        "completed_at": "07:04:09",
+        "reply_text": null
+      }
+    ],
+    "reply": [
+      {
+        "post_id": "2133203297460687039",
+        "author": "deowasd",
+        "text": "Otro año disfrutando @playrust https://t.co/EKiGdW3zyC",
+        "post_url": "https://x.com/deowasd/status/2133203297460687039",
+        "action_url": "https://x.com/i/status/2133503498109251632",
+        "completed_at": "07:04:07",
+        "reply_text": "Mal, es un viaje de ida este juego. ¿Cuántas horas metiste este año?"
+      }
+    ],
+    "repost": [
+      {
+        "post_id": "2133291706195816892",
+        "author": "Karinios0",
+        "text": "RT @latampower: Trailer NaviRust 2026 🎄\n\n2k usd en premios!\n\n17/12 x kick\n\n@kickespanol @kick https://t.co/1ITrohgdIl",
+        "post_url": "https://x.com/Karinios0/status/2133291706195816892",
+        "action_url": "https://x.com/Karinios0/status/2133291706195816892",
+        "completed_at": "07:04:08",
+        "reply_text": null
+      },
+      {
+        "post_id": "2133563836531654686",
+        "author": "deowasd",
+        "text": "NaviRust dia 1 | 🎁 DROPS 🎁| https://t.co/WPSF3MicYj",
+        "post_url": "https://x.com/deowasd/status/2133563836531654686",
+        "action_url": "https://x.com/deowasd/status/2133563836531654686",
+        "completed_at": "15:02:31",
+        "reply_text": null
+      }
+    ]
+  }
+}
