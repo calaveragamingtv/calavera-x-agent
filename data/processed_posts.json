@@ -8,7 +8,7 @@
       "url": "https://x.com/RustoriaServers/status/2102836402421387646",
       "created_at": "2026-09-23T19:04:01.000Z",
       "expanded_urls": [
-        "https://twitter.com/RustoriaServers/status/2102836402421387646/video/1"
+        "https://twitter.com/RustoriaServers/status/2102836402421387646"
       ],
       "monitored_by": [
         {
@@ -63,7 +63,7 @@
         }
       },
       "likes": 1238,
-      "views": 388620,
+      "views": 388780,
       "replies": 76,
       "reposts": 123
     },
@@ -133,8 +133,8 @@
           "payload": null
         }
       },
-      "likes": 119,
-      "views": 24150,
+      "likes": 120,
+      "views": 24153,
       "replies": 5,
       "reposts": 8
     },
@@ -8885,7 +8885,7 @@
         }
       },
       "likes": 3,
-      "views": 1673,
+      "views": 1677,
       "replies": 1,
       "reposts": 0
     },
@@ -8956,7 +8956,7 @@
         }
       },
       "likes": 35,
-      "views": 7867,
+      "views": 7870,
       "replies": 0,
       "reposts": 2
     },
@@ -9337,7 +9337,7 @@
         }
       },
       "likes": 6,
-      "views": 2223,
+      "views": 2228,
       "replies": 2,
       "reposts": 0
     },
@@ -9401,7 +9401,7 @@
         }
       },
       "likes": 6,
-      "views": 2298,
+      "views": 2302,
       "replies": 0,
       "reposts": 0
     },
@@ -9466,7 +9466,7 @@
         }
       },
       "likes": 7,
-      "views": 823,
+      "views": 824,
       "replies": 2,
       "reposts": 2
     },
@@ -11297,7 +11297,7 @@
         }
       },
       "likes": 27,
-      "views": 3254,
+      "views": 3267,
       "replies": 0,
       "reposts": 2
     },
@@ -11428,7 +11428,7 @@
         }
       },
       "likes": 34,
-      "views": 3065,
+      "views": 3068,
       "replies": 11,
       "reposts": 0
     },
@@ -12338,7 +12338,7 @@
         }
       },
       "likes": 0,
-      "views": 3306,
+      "views": 3323,
       "replies": 0,
       "reposts": 55
     },
@@ -12601,7 +12601,7 @@
         }
       },
       "likes": 396,
-      "views": 78072,
+      "views": 78222,
       "replies": 68,
       "reposts": 8
     },
@@ -12872,7 +12872,7 @@
         }
       },
       "likes": 111,
-      "views": 18883,
+      "views": 19251,
       "replies": 15,
       "reposts": 5
     },
@@ -12943,7 +12943,7 @@
         }
       },
       "likes": 6,
-      "views": 425,
+      "views": 427,
       "replies": 0,
       "reposts": 0
     },
@@ -13005,7 +13005,7 @@
         }
       },
       "likes": 13,
-      "views": 376,
+      "views": 380,
       "replies": 0,
       "reposts": 1
     },
@@ -13071,7 +13071,7 @@
         }
       },
       "likes": 84,
-      "views": 1397,
+      "views": 1399,
       "replies": 0,
       "reposts": 0
     },
@@ -13142,8 +13142,8 @@
         }
       },
       "likes": 83,
-      "views": 18786,
-      "replies": 21,
+      "views": 19220,
+      "replies": 23,
       "reposts": 5
     },
     "2132605536978018478": {
@@ -13521,7 +13521,7 @@
         }
       },
       "likes": 53,
-      "views": 1409,
+      "views": 1425,
       "replies": 1,
       "reposts": 0
     },
@@ -13587,7 +13587,7 @@
         }
       },
       "likes": 17,
-      "views": 1013,
+      "views": 1028,
       "replies": 3,
       "reposts": 0
     },
@@ -13717,7 +13717,7 @@
         }
       },
       "likes": 7,
-      "views": 605,
+      "views": 609,
       "replies": 2,
       "reposts": 0
     },
@@ -13786,7 +13786,7 @@
         }
       },
       "likes": 36,
-      "views": 1611,
+      "views": 1617,
       "replies": 5,
       "reposts": 1
     },
@@ -13851,7 +13851,7 @@
         }
       },
       "likes": 4,
-      "views": 817,
+      "views": 827,
       "replies": 3,
       "reposts": 0
     },
@@ -13915,7 +13915,7 @@
         }
       },
       "likes": 0,
-      "views": 3111,
+      "views": 3171,
       "replies": 0,
       "reposts": 8
     },
@@ -13981,7 +13981,7 @@
         }
       },
       "likes": 31,
-      "views": 2647,
+      "views": 2729,
       "replies": 0,
       "reposts": 0
     },
@@ -14048,7 +14048,7 @@
         }
       },
       "likes": 21,
-      "views": 1085,
+      "views": 1117,
       "replies": 3,
       "reposts": 0
     },
@@ -14120,7 +14120,7 @@
       "likes": 0,
       "views": 0,
       "replies": 0,
-      "reposts": 35
+      "reposts": 36
     },
     "2133309369584345298": {
       "id": "2133309369584345298",
@@ -14184,7 +14184,7 @@
         }
       },
       "likes": 29,
-      "views": 1932,
+      "views": 2132,
       "replies": 0,
       "reposts": 2
     },
@@ -14249,9 +14249,213 @@
           }
         }
       },
-      "likes": 9,
-      "views": 311,
+      "likes": 11,
+      "views": 430,
       "replies": 2,
+      "reposts": 1
+    },
+    "2133630879180202020": {
+      "id": "2133630879180202020",
+      "author_id": "1542707718",
+      "text": "It's the most wonderful time of the year! Stay safe if you Roam Alone. 🤜☢️☃️\n\nThe Christmas event is (s)now live, and Rustmas festive Drops are here!\n\nRead more about what's happening over the holiday period in our DevBlog:  https://t.co/NH9G7ipOJ5 https://t.co/9QaobBqnpj",
+      "url": "https://x.com/playrust/status/2133630879180202020",
+      "created_at": "2026-12-17T18:30:17.000Z",
+      "expanded_urls": [
+        "https://rust.facepunch.com/news/merry-rustmas-26",
+        "https://twitter.com/playrust/status/2133630879180202020"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "1542707718",
+          "account_type": "official"
+        }
+      ],
+      "first_seen_at": "2026-12-18T06:02:04.808442+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2133630879180202020",
+          "score": 95,
+          "category": "official_news",
+          "priority": "high",
+          "recommended_action": "repost",
+          "reason": "Anuncio oficial de Facepunch sobre el evento de Navidad y los drops de Rustmas, información crucial para creadores de contenido de Rust y su comunidad."
+        },
+        "completed_at": "2026-12-18T06:02:06.196187+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-18T06:02:10.082211+00:00",
+          "completed_at": "2026-12-18T06:02:11.160283+00:00",
+          "error": null,
+          "external_id": "2133630879180202020",
+          "payload": {
+            "post_id": "2133630879180202020",
+            "mode": "live",
+            "stage": "completed"
+          }
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-18T06:02:07.335950+00:00",
+          "completed_at": "2026-12-18T06:02:07.966103+00:00",
+          "error": null,
+          "external_id": "2133630879180202020",
+          "payload": {
+            "post_id": "2133630879180202020",
+            "mode": "live",
+            "stage": "completed"
+          }
+        }
+      },
+      "likes": 148,
+      "views": 13987,
+      "replies": 16,
+      "reposts": 17
+    },
+    "2133640900698055045": {
+      "id": "2133640900698055045",
+      "author_id": "1262844103814983688",
+      "text": "🎁DROPS🎁YA🎁https://t.co/pcHbgAfBMs https://t.co/vck1tCzfLg",
+      "url": "https://x.com/deowasd/status/2133640900698055045",
+      "created_at": "2026-12-17T19:10:06.000Z",
+      "expanded_urls": [
+        "https://kick.com/DEOWASD",
+        "https://twitter.com/deowasd/status/2133640900698055045"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-18T06:02:04.808474+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2133640900698055045",
+          "score": 75,
+          "category": "event",
+          "priority": "high",
+          "recommended_action": "ignore",
+          "reason": "Aviso sobre los drops activos de Rust, relevante pero con menor profundidad informativa que el devblog oficial."
+        },
+        "completed_at": "2026-12-18T06:02:06.209951+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-18T06:02:07.988518+00:00",
+          "completed_at": "2026-12-18T06:02:08.956674+00:00",
+          "error": null,
+          "external_id": "2133640900698055045",
+          "payload": {
+            "post_id": "2133640900698055045",
+            "mode": "live",
+            "stage": "completed"
+          }
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 13,
+      "views": 416,
+      "replies": 0,
+      "reposts": 0
+    },
+    "2133636527540367589": {
+      "id": "2133636527540367589",
+      "author_id": "792712514429673472",
+      "text": "FUI A VER A RUBIUS Y SPREEN EN ARGENTINA 2026 | NazE Vlog https://t.co/QpQdJOu3mh vía @YouTube",
+      "url": "https://x.com/nazegamingtv/status/2133636527540367589",
+      "created_at": "2026-12-17T18:52:43.000Z",
+      "expanded_urls": [
+        "https://www.youtube.com/watch?si=neogvFRPFPNwAZEU&v=7dPpt5_gyig&feature=youtu.be"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "792712514429673472",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-18T06:02:04.808528+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2133636527540367589",
+          "score": 10,
+          "category": "other",
+          "priority": "low",
+          "recommended_action": "ignore",
+          "reason": "Contenido sobre streamers generales (Rubius y Spreen) en Argentina sin relación directa con el juego Rust."
+        },
+        "completed_at": "2026-12-18T06:02:06.221314+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-18T06:02:08.974407+00:00",
+          "completed_at": "2026-12-18T06:02:10.069172+00:00",
+          "error": null,
+          "external_id": "2133636527540367589",
+          "payload": {
+            "post_id": "2133636527540367589",
+            "mode": "live",
+            "stage": "completed"
+          }
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 5,
+      "views": 525,
+      "replies": 0,
       "reposts": 0
     }
   }

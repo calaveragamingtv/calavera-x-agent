@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T18:02:31.254150+00:00",
-  "total": 215,
+  "updated_at": "2026-12-18T06:02:07.275229+00:00",
+  "total": 218,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1506,6 +1506,27 @@
       "score": 95,
       "category": "kick",
       "reason": "La publicación incluye un enlace válido a la plataforma Kick, cumpliendo con la prioridad de enlaces y ofreciendo una oportunidad directa de interacción con un creador de contenido de Rust."
+    },
+    "2133640900698055045": {
+      "post_id": "2133640900698055045",
+      "should_like": true,
+      "score": 95,
+      "category": "kick",
+      "reason": "La publicación contiene un enlace válido a la plataforma Kick, aplicando la prioridad de interacción con creadores."
+    },
+    "2133636527540367589": {
+      "post_id": "2133636527540367589",
+      "should_like": true,
+      "score": 92,
+      "category": "youtube",
+      "reason": "La publicación contiene un enlace válido a la plataforma YouTube, aplicando la prioridad de interacción con creadores y contenido de entretenimiento."
+    },
+    "2133630879180202020": {
+      "post_id": "2133630879180202020",
+      "should_like": true,
+      "score": 90,
+      "category": "rust",
+      "reason": "La publicación aporta valor genuino al informar sobre el lanzamiento del evento navideño oficial de Rust y los nuevos Drops."
     }
   }
 }

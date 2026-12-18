@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-17T18:02:26.275298+00:00",
+  "analyzed_at": "2026-12-18T06:02:06.233477+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
@@ -11,6 +11,14 @@
       "priority": "high",
       "recommended_action": "repost",
       "reason": "Publicación directa de Rustafied anunciando la llegada de la actualización mensual. Es información crucial y de máxima actualidad para la comunidad de Rust."
+    },
+    {
+      "post_id": "2133630879180202020",
+      "score": 95,
+      "category": "official_news",
+      "priority": "high",
+      "recommended_action": "repost",
+      "reason": "Anuncio oficial de Facepunch sobre el evento de Navidad y los drops de Rustmas, información crucial para creadores de contenido de Rust y su comunidad."
     },
     {
       "post_id": "2115490600191688909",
@@ -43,14 +51,6 @@
       "priority": "high",
       "recommended_action": "repost",
       "reason": "Es una noticia oficial de Facepunch sobre mejoras directas en la estabilidad de Rust+ y solución de problemas con servidores moddeados, información muy útil para toda la comunidad de Rust."
-    },
-    {
-      "post_id": "2131449139271536650",
-      "score": 90,
-      "category": "official_news",
-      "priority": "high",
-      "recommended_action": "repost",
-      "reason": "Publicación oficial de Facepunch celebrando los 13 años de Rust con video resumen y estadísticas de la comunidad. Es ideal para repostear y generar conversación sobre la historia del juego."
     },
     {
       "post_id": "2131040824838570415",
@@ -101,6 +101,14 @@
       "reason": "Retweet del post oficial del aniversario de Rust por una cuenta de la comunidad, excelente oportunidad para saludar por el aniversario desde la perspectiva de CalaveraGaming."
     },
     {
+      "post_id": "2133640900698055045",
+      "score": 75,
+      "category": "event",
+      "priority": "high",
+      "recommended_action": "ignore",
+      "reason": "Aviso sobre los drops activos de Rust, relevante pero con menor profundidad informativa que el devblog oficial."
+    },
+    {
       "post_id": "2132825479312793622",
       "score": 75,
       "category": "creator",
@@ -131,14 +139,6 @@
       "priority": "medium",
       "recommended_action": "repost",
       "reason": "Menciona un evento oficial importante de Rust como Twitch Rivals Team Battle VII. Es relevante para la comunidad, aunque al ser un RT de una cuenta oficial el margen para una respuesta propia original es menor."
-    },
-    {
-      "post_id": "2132819554514371045",
-      "score": 65,
-      "category": "gameplay",
-      "priority": "medium",
-      "recommended_action": "reply",
-      "reason": "Menciona directamente el 'wipe' de Rust, generando oportunidad de debate y conexión con la comunidad sobre el estado de los servidores."
     },
     {
       "post_id": "2131499536098947241",
@@ -221,14 +221,6 @@
       "reason": "Creación ingeniosa dentro del juego por parte de un creador."
     },
     {
-      "post_id": "2131738691420995906",
-      "score": 35,
-      "category": "creator",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Mensaje entre creadores de contenido enfocado a un evento con Rubius, sin mención explícita al juego Rust en el texto."
-    },
-    {
       "post_id": "2102836402421387646",
       "score": 30,
       "category": "event",
@@ -299,6 +291,14 @@
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Es un aviso de stream personal de un usuario, sin mención ni relación con Rust o contenido relevante para la comunidad."
+    },
+    {
+      "post_id": "2133636527540367589",
+      "score": 10,
+      "category": "other",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "Contenido sobre streamers generales (Rubius y Spreen) en Argentina sin relación directa con el juego Rust."
     },
     {
       "post_id": "2132188601047773277",

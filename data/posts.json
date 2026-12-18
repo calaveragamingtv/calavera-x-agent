@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "updated_at": "2026-12-17T18:02:18.736847+00:00",
+  "updated_at": "2026-12-18T06:02:04.801612+00:00",
   "total": 39,
   "posts": [
     {
@@ -9,13 +9,13 @@
       "text": "We're proud to share what we've built for Rust Isles, the upcoming event by Abe 🏝️\n\nOne of our most ambitious projects yet. We can't wait for you to experience it. https://t.co/7PzSjcmy9h",
       "url": "https://x.com/RustoriaServers/status/2102836402421387646",
       "expanded_urls": [
-        "https://twitter.com/RustoriaServers/status/2102836402421387646/video/1"
+        "https://twitter.com/RustoriaServers/status/2102836402421387646"
       ],
       "created_at": "2026-09-23T19:04:01.000Z",
       "replies": 76,
       "reposts": 123,
       "likes": 1238,
-      "views": 388620,
+      "views": 388780,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -34,8 +34,8 @@
       "created_at": "2026-10-28T17:07:17.000Z",
       "replies": 5,
       "reposts": 8,
-      "likes": 119,
-      "views": 24150,
+      "likes": 120,
+      "views": 24153,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -91,7 +91,7 @@
       "replies": 2,
       "reposts": 0,
       "likes": 6,
-      "views": 2223,
+      "views": 2228,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -109,7 +109,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 6,
-      "views": 2298,
+      "views": 2302,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -130,7 +130,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 3,
-      "views": 1673,
+      "views": 1677,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -151,7 +151,7 @@
       "replies": 0,
       "reposts": 2,
       "likes": 35,
-      "views": 7867,
+      "views": 7870,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -189,7 +189,7 @@
       "replies": 2,
       "reposts": 2,
       "likes": 7,
-      "views": 823,
+      "views": 824,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -207,7 +207,7 @@
       "replies": 3,
       "reposts": 0,
       "likes": 4,
-      "views": 817,
+      "views": 827,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -270,6 +270,27 @@
       ]
     },
     {
+      "id": "2133630879180202020",
+      "author_id": "1542707718",
+      "text": "It's the most wonderful time of the year! Stay safe if you Roam Alone. 🤜☢️☃️\n\nThe Christmas event is (s)now live, and Rustmas festive Drops are here!\n\nRead more about what's happening over the holiday period in our DevBlog:  https://t.co/NH9G7ipOJ5 https://t.co/9QaobBqnpj",
+      "url": "https://x.com/playrust/status/2133630879180202020",
+      "expanded_urls": [
+        "https://rust.facepunch.com/news/merry-rustmas-26",
+        "https://twitter.com/playrust/status/2133630879180202020"
+      ],
+      "created_at": "2026-12-17T18:30:17.000Z",
+      "replies": 16,
+      "reposts": 17,
+      "likes": 148,
+      "views": 13987,
+      "monitored_by": [
+        {
+          "account_id": "1542707718",
+          "account_type": "official"
+        }
+      ]
+    },
+    {
       "id": "2132945592909476205",
       "author_id": "1542707718",
       "text": "RT @TwitchRivals: 5 moments when @playrust Team Battle VII at Twitch Rivals was pure Rust chaos. 🔥 From the island to your mobile.\n\nFeaturi…",
@@ -279,7 +300,7 @@
       "replies": 0,
       "reposts": 8,
       "likes": 0,
-      "views": 3111,
+      "views": 3171,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -297,10 +318,10 @@
         "https://twitter.com/playrust/status/2132490708497960992"
       ],
       "created_at": "2026-12-14T14:59:39.000Z",
-      "replies": 21,
+      "replies": 23,
       "reposts": 5,
       "likes": 83,
-      "views": 18786,
+      "views": 19220,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -320,7 +341,7 @@
       "replies": 15,
       "reposts": 5,
       "likes": 111,
-      "views": 18883,
+      "views": 19251,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -340,7 +361,7 @@
       "replies": 0,
       "reposts": 55,
       "likes": 0,
-      "views": 3306,
+      "views": 3323,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -349,22 +370,23 @@
       ]
     },
     {
-      "id": "2131449139271536650",
-      "author_id": "1542707718",
-      "text": "Thirteen years ago, Rust on PC was just a scrappy experiment. A bare-bones survival sandbox (with zombies!) where a rock, a torch, and sheer stubbornness were all you had between you and a potentially very bad time on the beach. 1️⃣☢️3️⃣\n\nLooking at the game today, it is wild to see how far those early builds have come - and even wilder to realise how much of it has been shaped by you, the community.\n\nHere is this year's birthday and recap video, featuring so many clips sent our way, as well as stats we're so proud of.\n\n📼 https://t.co/TWDfPaAY8v",
-      "url": "https://x.com/playrust/status/2131449139271536650",
+      "id": "2133640900698055045",
+      "author_id": "1262844103814983688",
+      "text": "🎁DROPS🎁YA🎁https://t.co/pcHbgAfBMs https://t.co/vck1tCzfLg",
+      "url": "https://x.com/deowasd/status/2133640900698055045",
       "expanded_urls": [
-        "https://twitter.com/safety/unsafe_link_warning?unsafe_link=https://y2u.be/_n5_jXd65gk"
+        "https://kick.com/DEOWASD",
+        "https://twitter.com/deowasd/status/2133640900698055045"
       ],
-      "created_at": "2026-12-11T18:00:49.000Z",
-      "replies": 62,
-      "reposts": 68,
-      "likes": 667,
-      "views": 60973,
+      "created_at": "2026-12-17T19:10:06.000Z",
+      "replies": 0,
+      "reposts": 0,
+      "likes": 13,
+      "views": 416,
       "monitored_by": [
         {
-          "account_id": "1542707718",
-          "account_type": "official"
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
         }
       ]
     },
@@ -378,9 +400,9 @@
       ],
       "created_at": "2026-12-17T14:03:52.000Z",
       "replies": 2,
-      "reposts": 0,
-      "likes": 9,
-      "views": 311,
+      "reposts": 1,
+      "likes": 11,
+      "views": 430,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -400,7 +422,7 @@
       "replies": 3,
       "reposts": 0,
       "likes": 21,
-      "views": 1085,
+      "views": 1117,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -418,7 +440,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 53,
-      "views": 1409,
+      "views": 1425,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -438,25 +460,7 @@
       "replies": 3,
       "reposts": 0,
       "likes": 17,
-      "views": 1013,
-      "monitored_by": [
-        {
-          "account_id": "1262844103814983688",
-          "account_type": "streamer"
-        }
-      ]
-    },
-    {
-      "id": "2132819554514371045",
-      "author_id": "1262844103814983688",
-      "text": "Buen dia, levantamos el Wipe o que?",
-      "url": "https://x.com/deowasd/status/2132819554514371045",
-      "expanded_urls": [],
-      "created_at": "2026-12-15T12:46:22.000Z",
-      "replies": 6,
-      "reposts": 0,
-      "likes": 8,
-      "views": 659,
+      "views": 1028,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -474,7 +478,7 @@
       ],
       "created_at": "2026-12-16T20:02:32.000Z",
       "replies": 0,
-      "reposts": 35,
+      "reposts": 36,
       "likes": 0,
       "views": 0,
       "monitored_by": [
@@ -494,7 +498,7 @@
       "replies": 2,
       "reposts": 0,
       "likes": 7,
-      "views": 605,
+      "views": 609,
       "monitored_by": [
         {
           "account_id": "3085086228",
@@ -548,7 +552,7 @@
       "replies": 11,
       "reposts": 0,
       "likes": 34,
-      "views": 3065,
+      "views": 3068,
       "monitored_by": [
         {
           "account_id": "3085086228",
@@ -568,7 +572,7 @@
       "replies": 0,
       "reposts": 2,
       "likes": 29,
-      "views": 1932,
+      "views": 2132,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -588,7 +592,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 31,
-      "views": 2647,
+      "views": 2729,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -606,7 +610,7 @@
       "replies": 68,
       "reposts": 8,
       "likes": 396,
-      "views": 78072,
+      "views": 78222,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -626,7 +630,7 @@
       "replies": 0,
       "reposts": 2,
       "likes": 27,
-      "views": 3254,
+      "views": 3267,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -655,6 +659,26 @@
       ]
     },
     {
+      "id": "2133636527540367589",
+      "author_id": "792712514429673472",
+      "text": "FUI A VER A RUBIUS Y SPREEN EN ARGENTINA 2026 | NazE Vlog https://t.co/QpQdJOu3mh vía @YouTube",
+      "url": "https://x.com/nazegamingtv/status/2133636527540367589",
+      "expanded_urls": [
+        "https://www.youtube.com/watch?si=neogvFRPFPNwAZEU&v=7dPpt5_gyig&feature=youtu.be"
+      ],
+      "created_at": "2026-12-17T18:52:43.000Z",
+      "replies": 0,
+      "reposts": 0,
+      "likes": 5,
+      "views": 525,
+      "monitored_by": [
+        {
+          "account_id": "792712514429673472",
+          "account_type": "streamer"
+        }
+      ]
+    },
+    {
       "id": "2132825479312793622",
       "author_id": "792712514429673472",
       "text": "viaje mas de 24 horas hasta buenos aires pero creanme que valió cada segundo, vivi el show de spreen y rubius, tuve la suerte de conocer a estos chads, y que me firmen la waifu, fue un fin de semana bastante irrealista para mi, pasar de estar sentado en la pc a vivir todo esto me deja pensando mucho, también muy motivado y quiero dejar acá mis metas para cumplir este 2027 así vuelvo a fin de año<3\n1 - LLEGAR A 1 MILLON DE SUSCRIPTORES\n2 - HACER SERIE DE RUST PARA CREADORES (FEBRERO)\n3 - DROP DE REMERAS X NAZE\n4 - MAS CONTENT EN TIKTOK\n5 - VOLVER A MI PRIME DE MINECRAFT\n6 - CONOCER A SPREEN\n7 - LOGRAR PAGARLE UN VIAJE A MI MAMA Y PAPA",
@@ -664,7 +688,7 @@
       "replies": 5,
       "reposts": 1,
       "likes": 36,
-      "views": 1611,
+      "views": 1617,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -684,7 +708,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 6,
-      "views": 425,
+      "views": 427,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -704,7 +728,7 @@
       "replies": 0,
       "reposts": 1,
       "likes": 13,
-      "views": 376,
+      "views": 380,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -724,27 +748,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 84,
-      "views": 1397,
-      "monitored_by": [
-        {
-          "account_id": "792712514429673472",
-          "account_type": "streamer"
-        }
-      ]
-    },
-    {
-      "id": "2131738691420995906",
-      "author_id": "792712514429673472",
-      "text": "nos vemos hoy rubius, vos me motivaste a esto https://t.co/KNGCfuXEJr",
-      "url": "https://x.com/nazegamingtv/status/2131738691420995906",
-      "expanded_urls": [
-        "https://twitter.com/nazegamingtv/status/2131738691420995906/photo/1"
-      ],
-      "created_at": "2026-12-12T13:11:24.000Z",
-      "replies": 0,
-      "reposts": 0,
-      "likes": 54,
-      "views": 1074,
+      "views": 1399,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
