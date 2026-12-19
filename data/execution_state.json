@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "calls": 2,
+  "calls": 3,
   "runs": [
     {
       "run_id": "50451940250",
@@ -25,6 +25,13 @@
       "status": "skipped",
       "reason": "random_skip",
       "timestamp": "2026-12-19T07:01:24.542959-03:00"
+    },
+    {
+      "run_id": "50496246621",
+      "call": 3,
+      "status": "skipped",
+      "reason": "random_skip",
+      "timestamp": "2026-12-19T11:01:32.626712-03:00"
     }
   ]
 }
