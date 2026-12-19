@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T06:06:15.651805+00:00",
-  "total": 224,
+  "updated_at": "2026-12-19T18:02:39.347169+00:00",
+  "total": 226,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1569,6 +1569,20 @@
       "score": 78,
       "category": "gaming",
       "reason": "Comentario divertido sobre un evento ocurrido durante la transmisión con otros streamers."
+    },
+    "2134302764993802488": {
+      "post_id": "2134302764993802488",
+      "should_like": true,
+      "score": 95,
+      "category": "rust",
+      "reason": "La publicación incluye un enlace válido a Kick en sus URLs expandidas (kick.facepunch.com), aplicando la prioridad para plataformas de contenido y ofreciendo información oficial sobre drops de Rustmas."
+    },
+    "2134310480089100486": {
+      "post_id": "2134310480089100486",
+      "should_like": true,
+      "score": 90,
+      "category": "kick",
+      "reason": "La publicación contiene un enlace directo y válido a Kick (kick.com/DEOWASD), aplicando la prioridad para plataformas de contenido de streaming."
     }
   }
 }

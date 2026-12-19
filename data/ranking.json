@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-19T06:06:13.003346+00:00",
+  "analyzed_at": "2026-12-19T18:02:38.356394+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
@@ -53,12 +53,12 @@
       "reason": "Rustafied transmitiendo en vivo el stream de la actualización. Excelente oportunidad para interactuar y comentar sobre las novedades del parche."
     },
     {
-      "post_id": "2132158641365012810",
+      "post_id": "2134302764993802488",
       "score": 90,
-      "category": "update",
+      "category": "official_news",
       "priority": "high",
       "recommended_action": "repost",
-      "reason": "Es una noticia oficial de Facepunch sobre mejoras directas en la estabilidad de Rust+ y solución de problemas con servidores moddeados, información muy útil para toda la comunidad de Rust."
+      "reason": "Anuncio oficial de Facepunch sobre los Drops de Rustmas en Kicked, contenido esencial para la comunidad y creadores de Rust."
     },
     {
       "post_id": "2133954060810428797",
@@ -107,14 +107,6 @@
       "priority": "high",
       "recommended_action": "reply",
       "reason": "Comentario directo sobre el rendimiento del nuevo motor gráfico de Rust con cifras exageradas. Excelente oportunidad para interactuar y debatir sobre rendimiento con la comunidad."
-    },
-    {
-      "post_id": "2133640900698055045",
-      "score": 75,
-      "category": "event",
-      "priority": "high",
-      "recommended_action": "ignore",
-      "reason": "Aviso sobre los drops activos de Rust, relevante pero con menor profundidad informativa que el devblog oficial."
     },
     {
       "post_id": "2132825479312793622",
@@ -187,6 +179,14 @@
       "priority": "medium",
       "recommended_action": "ignore",
       "reason": "Publicación genérica de un creador farmeando drops en Kick. Aporta poca sustancia informativa más allá de la temporada de drops."
+    },
+    {
+      "post_id": "2134310480089100486",
+      "score": 45,
+      "category": "creator",
+      "priority": "medium",
+      "recommended_action": "ignore",
+      "reason": "Publicación de un creador menor anunciando sus streams de drops en Kick, baja oportunidad de aporte original para CalaveraGaming."
     },
     {
       "post_id": "2132806118451696029",

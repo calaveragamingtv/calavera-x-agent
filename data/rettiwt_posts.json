@@ -11,7 +11,7 @@
     "replies": 76,
     "reposts": 123,
     "likes": 1238,
-    "views": 389001,
+    "views": 389137,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -31,7 +31,7 @@
     "replies": 5,
     "reposts": 8,
     "likes": 120,
-    "views": 24166,
+    "views": 24169,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -87,7 +87,7 @@
     "replies": 2,
     "reposts": 0,
     "likes": 6,
-    "views": 2239,
+    "views": 2246,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -105,7 +105,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 6,
-    "views": 2312,
+    "views": 2319,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -126,7 +126,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 3,
-    "views": 1687,
+    "views": 1693,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -147,7 +147,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 35,
-    "views": 7877,
+    "views": 7880,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -203,10 +203,10 @@
       "https://kick.com/rustspain"
     ],
     "created_at": "2026-12-18T15:54:29.000Z",
-    "replies": 0,
+    "replies": 1,
     "reposts": 0,
-    "likes": 3,
-    "views": 381,
+    "likes": 6,
+    "views": 649,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -224,7 +224,7 @@
     "replies": 3,
     "reposts": 0,
     "likes": 4,
-    "views": 845,
+    "views": 848,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -269,6 +269,27 @@
     ]
   },
   {
+    "id": "2134302764993802488",
+    "author_id": "1542707718",
+    "text": "Santa's not the only one dropping loot this Rustmas. 🎅☢️🟩\n\nHead over to KICK to earn some festive Drops.\n\nSync your account here: https://t.co/KrcergJnaK https://t.co/WbX22IKw4F",
+    "url": "https://x.com/playrust/status/2134302764993802488",
+    "expanded_urls": [
+      "https://kick.facepunch.com/",
+      "https://twitter.com/playrust/status/2134302764993802488/video/1"
+    ],
+    "created_at": "2026-12-19T15:00:07.000Z",
+    "replies": 2,
+    "reposts": 10,
+    "likes": 73,
+    "views": 7130,
+    "monitored_by": [
+      {
+        "account_id": "1542707718",
+        "account_type": "official"
+      }
+    ]
+  },
+  {
     "id": "2133940379086962715",
     "author_id": "1542707718",
     "text": "Happy Rustmas! 🎄☢️💧\n\nCelebrate by tuning in to Rust on Twitch and earning exclusive festive Drops.\n\nSync your account here: https://t.co/Dazxq5qVAv https://t.co/QlruWnjsCw",
@@ -279,9 +300,9 @@
     ],
     "created_at": "2026-12-18T15:00:07.000Z",
     "replies": 2,
-    "reposts": 18,
-    "likes": 118,
-    "views": 10529,
+    "reposts": 23,
+    "likes": 142,
+    "views": 13194,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -301,8 +322,8 @@
     "created_at": "2026-12-17T18:30:17.000Z",
     "replies": 17,
     "reposts": 23,
-    "likes": 187,
-    "views": 18741,
+    "likes": 192,
+    "views": 19535,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -320,7 +341,7 @@
     "replies": 0,
     "reposts": 8,
     "likes": 0,
-    "views": 3224,
+    "views": 3246,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -341,7 +362,7 @@
     "replies": 23,
     "reposts": 5,
     "likes": 84,
-    "views": 19803,
+    "views": 20012,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -350,22 +371,22 @@
     ]
   },
   {
-    "id": "2132158641365012810",
-    "author_id": "1542707718",
-    "text": "We made changes this month to improve Rust+'s stability. 📲☢️🎯\n\nOur backend infrastructure has been updated to keep a more reliable connection to Rust servers, so you should see fewer pairing failures.\n\nWe also tracked down an issue specific to some modded servers that stopped the app from pairing with them entirely. This is now fixed, those servers should work as normal now.\n\nhttps://t.co/Wpd6YDBKeC",
-    "url": "https://x.com/playrust/status/2132158641365012810",
+    "id": "2134310480089100486",
+    "author_id": "1262844103814983688",
+    "text": "Фармите дропы на Kick — долгий стрим! 🎁DROPS🎁 https://t.co/pcHbgAfBMs Rust никогда не умирает",
+    "url": "https://x.com/deowasd/status/2134310480089100486",
     "expanded_urls": [
-      "https://rust.facepunch.com/companion"
+      "https://kick.com/DEOWASD"
     ],
-    "created_at": "2026-12-13T17:00:08.000Z",
-    "replies": 15,
-    "reposts": 5,
-    "likes": 111,
-    "views": 19725,
+    "created_at": "2026-12-19T15:30:46.000Z",
+    "replies": 0,
+    "reposts": 0,
+    "likes": 2,
+    "views": 142,
     "monitored_by": [
       {
-        "account_id": "1542707718",
-        "account_type": "official"
+        "account_id": "1262844103814983688",
+        "account_type": "streamer"
       }
     ]
   },
@@ -376,10 +397,10 @@
     "url": "https://x.com/deowasd/status/2134157834480955508",
     "expanded_urls": [],
     "created_at": "2026-12-19T05:24:13.000Z",
-    "replies": 1,
+    "replies": 4,
     "reposts": 1,
-    "likes": 4,
-    "views": 179,
+    "likes": 31,
+    "views": 3114,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -396,8 +417,8 @@
     "created_at": "2026-12-19T05:01:52.000Z",
     "replies": 0,
     "reposts": 0,
-    "likes": 7,
-    "views": 300,
+    "likes": 8,
+    "views": 558,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -414,8 +435,8 @@
     "created_at": "2026-12-19T04:25:40.000Z",
     "replies": 2,
     "reposts": 0,
-    "likes": 25,
-    "views": 827,
+    "likes": 30,
+    "views": 1324,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -434,29 +455,8 @@
     "created_at": "2026-12-18T16:33:04.000Z",
     "replies": 0,
     "reposts": 0,
-    "likes": 4,
-    "views": 218,
-    "monitored_by": [
-      {
-        "account_id": "1262844103814983688",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
-    "id": "2133640900698055045",
-    "author_id": "1262844103814983688",
-    "text": "🎁DROPS🎁YA🎁https://t.co/pcHbgAfBMs https://t.co/vck1tCzfLg",
-    "url": "https://x.com/deowasd/status/2133640900698055045",
-    "expanded_urls": [
-      "https://kick.com/DEOWASD",
-      "https://twitter.com/deowasd/status/2133640900698055045/photo/1"
-    ],
-    "created_at": "2026-12-17T19:10:06.000Z",
-    "replies": 0,
-    "reposts": 0,
-    "likes": 16,
-    "views": 566,
+    "likes": 5,
+    "views": 274,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -493,8 +493,8 @@
     "created_at": "2026-12-15T11:52:58.000Z",
     "replies": 2,
     "reposts": 0,
-    "likes": 7,
-    "views": 610,
+    "likes": 6,
+    "views": 612,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -547,8 +547,8 @@
     "created_at": "2026-12-09T04:47:07.000Z",
     "replies": 11,
     "reposts": 0,
-    "likes": 34,
-    "views": 3068,
+    "likes": 33,
+    "views": 3069,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -568,7 +568,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 29,
-    "views": 2362,
+    "views": 2405,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -588,7 +588,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 31,
-    "views": 2859,
+    "views": 2895,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -606,7 +606,7 @@
     "replies": 68,
     "reposts": 8,
     "likes": 396,
-    "views": 78446,
+    "views": 78485,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -626,7 +626,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 27,
-    "views": 3280,
+    "views": 3284,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -666,7 +666,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 8,
-    "views": 643,
+    "views": 653,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -684,7 +684,7 @@
     "replies": 5,
     "reposts": 1,
     "likes": 36,
-    "views": 1626,
+    "views": 1630,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -744,7 +744,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 84,
-    "views": 1405,
+    "views": 1407,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
