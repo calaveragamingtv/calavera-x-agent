@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-18",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "totals": {
+    "like": 3,
+    "reply": 0,
+    "repost": 1,
+    "analyzed": 3,
+    "failed": 0,
+    "drafted": 0,
+    "interactions": 4
+  },
+  "actions": {
+    "like": [
+      {
+        "post_id": "2133630879180202020",
+        "author": "playrust",
+        "text": "It's the most wonderful time of the year! Stay safe if you Roam Alone. 🤜☢️☃️\n\nThe Christmas event is (s)now live, and Rustmas festive Drops are here!\n\nRead more about what's happening over the holiday period in our DevBlog:  https://t.co/NH9G7ipOJ5 https://t.co/9QaobBqnpj",
+        "post_url": "https://x.com/playrust/status/2133630879180202020",
+        "action_url": "https://x.com/playrust/status/2133630879180202020",
+        "completed_at": "03:02:11",
+        "reply_text": null
+      },
+      {
+        "post_id": "2133640900698055045",
+        "author": "deowasd",
+        "text": "🎁DROPS🎁YA🎁https://t.co/pcHbgAfBMs https://t.co/vck1tCzfLg",
+        "post_url": "https://x.com/deowasd/status/2133640900698055045",
+        "action_url": "https://x.com/deowasd/status/2133640900698055045",
+        "completed_at": "03:02:08",
+        "reply_text": null
+      },
+      {
+        "post_id": "2133636527540367589",
+        "author": "nazegamingtv",
+        "text": "FUI A VER A RUBIUS Y SPREEN EN ARGENTINA 2026 | NazE Vlog https://t.co/QpQdJOu3mh vía @YouTube",
+        "post_url": "https://x.com/nazegamingtv/status/2133636527540367589",
+        "action_url": "https://x.com/nazegamingtv/status/2133636527540367589",
+        "completed_at": "03:02:10",
+        "reply_text": null
+      }
+    ],
+    "reply": [],
+    "repost": [
+      {
+        "post_id": "2133630879180202020",
+        "author": "playrust",
+        "text": "It's the most wonderful time of the year! Stay safe if you Roam Alone. 🤜☢️☃️\n\nThe Christmas event is (s)now live, and Rustmas festive Drops are here!\n\nRead more about what's happening over the holiday period in our DevBlog:  https://t.co/NH9G7ipOJ5 https://t.co/9QaobBqnpj",
+        "post_url": "https://x.com/playrust/status/2133630879180202020",
+        "action_url": "https://x.com/playrust/status/2133630879180202020",
+        "completed_at": "03:02:07",
+        "reply_text": null
+      }
+    ]
+  }
+}
