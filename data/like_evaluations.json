@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18T06:02:07.275229+00:00",
-  "total": 218,
+  "updated_at": "2026-12-19T06:06:15.651805+00:00",
+  "total": 224,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1527,6 +1527,48 @@
       "score": 90,
       "category": "rust",
       "reason": "La publicación aporta valor genuino al informar sobre el lanzamiento del evento navideño oficial de Rust y los nuevos Drops."
+    },
+    "2133954060810428797": {
+      "post_id": "2133954060810428797",
+      "should_like": true,
+      "score": 95,
+      "category": "twitch",
+      "reason": "La publicación incluye enlaces válidos a Twitch y Kick, cumpliendo con la prioridad para plataformas de contenido."
+    },
+    "2133940379086962715": {
+      "post_id": "2133940379086962715",
+      "should_like": true,
+      "score": 95,
+      "category": "twitch",
+      "reason": "La publicación contiene un enlace válido a Twitch relacionado con eventos oficiales del juego."
+    },
+    "2133963768996798601": {
+      "post_id": "2133963768996798601",
+      "should_like": true,
+      "score": 95,
+      "category": "kick",
+      "reason": "La publicación incluye un enlace válido a la plataforma Kick."
+    },
+    "2134157834480955508": {
+      "post_id": "2134157834480955508",
+      "should_like": true,
+      "score": 85,
+      "category": "rust",
+      "reason": "Contenido humorístico y relevante sobre las pruebas del nuevo motor gráfico en Rust."
+    },
+    "2134152209864466690": {
+      "post_id": "2134152209864466690",
+      "should_like": true,
+      "score": 78,
+      "category": "gaming",
+      "reason": "Situación entretenida de una partida entre creadores, aportando valor a la comunidad."
+    },
+    "2134143100452798959": {
+      "post_id": "2134143100452798959",
+      "should_like": true,
+      "score": 78,
+      "category": "gaming",
+      "reason": "Comentario divertido sobre un evento ocurrido durante la transmisión con otros streamers."
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-18T14:03:17.156862+00:00",
-  "model": null,
+  "analyzed_at": "2026-12-19T06:06:13.003346+00:00",
+  "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
     {
@@ -29,6 +29,14 @@
       "reason": "Presentación de la nueva arma Uzi con una mecánica única de culata. Excelente oportunidad para opinar sobre el meta de armas en Rust."
     },
     {
+      "post_id": "2133940379086962715",
+      "score": 92,
+      "category": "official_news",
+      "priority": "high",
+      "recommended_action": "repost",
+      "reason": "Anuncio oficial de Facepunch sobre los Twitch Drops navideños de Rust (Rustmas). Información esencial y de alto impacto para la comunidad que CalaveraGaming debe difundir."
+    },
+    {
       "post_id": "2132490708497960992",
       "score": 92,
       "category": "official_news",
@@ -53,20 +61,12 @@
       "reason": "Es una noticia oficial de Facepunch sobre mejoras directas en la estabilidad de Rust+ y solución de problemas con servidores moddeados, información muy útil para toda la comunidad de Rust."
     },
     {
-      "post_id": "2131040824838570415",
+      "post_id": "2133954060810428797",
       "score": 85,
-      "category": "event",
+      "category": "update",
       "priority": "high",
-      "recommended_action": "repost",
-      "reason": "Anuncia el wipe de servidores importantes de Rust en español (Vanilla Main, Solo Only y Modded x5), incluyendo un posible cierre definitivo del x5, lo cual es de gran interés para la comunidad hispanohablante."
-    },
-    {
-      "post_id": "2133563836531654686",
-      "score": 85,
-      "category": "event",
-      "priority": "high",
-      "recommended_action": "repost",
-      "reason": "Anuncia el inicio de un evento de Rust (NaviRust) con drops activos, lo cual es de gran interés para la comunidad y relevante para un creador de contenido de Rust."
+      "recommended_action": "reply",
+      "reason": "Trata sobre el nuevo motor gráfico Ferrite y la mejora de FPS en Rust. Es un tema técnico de gran relevancia que permite aportar opinión o experiencia propia."
     },
     {
       "post_id": "2133291706195816892",
@@ -99,6 +99,14 @@
       "priority": "high",
       "recommended_action": "reply",
       "reason": "Retweet del post oficial del aniversario de Rust por una cuenta de la comunidad, excelente oportunidad para saludar por el aniversario desde la perspectiva de CalaveraGaming."
+    },
+    {
+      "post_id": "2134157834480955508",
+      "score": 75,
+      "category": "discussion",
+      "priority": "high",
+      "recommended_action": "reply",
+      "reason": "Comentario directo sobre el rendimiento del nuevo motor gráfico de Rust con cifras exageradas. Excelente oportunidad para interactuar y debatir sobre rendimiento con la comunidad."
     },
     {
       "post_id": "2133640900698055045",
@@ -173,20 +181,12 @@
       "reason": "Trata sobre polémicas de eventos y creadores en la comunidad hispana, pero al ser un RT con poco contexto directo del creador, no ofrece una oportunidad clara de aporte constructivo."
     },
     {
-      "post_id": "2132829772698804374",
+      "post_id": "2133963768996798601",
       "score": 50,
       "category": "creator",
       "priority": "medium",
       "recommended_action": "ignore",
-      "reason": "Es un tuit promocional de directo de otro creador jugando Rust, sin aportar una novedad crítica o disparador de debate profundo."
-    },
-    {
-      "post_id": "2133203297460687039",
-      "score": 45,
-      "category": "community",
-      "priority": "medium",
-      "recommended_action": "reply",
-      "reason": "Es un post de un usuario disfrutando de Rust con una imagen, ideal para que CalaveraGaming responda compartiendo también su experiencia o generando comunidad."
+      "reason": "Publicación genérica de un creador farmeando drops en Kick. Aporta poca sustancia informativa más allá de la temporada de drops."
     },
     {
       "post_id": "2132806118451696029",
@@ -221,6 +221,14 @@
       "reason": "Creación ingeniosa dentro del juego por parte de un creador."
     },
     {
+      "post_id": "2134152209864466690",
+      "score": 35,
+      "category": "community",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "Mención críptica o interna sobre un jugador (shelao) sin contexto técnico o de valor general para el nicho de Rust de CalaveraGaming."
+    },
+    {
       "post_id": "2102836402421387646",
       "score": 30,
       "category": "event",
@@ -229,20 +237,20 @@
       "reason": "Anuncio del evento Rust Isles por Abe."
     },
     {
+      "post_id": "2134143100452798959",
+      "score": 30,
+      "category": "community",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "Comentario aislado sobre eventos de stream o streamers sin relación directa con mecánicas, actualizaciones o contenido profundo de Rust."
+    },
+    {
       "post_id": "2119206284591591697",
       "score": 28,
       "category": "other",
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Retweet genérico sin contexto claro en el texto."
-    },
-    {
-      "post_id": "2132856874769035322",
-      "score": 25,
-      "category": "community",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Agradecimientos generales sobre clips y TikToks de streams, sin mención específica a Rust ni relevancia directa para el nicho."
     },
     {
       "post_id": "2132946822578499922",
@@ -275,14 +283,6 @@
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Retweet de contenido exterior o ambiguo."
-    },
-    {
-      "post_id": "2131542295866753202",
-      "score": 10,
-      "category": "other",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Retweet genérico de Kick deseando felices fiestas, sin relación directa con el contenido de Rust."
     },
     {
       "post_id": "2130360628682400094",
