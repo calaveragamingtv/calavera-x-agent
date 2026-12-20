@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T14:14:21.363147+00:00",
-  "total": 232,
+  "updated_at": "2026-12-20T18:07:59.841012+00:00",
+  "total": 234,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1625,6 +1625,20 @@
       "score": 35,
       "category": "other",
       "reason": "La publicación contiene únicamente una imagen adjunta sin texto ni información que justifique otorgar un Like."
+    },
+    "2134690444260889071": {
+      "post_id": "2134690444260889071",
+      "should_like": true,
+      "score": 95,
+      "category": "kick",
+      "reason": "La publicación contiene un enlace válido a Kick (kick.com), cumpliendo con la prioridad para oportunidades de relación con creadores."
+    },
+    "2134695348350185902": {
+      "post_id": "2134695348350185902",
+      "should_like": true,
+      "score": 85,
+      "category": "rust",
+      "reason": "Es un anuncio oficial del juego Rust sobre su oferta navideña, aportando información relevante y entretenida para la comunidad."
     }
   }
 }

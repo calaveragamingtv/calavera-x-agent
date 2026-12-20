@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-20T14:14:19.708247+00:00",
+  "analyzed_at": "2026-12-20T18:07:58.889333+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
@@ -37,14 +37,6 @@
       "reason": "Anuncio oficial de Facepunch sobre los Twitch Drops navideños de Rust (Rustmas). Información esencial y de alto impacto para la comunidad que CalaveraGaming debe difundir."
     },
     {
-      "post_id": "2132490708497960992",
-      "score": 92,
-      "category": "official_news",
-      "priority": "high",
-      "recommended_action": "repost",
-      "reason": "Es un anuncio oficial directo de la cuenta de Rust sobre una nueva suscripción y objetos exclusivos (Founder's Doors), lo cual es de máxima relevancia para la comunidad y los creadores de contenido del juego."
-    },
-    {
       "post_id": "2128549837696102767",
       "score": 90,
       "category": "official_news",
@@ -59,6 +51,14 @@
       "priority": "high",
       "recommended_action": "repost",
       "reason": "Anuncio oficial de Facepunch sobre los Drops de Rustmas en Kicked, contenido esencial para la comunidad y creadores de Rust."
+    },
+    {
+      "post_id": "2134695348350185902",
+      "score": 85,
+      "category": "official_news",
+      "priority": "high",
+      "recommended_action": "repost",
+      "reason": "Anuncio oficial de Facepunch sobre la oferta de invierno de Rust y sus DLCs con hasta 50% de descuento. Es una excelente oportunidad para compartir en la cuenta de CalaveraGaming y movilizar a la comunidad."
     },
     {
       "post_id": "2133291706195816892",
@@ -189,6 +189,14 @@
       "reason": "Es un post de un creador relacionado con Rust expresando frustración y dudas sobre seguir jugando o stremeando el juego. Para CalaveraGaming, que es un creador de contenido de Rust, representa una oportunidad de mostrar empatía, apoyar a un colega del ecosistema y generar conversación genuina en la comunidad."
     },
     {
+      "post_id": "2134690444260889071",
+      "score": 45,
+      "category": "creator",
+      "priority": "medium",
+      "recommended_action": "ignore",
+      "reason": "Un creador anunciando sus directos y drops navideños. Está relacionado con Rust, pero al ser autopromoción directa de otro canal, el valor de interacción o aporte para CalaveraGaming es bajo."
+    },
+    {
       "post_id": "2107596052765299159",
       "score": 40,
       "category": "creator",
@@ -307,14 +315,6 @@
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Contenido sobre streamers generales (Rubius y Spreen) en Argentina sin relación directa con el juego Rust."
-    },
-    {
-      "post_id": "2132188601047773277",
-      "score": 5,
-      "category": "other",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Publicación completamente ajena al videojuego Rust y al contenido de gaming, enfocada en un stream de Luzu."
     }
   ]
 }
