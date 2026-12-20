@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-19",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "totals": {
+    "like": 3,
+    "reply": 2,
+    "repost": 2,
+    "analyzed": 8,
+    "failed": 0,
+    "drafted": 0,
+    "interactions": 7
+  },
+  "actions": {
+    "like": [
+      {
+        "post_id": "2133954060810428797",
+        "author": "RustSpain_com",
+        "text": "NUEVO motor gráfico para Rust. Probamos Ferrite +FPS\nYa en Directo en Twitch y Kick.\nhttps://t.co/7uapTNJlA5\nhttps://t.co/cTqyq4kgWs",
+        "post_url": "https://x.com/RustSpain_com/status/2133954060810428797",
+        "action_url": "https://x.com/RustSpain_com/status/2133954060810428797",
+        "completed_at": "03:06:19",
+        "reply_text": null
+      },
+      {
+        "post_id": "2133940379086962715",
+        "author": "playrust",
+        "text": "Happy Rustmas! 🎄☢️💧\n\nCelebrate by tuning in to Rust on Twitch and earning exclusive festive Drops.\n\nSync your account here: https://t.co/Dazxq5qVAv https://t.co/QlruWnjsCw",
+        "post_url": "https://x.com/playrust/status/2133940379086962715",
+        "action_url": "https://x.com/playrust/status/2133940379086962715",
+        "completed_at": "03:06:21",
+        "reply_text": null
+      },
+      {
+        "post_id": "2133963768996798601",
+        "author": "deowasd",
+        "text": "FARM KICK DROPS HERE, LONG STREAM 🎁DROPS🎁https://t.co/pcHbgAfBMs RUST NEVER DIES",
+        "post_url": "https://x.com/deowasd/status/2133963768996798601",
+        "action_url": "https://x.com/deowasd/status/2133963768996798601",
+        "completed_at": "03:06:20",
+        "reply_text": null
+      }
+    ],
+    "reply": [
+      {
+        "post_id": "2133954060810428797",
+        "author": "RustSpain_com",
+        "text": "NUEVO motor gráfico para Rust. Probamos Ferrite +FPS\nYa en Directo en Twitch y Kick.\nhttps://t.co/7uapTNJlA5\nhttps://t.co/cTqyq4kgWs",
+        "post_url": "https://x.com/RustSpain_com/status/2133954060810428797",
+        "action_url": "https://x.com/i/status/2134168418341527923",
+        "completed_at": "03:06:16",
+        "reply_text": "Se nota un montón en los monumentos más pesados, ojalá le dé un respiro a las PC más humildes del sv"
+      },
+      {
+        "post_id": "2134157834480955508",
+        "author": "deowasd",
+        "text": "Probe el nuevo motor de rust y me va a 728 fps",
+        "post_url": "https://x.com/deowasd/status/2134157834480955508",
+        "action_url": "https://x.com/i/status/2134168421755658734",
+        "completed_at": "03:06:17",
+        "reply_text": "Bastante bien para que te explote la base a los cinco minutos igual jajaja"
+      }
+    ],
+    "repost": [
+      {
+        "post_id": "2133940379086962715",
+        "author": "playrust",
+        "text": "Happy Rustmas! 🎄☢️💧\n\nCelebrate by tuning in to Rust on Twitch and earning exclusive festive Drops.\n\nSync your account here: https://t.co/Dazxq5qVAv https://t.co/QlruWnjsCw",
+        "post_url": "https://x.com/playrust/status/2133940379086962715",
+        "action_url": "https://x.com/playrust/status/2133940379086962715",
+        "completed_at": "03:06:18",
+        "reply_text": null
+      },
+      {
+        "post_id": "2134302764993802488",
+        "author": "playrust",
+        "text": "Santa's not the only one dropping loot this Rustmas. 🎅☢️🟩\n\nHead over to KICK to earn some festive Drops.\n\nSync your account here: https://t.co/KrcergJnaK https://t.co/WbX22IKw4F",
+        "post_url": "https://x.com/playrust/status/2134302764993802488",
+        "action_url": "https://x.com/playrust/status/2134302764993802488",
+        "completed_at": "15:02:40",
+        "reply_text": null
+      }
+    ]
+  }
+}
