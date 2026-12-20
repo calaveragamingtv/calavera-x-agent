@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T18:02:39.347169+00:00",
-  "total": 226,
+  "updated_at": "2026-12-20T14:14:21.363147+00:00",
+  "total": 232,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1583,6 +1583,48 @@
       "score": 90,
       "category": "kick",
       "reason": "La publicación contiene un enlace directo y válido a Kick (kick.com/DEOWASD), aplicando la prioridad para plataformas de contenido de streaming."
+    },
+    "2134360975168164103": {
+      "post_id": "2134360975168164103",
+      "should_like": true,
+      "score": 90,
+      "category": "kick",
+      "reason": "La publicación incluye un enlace válido a la plataforma Kick (kick.com/agustabell212), cumpliendo con la prioridad establecida."
+    },
+    "2134370268214657481": {
+      "post_id": "2134370268214657481",
+      "should_like": true,
+      "score": 90,
+      "category": "kick",
+      "reason": "La publicación incluye un enlace válido a la plataforma Kick (kick.com/naze), cumpliendo con la prioridad establecida."
+    },
+    "2134469586263191838": {
+      "post_id": "2134469586263191838",
+      "should_like": true,
+      "score": 85,
+      "category": "rust",
+      "reason": "La publicación aporta valor genuino al mostrar una novedad procedural de CobaltMaps para construir en cuevas submarinas dentro del juego Rust."
+    },
+    "2134469588335407345": {
+      "post_id": "2134469588335407345",
+      "should_like": false,
+      "score": 35,
+      "category": "other",
+      "reason": "La publicación contiene únicamente una imagen adjunta sin texto ni contexto suficiente para aportar valor o justificar un Like."
+    },
+    "2134465396665114991": {
+      "post_id": "2134465396665114991",
+      "should_like": false,
+      "score": 35,
+      "category": "other",
+      "reason": "La publicación contiene únicamente una imagen adjunta sin texto que permita evaluar su contenido o relevancia."
+    },
+    "2134464914693693498": {
+      "post_id": "2134464914693693498",
+      "should_like": false,
+      "score": 35,
+      "category": "other",
+      "reason": "La publicación contiene únicamente una imagen adjunta sin texto ni información que justifique otorgar un Like."
     }
   }
 }

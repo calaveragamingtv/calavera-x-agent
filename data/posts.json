@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "updated_at": "2026-12-19T18:02:37.181261+00:00",
+  "updated_at": "2026-12-20T14:14:16.937826+00:00",
   "total": 39,
   "posts": [
     {
@@ -12,10 +12,10 @@
         "https://twitter.com/RustoriaServers/status/2102836402421387646/video/1"
       ],
       "created_at": "2026-09-23T19:04:01.000Z",
-      "replies": 76,
+      "replies": 75,
       "reposts": 123,
       "likes": 1238,
-      "views": 389137,
+      "views": 389376,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -35,7 +35,7 @@
       "replies": 5,
       "reposts": 8,
       "likes": 120,
-      "views": 24169,
+      "views": 24172,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -90,8 +90,8 @@
       "created_at": "2026-12-03T18:45:57.000Z",
       "replies": 2,
       "reposts": 0,
-      "likes": 6,
-      "views": 2246,
+      "likes": 7,
+      "views": 2250,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -109,7 +109,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 6,
-      "views": 2319,
+      "views": 2322,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -130,7 +130,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 3,
-      "views": 1693,
+      "views": 1696,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -151,7 +151,7 @@
       "replies": 0,
       "reposts": 2,
       "likes": 35,
-      "views": 7880,
+      "views": 7883,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -189,7 +189,7 @@
       "replies": 2,
       "reposts": 2,
       "likes": 7,
-      "views": 835,
+      "views": 846,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -198,19 +198,18 @@
       ]
     },
     {
-      "id": "2133954060810428797",
+      "id": "2134469586263191838",
       "author_id": "779120759000137728",
-      "text": "NUEVO motor gráfico para Rust. Probamos Ferrite +FPS\nYa en Directo en Twitch y Kick.\nhttps://t.co/7uapTNJlA5\nhttps://t.co/cTqyq4kgWs",
-      "url": "https://x.com/RustSpain_com/status/2133954060810428797",
+      "text": "¿Alguien dijo cuevas submarinas para construir? Ya es posible generarlas proceduralmente con CobaltMaps. https://t.co/TOaLe3W29I",
+      "url": "https://x.com/RustSpain_com/status/2134469586263191838",
       "expanded_urls": [
-        "https://www.twitch.tv/rustspain",
-        "https://kick.com/rustspain"
+        "https://twitter.com/RustSpain_com/status/2134469586263191838/video/1"
       ],
-      "created_at": "2026-12-18T15:54:29.000Z",
+      "created_at": "2026-12-20T02:03:00.000Z",
       "replies": 1,
       "reposts": 0,
-      "likes": 6,
-      "views": 649,
+      "likes": 8,
+      "views": 1881,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -219,16 +218,18 @@
       ]
     },
     {
-      "id": "2132958351952675095",
+      "id": "2134469588335407345",
       "author_id": "779120759000137728",
-      "text": "¿Qué os faltaría por añadir o mejorar en un server de entrenamiento? 🤔",
-      "url": "https://x.com/RustSpain_com/status/2132958351952675095",
-      "expanded_urls": [],
-      "created_at": "2026-12-15T21:57:54.000Z",
-      "replies": 3,
+      "text": "https://t.co/snfescFrBY",
+      "url": "https://x.com/RustSpain_com/status/2134469588335407345",
+      "expanded_urls": [
+        "https://twitter.com/RustSpain_com/status/2134469588335407345/photo/1"
+      ],
+      "created_at": "2026-12-20T02:03:01.000Z",
+      "replies": 0,
       "reposts": 0,
-      "likes": 4,
-      "views": 848,
+      "likes": 1,
+      "views": 122,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -237,16 +238,18 @@
       ]
     },
     {
-      "id": "2132605536978018478",
+      "id": "2134465396665114991",
       "author_id": "779120759000137728",
-      "text": "RT @zonetvES: De verdad es necesario estar todo el rato desmereciendo a otros eventos y a compañeros? Es muy triste ver la situación.\n\nTodo…",
-      "url": "https://x.com/RustSpain_com/status/2132605536978018478",
-      "expanded_urls": [],
-      "created_at": "2026-12-14T22:35:56.000Z",
+      "text": "https://t.co/45JOJk7irp",
+      "url": "https://x.com/RustSpain_com/status/2134465396665114991",
+      "expanded_urls": [
+        "https://twitter.com/RustSpain_com/status/2134465396665114991/photo/1"
+      ],
+      "created_at": "2026-12-20T01:46:21.000Z",
       "replies": 0,
-      "reposts": 5,
+      "reposts": 0,
       "likes": 0,
-      "views": 22,
+      "views": 48,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -255,16 +258,18 @@
       ]
     },
     {
-      "id": "2131545091886227701",
+      "id": "2134464914693693498",
       "author_id": "779120759000137728",
-      "text": "RT @playrust: Thirteen years ago, Rust on PC was just a scrappy experiment. A bare-bones survival sandbox (with zombies!) where a rock, a t…",
-      "url": "https://x.com/RustSpain_com/status/2131545091886227701",
-      "expanded_urls": [],
-      "created_at": "2026-12-12T00:22:06.000Z",
+      "text": "https://t.co/XQoM6dutrP",
+      "url": "https://x.com/RustSpain_com/status/2134464914693693498",
+      "expanded_urls": [
+        "https://twitter.com/RustSpain_com/status/2134464914693693498/photo/1"
+      ],
+      "created_at": "2026-12-20T01:44:26.000Z",
       "replies": 0,
-      "reposts": 68,
+      "reposts": 0,
       "likes": 0,
-      "views": 18,
+      "views": 39,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -282,10 +287,10 @@
         "https://twitter.com/playrust/status/2134302764993802488/video/1"
       ],
       "created_at": "2026-12-19T15:00:07.000Z",
-      "replies": 2,
-      "reposts": 10,
-      "likes": 73,
-      "views": 7130,
+      "replies": 6,
+      "reposts": 18,
+      "likes": 193,
+      "views": 20835,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -304,9 +309,9 @@
       ],
       "created_at": "2026-12-18T15:00:07.000Z",
       "replies": 2,
-      "reposts": 23,
-      "likes": 142,
-      "views": 13194,
+      "reposts": 25,
+      "likes": 167,
+      "views": 15616,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -324,10 +329,10 @@
         "https://twitter.com/playrust/status/2133630879180202020/video/1"
       ],
       "created_at": "2026-12-17T18:30:17.000Z",
-      "replies": 17,
+      "replies": 16,
       "reposts": 23,
       "likes": 192,
-      "views": 19535,
+      "views": 20210,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -345,7 +350,7 @@
       "replies": 0,
       "reposts": 8,
       "likes": 0,
-      "views": 3246,
+      "views": 3265,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -366,7 +371,7 @@
       "replies": 23,
       "reposts": 5,
       "likes": 84,
-      "views": 20012,
+      "views": 20327,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -383,10 +388,10 @@
         "https://kick.com/DEOWASD"
       ],
       "created_at": "2026-12-19T15:30:46.000Z",
-      "replies": 0,
+      "replies": 1,
       "reposts": 0,
       "likes": 2,
-      "views": 142,
+      "views": 290,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -401,10 +406,10 @@
       "url": "https://x.com/deowasd/status/2134157834480955508",
       "expanded_urls": [],
       "created_at": "2026-12-19T05:24:13.000Z",
-      "replies": 4,
-      "reposts": 1,
-      "likes": 31,
-      "views": 3114,
+      "replies": 5,
+      "reposts": 3,
+      "likes": 48,
+      "views": 4460,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -419,10 +424,10 @@
       "url": "https://x.com/deowasd/status/2134152209864466690",
       "expanded_urls": [],
       "created_at": "2026-12-19T05:01:52.000Z",
-      "replies": 0,
+      "replies": 1,
       "reposts": 0,
-      "likes": 8,
-      "views": 558,
+      "likes": 9,
+      "views": 737,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -440,7 +445,7 @@
       "replies": 2,
       "reposts": 0,
       "likes": 30,
-      "views": 1324,
+      "views": 1477,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -460,7 +465,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 5,
-      "views": 274,
+      "views": 305,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -552,10 +557,30 @@
       "replies": 11,
       "reposts": 0,
       "likes": 33,
-      "views": 3069,
+      "views": 3071,
       "monitored_by": [
         {
           "account_id": "3085086228",
+          "account_type": "streamer"
+        }
+      ]
+    },
+    {
+      "id": "2134360975168164103",
+      "author_id": "736974333424369664",
+      "text": "ESTAMOS ON 🔴\n\nPues vamos al vicio de Sábado y el cuerpo lo sabe ....\n\nhttps://t.co/6f3pAsoWWB",
+      "url": "https://x.com/Agustabell212/status/2134360975168164103",
+      "expanded_urls": [
+        "https://kick.com/agustabell212"
+      ],
+      "created_at": "2026-12-19T18:51:25.000Z",
+      "replies": 0,
+      "reposts": 0,
+      "likes": 30,
+      "views": 1968,
+      "monitored_by": [
+        {
+          "account_id": "736974333424369664",
           "account_type": "streamer"
         }
       ]
@@ -569,10 +594,10 @@
         "https://kick.com/agustabell212"
       ],
       "created_at": "2026-12-16T21:12:43.000Z",
-      "replies": 0,
+      "replies": 1,
       "reposts": 2,
       "likes": 29,
-      "views": 2405,
+      "views": 2493,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -592,7 +617,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 31,
-      "views": 2895,
+      "views": 2940,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -610,7 +635,7 @@
       "replies": 68,
       "reposts": 8,
       "likes": 396,
-      "views": 78485,
+      "views": 78560,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -630,7 +655,7 @@
       "replies": 0,
       "reposts": 2,
       "likes": 27,
-      "views": 3284,
+      "views": 3297,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -639,21 +664,21 @@
       ]
     },
     {
-      "id": "2130360540061114517",
-      "author_id": "736974333424369664",
-      "text": "RT @MrxSoki: Los COD Points que os han quitado me los quedado yo HOHOHOHO https://t.co/WLF5EkOnT0",
-      "url": "https://x.com/Agustabell212/status/2130360540061114517",
+      "id": "2134370268214657481",
+      "author_id": "792712514429673472",
+      "text": "https://t.co/Z0lu8DX092 🎄RETO NAVIDEÑO!!!🎄 VENI A VERME YA EN DIRECTO",
+      "url": "https://x.com/nazegamingtv/status/2134370268214657481",
       "expanded_urls": [
-        "https://twitter.com/MrxSoki/status/2130295733752311960/photo/1"
+        "https://kick.com/naze"
       ],
-      "created_at": "2026-12-08T17:55:07.000Z",
+      "created_at": "2026-12-19T19:28:21.000Z",
       "replies": 0,
-      "reposts": 4,
-      "likes": 0,
-      "views": 503,
+      "reposts": 0,
+      "likes": 2,
+      "views": 195,
       "monitored_by": [
         {
-          "account_id": "736974333424369664",
+          "account_id": "792712514429673472",
           "account_type": "streamer"
         }
       ]
@@ -670,7 +695,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 8,
-      "views": 653,
+      "views": 710,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -688,7 +713,7 @@
       "replies": 5,
       "reposts": 1,
       "likes": 36,
-      "views": 1630,
+      "views": 1640,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -728,27 +753,7 @@
       "replies": 0,
       "reposts": 1,
       "likes": 13,
-      "views": 382,
-      "monitored_by": [
-        {
-          "account_id": "792712514429673472",
-          "account_type": "streamer"
-        }
-      ]
-    },
-    {
-      "id": "2132186699203547460",
-      "author_id": "792712514429673472",
-      "text": "PUDE CANTAR MINERO EN EL SHOW DE SPREEN Y RUBIUS ES UN SUEÑO CUMPLIDO @Rubiu5 @SpreenDMC https://t.co/shoUe3M3yJ",
-      "url": "https://x.com/nazegamingtv/status/2132186699203547460",
-      "expanded_urls": [
-        "https://twitter.com/nazegamingtv/status/2132186699203547460/video/1"
-      ],
-      "created_at": "2026-12-13T18:51:37.000Z",
-      "replies": 0,
-      "reposts": 0,
-      "likes": 84,
-      "views": 1407,
+      "views": 384,
       "monitored_by": [
         {
           "account_id": "792712514429673472",

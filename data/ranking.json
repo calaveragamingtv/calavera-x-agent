@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-19T18:02:38.356394+00:00",
+  "analyzed_at": "2026-12-20T14:14:19.708247+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
@@ -61,14 +61,6 @@
       "reason": "Anuncio oficial de Facepunch sobre los Drops de Rustmas en Kicked, contenido esencial para la comunidad y creadores de Rust."
     },
     {
-      "post_id": "2133954060810428797",
-      "score": 85,
-      "category": "update",
-      "priority": "high",
-      "recommended_action": "reply",
-      "reason": "Trata sobre el nuevo motor gráfico Ferrite y la mejora de FPS en Rust. Es un tema técnico de gran relevancia que permite aportar opinión o experiencia propia."
-    },
-    {
       "post_id": "2133291706195816892",
       "score": 85,
       "category": "event",
@@ -77,28 +69,20 @@
       "reason": "Anuncia un evento importante de Rust (NaviRust 2026) con premios en efectivo y transmisión en Kick, lo cual es altamente relevante para la comunidad hispanohablante del juego."
     },
     {
+      "post_id": "2134469586263191838",
+      "score": 82,
+      "category": "community",
+      "priority": "high",
+      "recommended_action": "repost",
+      "reason": "Trata sobre generación procedural de cuevas submarinas para construir usando CobaltMaps, un tema muy relevante, útil y de gran interés para la comunidad hispanohablante de Rust."
+    },
+    {
       "post_id": "2128561393993457668",
       "score": 75,
       "category": "update",
       "priority": "high",
       "recommended_action": "ignore",
       "reason": "Aviso directo de Rustafied sobre el lanzamiento del cliente y el inicio del wipe. Alta relevancia temporal pero menor capacidad de interacción original."
-    },
-    {
-      "post_id": "2132958351952675095",
-      "score": 75,
-      "category": "discussion",
-      "priority": "high",
-      "recommended_action": "reply",
-      "reason": "Es una pregunta directa sobre servidores de entrenamiento en Rust, ideal para que CalaveraGaming aporte su experiencia como creador de contenido y genere interacción con la comunidad hispanohablante."
-    },
-    {
-      "post_id": "2131545091886227701",
-      "score": 75,
-      "category": "official_news",
-      "priority": "high",
-      "recommended_action": "reply",
-      "reason": "Retweet del post oficial del aniversario de Rust por una cuenta de la comunidad, excelente oportunidad para saludar por el aniversario desde la perspectiva de CalaveraGaming."
     },
     {
       "post_id": "2134157834480955508",
@@ -163,14 +147,6 @@
       "priority": "medium",
       "recommended_action": "reply",
       "reason": "Mención sobre jugadores con miles de horas en la lineup de Rust Twitch Rivals, abre debate sobre el balance y grinders del juego."
-    },
-    {
-      "post_id": "2132605536978018478",
-      "score": 50,
-      "category": "discussion",
-      "priority": "medium",
-      "recommended_action": "ignore",
-      "reason": "Trata sobre polémicas de eventos y creadores en la comunidad hispana, pero al ser un RT con poco contexto directo del creador, no ofrece una oportunidad clara de aporte constructivo."
     },
     {
       "post_id": "2133963768996798601",
@@ -261,12 +237,28 @@
       "reason": "Es un aviso genérico de directo sin especificar que el contenido sea de Rust ('vicio de chill con la tropa'), por lo que aporta poco valor estratégico para una cuenta enfocada exclusivamente en el juego."
     },
     {
-      "post_id": "2132186699203547460",
-      "score": 25,
-      "category": "community",
+      "post_id": "2134469588335407345",
+      "score": 15,
+      "category": "other",
       "priority": "low",
       "recommended_action": "ignore",
-      "reason": "Menciona a creadores conocidos (Spreen y Rubius), pero el contenido principal trata sobre un evento musical y no guarda relación directa con Rust."
+      "reason": "La publicación contiene únicamente un enlace sin texto descriptivo ni contexto claro sobre Rust."
+    },
+    {
+      "post_id": "2134465396665114991",
+      "score": 15,
+      "category": "other",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "La publicación contiene únicamente un enlace sin texto descriptivo ni contexto claro sobre Rust."
+    },
+    {
+      "post_id": "2134464914693693498",
+      "score": 15,
+      "category": "other",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "La publicación contiene únicamente un enlace sin texto descriptivo ni contexto claro sobre Rust."
     },
     {
       "post_id": "2133309369584345298",
@@ -285,12 +277,28 @@
       "reason": "Retweet de contenido exterior o ambiguo."
     },
     {
+      "post_id": "2134360975168164103",
+      "score": 10,
+      "category": "creator",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "Anuncio de directo genérico sin mención explícita al juego Rust en el texto."
+    },
+    {
       "post_id": "2130360628682400094",
       "score": 10,
       "category": "other",
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Es un aviso de stream personal de un usuario, sin mención ni relación con Rust o contenido relevante para la comunidad."
+    },
+    {
+      "post_id": "2134370268214657481",
+      "score": 10,
+      "category": "creator",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "Anuncio de directo navideño genérico sin mención explícita al juego Rust en el texto."
     },
     {
       "post_id": "2133636527540367589",
@@ -307,14 +315,6 @@
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Publicación completamente ajena al videojuego Rust y al contenido de gaming, enfocada en un stream de Luzu."
-    },
-    {
-      "post_id": "2130360540061114517",
-      "score": 0,
-      "category": "other",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Es un retweet sobre Call of Duty (COD Points) totalmente ajeno a Rust y sin relevancia para la cuenta de CalaveraGaming."
     }
   ]
 }
