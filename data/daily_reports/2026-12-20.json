@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-20",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "totals": {
+    "like": 3,
+    "reply": 0,
+    "repost": 2,
+    "analyzed": 8,
+    "failed": 0,
+    "drafted": 0,
+    "interactions": 5
+  },
+  "actions": {
+    "like": [
+      {
+        "post_id": "2134310480089100486",
+        "author": "deowasd",
+        "text": "Фармите дропы на Kick — долгий стрим! 🎁DROPS🎁 https://t.co/pcHbgAfBMs Rust никогда не умирает",
+        "post_url": "https://x.com/deowasd/status/2134310480089100486",
+        "action_url": "https://x.com/deowasd/status/2134310480089100486",
+        "completed_at": "11:14:25",
+        "reply_text": null
+      },
+      {
+        "post_id": "2134360975168164103",
+        "author": "Agustabell212",
+        "text": "ESTAMOS ON 🔴\n\nPues vamos al vicio de Sábado y el cuerpo lo sabe ....\n\nhttps://t.co/6f3pAsoWWB",
+        "post_url": "https://x.com/Agustabell212/status/2134360975168164103",
+        "action_url": "https://x.com/Agustabell212/status/2134360975168164103",
+        "completed_at": "11:14:23",
+        "reply_text": null
+      },
+      {
+        "post_id": "2134370268214657481",
+        "author": "nazegamingtv",
+        "text": "https://t.co/Z0lu8DX092 🎄RETO NAVIDEÑO!!!🎄 VENI A VERME YA EN DIRECTO",
+        "post_url": "https://x.com/nazegamingtv/status/2134370268214657481",
+        "action_url": "https://x.com/nazegamingtv/status/2134370268214657481",
+        "completed_at": "11:14:26",
+        "reply_text": null
+      }
+    ],
+    "reply": [],
+    "repost": [
+      {
+        "post_id": "2134469586263191838",
+        "author": "RustSpain_com",
+        "text": "¿Alguien dijo cuevas submarinas para construir? Ya es posible generarlas proceduralmente con CobaltMaps. https://t.co/TOaLe3W29I",
+        "post_url": "https://x.com/RustSpain_com/status/2134469586263191838",
+        "action_url": "https://x.com/RustSpain_com/status/2134469586263191838",
+        "completed_at": "11:14:22",
+        "reply_text": null
+      },
+      {
+        "post_id": "2134695348350185902",
+        "author": "playrust",
+        "text": "Nothing says Christmas like gifting your friends thousands of hours of chaos and permanent trust issues. 🎁☢️🫂\n\nRust and all Steam DLC are now discounted up to 50% off as part of the Steam Winter Sale!\n\nGet your copy here: https://t.co/23R2SVePPR https://t.co/fu2rED8yog",
+        "post_url": "https://x.com/playrust/status/2134695348350185902",
+        "action_url": "https://x.com/playrust/status/2134695348350185902",
+        "completed_at": "15:08:00",
+        "reply_text": null
+      }
+    ]
+  }
+}
