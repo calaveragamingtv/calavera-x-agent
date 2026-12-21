@@ -11,7 +11,7 @@
     "replies": 75,
     "reposts": 123,
     "likes": 1238,
-    "views": 389407,
+    "views": 389506,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -31,7 +31,7 @@
     "replies": 5,
     "reposts": 8,
     "likes": 120,
-    "views": 24174,
+    "views": 24183,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -87,7 +87,7 @@
     "replies": 2,
     "reposts": 0,
     "likes": 7,
-    "views": 2252,
+    "views": 2257,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -105,7 +105,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 6,
-    "views": 2324,
+    "views": 2329,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -126,7 +126,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 3,
-    "views": 1698,
+    "views": 1703,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -147,7 +147,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 35,
-    "views": 7885,
+    "views": 7889,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -185,7 +185,7 @@
     "replies": 2,
     "reposts": 2,
     "likes": 7,
-    "views": 849,
+    "views": 856,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -202,10 +202,28 @@
       "https://twitter.com/RustSpain_com/status/2134469586263191838/video/1"
     ],
     "created_at": "2026-12-20T02:03:00.000Z",
-    "replies": 1,
+    "replies": 2,
     "reposts": 2,
-    "likes": 12,
-    "views": 2848,
+    "likes": 19,
+    "views": 3963,
+    "monitored_by": [
+      {
+        "account_id": "779120759000137728",
+        "account_type": "server"
+      }
+    ]
+  },
+  {
+    "id": "2134744178076586081",
+    "author_id": "779120759000137728",
+    "text": "@ElWasabiTM seguro que te gustaría esto 😏",
+    "url": "https://x.com/RustSpain_com/status/2134744178076586081",
+    "expanded_urls": [],
+    "created_at": "2026-12-20T20:14:08.000Z",
+    "replies": 0,
+    "reposts": 0,
+    "likes": 1,
+    "views": 62,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -225,7 +243,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 1,
-    "views": 152,
+    "views": 183,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -245,27 +263,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 0,
-    "views": 53,
-    "monitored_by": [
-      {
-        "account_id": "779120759000137728",
-        "account_type": "server"
-      }
-    ]
-  },
-  {
-    "id": "2134464914693693498",
-    "author_id": "779120759000137728",
-    "text": "https://t.co/XQoM6dutrP",
-    "url": "https://x.com/RustSpain_com/status/2134464914693693498",
-    "expanded_urls": [
-      "https://twitter.com/RustSpain_com/status/2134464914693693498/photo/1"
-    ],
-    "created_at": "2026-12-20T01:44:26.000Z",
-    "replies": 0,
-    "reposts": 0,
-    "likes": 0,
-    "views": 44,
+    "views": 61,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -283,10 +281,10 @@
       "https://twitter.com/playrust/status/2134695348350185902/video/1"
     ],
     "created_at": "2026-12-20T17:00:06.000Z",
-    "replies": 3,
-    "reposts": 6,
-    "likes": 42,
-    "views": 4750,
+    "replies": 7,
+    "reposts": 18,
+    "likes": 114,
+    "views": 12790,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -304,10 +302,10 @@
       "https://twitter.com/playrust/status/2134302764993802488/video/1"
     ],
     "created_at": "2026-12-19T15:00:07.000Z",
-    "replies": 6,
-    "reposts": 18,
-    "likes": 198,
-    "views": 21807,
+    "replies": 7,
+    "reposts": 19,
+    "likes": 202,
+    "views": 23406,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -327,8 +325,8 @@
     "created_at": "2026-12-18T15:00:07.000Z",
     "replies": 2,
     "reposts": 26,
-    "likes": 169,
-    "views": 15867,
+    "likes": 168,
+    "views": 16301,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -349,7 +347,7 @@
     "replies": 16,
     "reposts": 24,
     "likes": 194,
-    "views": 20339,
+    "views": 20642,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -367,7 +365,7 @@
     "replies": 0,
     "reposts": 8,
     "likes": 0,
-    "views": 3272,
+    "views": 3291,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -386,8 +384,8 @@
     "created_at": "2026-12-19T15:30:46.000Z",
     "replies": 1,
     "reposts": 0,
-    "likes": 3,
-    "views": 302,
+    "likes": 4,
+    "views": 328,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -404,8 +402,8 @@
     "created_at": "2026-12-19T05:24:13.000Z",
     "replies": 5,
     "reposts": 3,
-    "likes": 50,
-    "views": 4549,
+    "likes": 51,
+    "views": 4764,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -423,7 +421,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 9,
-    "views": 752,
+    "views": 788,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -440,8 +438,8 @@
     "created_at": "2026-12-19T04:25:40.000Z",
     "replies": 2,
     "reposts": 0,
-    "likes": 30,
-    "views": 1496,
+    "likes": 31,
+    "views": 1547,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -461,7 +459,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 5,
-    "views": 311,
+    "views": 316,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -499,7 +497,7 @@
     "replies": 2,
     "reposts": 0,
     "likes": 6,
-    "views": 612,
+    "views": 618,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -553,7 +551,7 @@
     "replies": 11,
     "reposts": 0,
     "likes": 33,
-    "views": 3071,
+    "views": 3076,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -572,8 +570,8 @@
     "created_at": "2026-12-19T18:51:25.000Z",
     "replies": 0,
     "reposts": 1,
-    "likes": 32,
-    "views": 2072,
+    "likes": 34,
+    "views": 2235,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -592,8 +590,8 @@
     "created_at": "2026-12-16T21:12:43.000Z",
     "replies": 1,
     "reposts": 2,
-    "likes": 29,
-    "views": 2515,
+    "likes": 30,
+    "views": 2569,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -613,7 +611,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 31,
-    "views": 2955,
+    "views": 2987,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -631,7 +629,7 @@
     "replies": 68,
     "reposts": 8,
     "likes": 396,
-    "views": 78571,
+    "views": 78597,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -651,7 +649,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 27,
-    "views": 3298,
+    "views": 3303,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -670,8 +668,8 @@
     "created_at": "2026-12-20T16:40:37.000Z",
     "replies": 1,
     "reposts": 0,
-    "likes": 1,
-    "views": 66,
+    "likes": 4,
+    "views": 120,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -691,7 +689,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 3,
-    "views": 201,
+    "views": 212,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -711,7 +709,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 8,
-    "views": 724,
+    "views": 767,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -729,7 +727,7 @@
     "replies": 5,
     "reposts": 1,
     "likes": 36,
-    "views": 1642,
+    "views": 1653,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -749,7 +747,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 6,
-    "views": 434,
+    "views": 437,
     "monitored_by": [
       {
         "account_id": "792712514429673472",

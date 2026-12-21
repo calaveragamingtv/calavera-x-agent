@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T18:07:59.841012+00:00",
-  "total": 234,
+  "updated_at": "2026-12-21T06:05:21.158900+00:00",
+  "total": 235,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1639,6 +1639,13 @@
       "score": 85,
       "category": "rust",
       "reason": "Es un anuncio oficial del juego Rust sobre su oferta navideña, aportando información relevante y entretenida para la comunidad."
+    },
+    "2134744178076586081": {
+      "post_id": "2134744178076586081",
+      "should_like": false,
+      "score": 60,
+      "category": "rust",
+      "reason": "La publicación menciona la comunidad de Rust y etiqueta a un usuario, pero no aporta suficiente valor por sí sola ni incluye enlaces prioritarios para justificar un Like."
     }
   }
 }

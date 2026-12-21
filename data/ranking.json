@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-20T18:07:58.889333+00:00",
+  "analyzed_at": "2026-12-21T06:05:20.244856+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
@@ -157,6 +157,14 @@
       "reason": "Publicación genérica de un creador farmeando drops en Kick. Aporta poca sustancia informativa más allá de la temporada de drops."
     },
     {
+      "post_id": "2134744178076586081",
+      "score": 45,
+      "category": "community",
+      "priority": "medium",
+      "recommended_action": "ignore",
+      "reason": "Es una mención directa en la comunidad hispana de Rust (RustSpain), pero el contenido del texto es una mención personal a otro usuario sin aportar información sobre el juego, actualizaciones o debate general."
+    },
+    {
       "post_id": "2134310480089100486",
       "score": 45,
       "category": "creator",
@@ -254,14 +262,6 @@
     },
     {
       "post_id": "2134465396665114991",
-      "score": 15,
-      "category": "other",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "La publicación contiene únicamente un enlace sin texto descriptivo ni contexto claro sobre Rust."
-    },
-    {
-      "post_id": "2134464914693693498",
       "score": 15,
       "category": "other",
       "priority": "low",
