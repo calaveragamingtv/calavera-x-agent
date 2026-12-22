@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T10:10:51.846764+00:00",
-  "total": 239,
+  "updated_at": "2026-12-22T14:14:27.228642+00:00",
+  "total": 240,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1674,6 +1674,13 @@
       "score": 50,
       "category": "community",
       "reason": "Es un retweet de contenido ajeno sin aportar valor adicional propio ni generar una interacción directa relevante en este perfil."
+    },
+    "2135350793691705403": {
+      "post_id": "2135350793691705403",
+      "should_like": false,
+      "score": 45,
+      "category": "other",
+      "reason": "La publicación es un retweet genérico que solo contiene un enlace a una imagen multimedia sin texto descriptivo, aportando escaso valor o contexto para una interacción genuina."
     }
   }
 }

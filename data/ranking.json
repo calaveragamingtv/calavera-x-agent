@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-22T10:10:49.992561+00:00",
+  "analyzed_at": "2026-12-22T14:14:20.541065+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
@@ -139,14 +139,6 @@
       "priority": "medium",
       "recommended_action": "reply",
       "reason": "Reflexión sobre el estado actual de los viewers de Rust en Twitch y Kick (mencionando eventos tipo Rivals). Muy relevante para debatir sobre la salud del juego como creador de contenido."
-    },
-    {
-      "post_id": "2130653133869080961",
-      "score": 58,
-      "category": "community",
-      "priority": "medium",
-      "recommended_action": "reply",
-      "reason": "Mención sobre jugadores con miles de horas en la lineup de Rust Twitch Rivals, abre debate sobre el balance y grinders del juego."
     },
     {
       "post_id": "2135077318909694363",
@@ -315,6 +307,14 @@
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Contenido sobre streamers generales (Rubius y Spreen) en Argentina sin relación directa con el juego Rust."
+    },
+    {
+      "post_id": "2135350793691705403",
+      "score": 5,
+      "category": "other",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "La publicación es un RT sin contexto claro, sin texto explícito relacionado con Rust y con un enlace multimedia que no demuestra relevancia para la comunidad de CalaveraGaming."
     }
   ]
 }

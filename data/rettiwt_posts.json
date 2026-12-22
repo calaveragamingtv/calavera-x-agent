@@ -11,7 +11,7 @@
     "replies": 75,
     "reposts": 123,
     "likes": 1238,
-    "views": 389703,
+    "views": 389727,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -31,7 +31,7 @@
     "replies": 5,
     "reposts": 8,
     "likes": 120,
-    "views": 24192,
+    "views": 24195,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -185,7 +185,7 @@
     "replies": 2,
     "reposts": 2,
     "likes": 7,
-    "views": 863,
+    "views": 864,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -203,7 +203,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 4,
-    "views": 426,
+    "views": 456,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -223,7 +223,7 @@
     "replies": 3,
     "reposts": 2,
     "likes": 22,
-    "views": 4198,
+    "views": 4207,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -241,7 +241,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 1,
-    "views": 94,
+    "views": 99,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -261,7 +261,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 1,
-    "views": 195,
+    "views": 196,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -280,9 +280,9 @@
     ],
     "created_at": "2026-12-20T17:00:06.000Z",
     "replies": 9,
-    "reposts": 24,
-    "likes": 151,
-    "views": 20619,
+    "reposts": 25,
+    "likes": 158,
+    "views": 21173,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -303,7 +303,7 @@
     "replies": 7,
     "reposts": 20,
     "likes": 211,
-    "views": 24996,
+    "views": 25104,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -324,7 +324,7 @@
     "replies": 2,
     "reposts": 26,
     "likes": 168,
-    "views": 17002,
+    "views": 17080,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -345,7 +345,7 @@
     "replies": 16,
     "reposts": 23,
     "likes": 194,
-    "views": 21179,
+    "views": 21231,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -363,7 +363,7 @@
     "replies": 0,
     "reposts": 8,
     "likes": 0,
-    "views": 3310,
+    "views": 3314,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -378,10 +378,10 @@
     "url": "https://x.com/deowasd/status/2135077318909694363",
     "expanded_urls": [],
     "created_at": "2026-12-21T18:17:55.000Z",
-    "replies": 1,
+    "replies": 2,
     "reposts": 0,
     "likes": 21,
-    "views": 2395,
+    "views": 2495,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -401,7 +401,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 4,
-    "views": 365,
+    "views": 369,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -418,8 +418,8 @@
     "created_at": "2026-12-19T05:24:13.000Z",
     "replies": 5,
     "reposts": 3,
-    "likes": 51,
-    "views": 4859,
+    "likes": 53,
+    "views": 4874,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -437,7 +437,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 9,
-    "views": 806,
+    "views": 809,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -455,10 +455,30 @@
     "replies": 2,
     "reposts": 0,
     "likes": 31,
-    "views": 1573,
+    "views": 1576,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
+        "account_type": "streamer"
+      }
+    ]
+  },
+  {
+    "id": "2135350793691705403",
+    "author_id": "3085086228",
+    "text": "RT @SadcatPF: https://t.co/7ZtJvyNR0u",
+    "url": "https://x.com/Karinios0/status/2135350793691705403",
+    "expanded_urls": [
+      "https://twitter.com/SadcatPF/status/2135238132778037485/photo/1"
+    ],
+    "created_at": "2026-12-22T12:24:36.000Z",
+    "replies": 0,
+    "reposts": 37118,
+    "likes": 0,
+    "views": 0,
+    "monitored_by": [
+      {
+        "account_id": "3085086228",
         "account_type": "streamer"
       }
     ]
@@ -527,25 +547,7 @@
     "expanded_urls": [],
     "created_at": "2026-12-09T22:26:29.000Z",
     "replies": 0,
-    "reposts": 65,
-    "likes": 0,
-    "views": 0,
-    "monitored_by": [
-      {
-        "account_id": "3085086228",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
-    "id": "2130653133869080961",
-    "author_id": "3085086228",
-    "text": "RT @bloomerr_: Looking at Rust Twitch Rivals lineup, and people who put thousands of hours grinding like @toofreezyy @ezbompany1 @iRiskpvp…",
-    "url": "https://x.com/Karinios0/status/2130653133869080961",
-    "expanded_urls": [],
-    "created_at": "2026-12-09T13:17:47.000Z",
-    "replies": 0,
-    "reposts": 4,
+    "reposts": 64,
     "likes": 0,
     "views": 0,
     "monitored_by": [
@@ -567,7 +569,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 35,
-    "views": 2403,
+    "views": 2418,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -587,7 +589,7 @@
     "replies": 1,
     "reposts": 2,
     "likes": 30,
-    "views": 2651,
+    "views": 2661,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -607,7 +609,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 31,
-    "views": 3040,
+    "views": 3046,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -625,7 +627,7 @@
     "replies": 68,
     "reposts": 8,
     "likes": 396,
-    "views": 78654,
+    "views": 78659,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -645,7 +647,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 27,
-    "views": 3314,
+    "views": 3315,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -664,8 +666,8 @@
     "created_at": "2026-12-21T14:52:43.000Z",
     "replies": 3,
     "reposts": 6,
-    "likes": 145,
-    "views": 4127,
+    "likes": 152,
+    "views": 4325,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -685,7 +687,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 5,
-    "views": 198,
+    "views": 202,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -725,7 +727,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 8,
-    "views": 849,
+    "views": 858,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
