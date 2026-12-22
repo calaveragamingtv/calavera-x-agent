@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-21",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "totals": {
+    "like": 3,
+    "reply": 0,
+    "repost": 0,
+    "analyzed": 1,
+    "failed": 0,
+    "drafted": 0,
+    "interactions": 3
+  },
+  "actions": {
+    "like": [
+      {
+        "post_id": "2134302764993802488",
+        "author": "playrust",
+        "text": "Santa's not the only one dropping loot this Rustmas. 🎅☢️🟩\n\nHead over to KICK to earn some festive Drops.\n\nSync your account here: https://t.co/KrcergJnaK https://t.co/WbX22IKw4F",
+        "post_url": "https://x.com/playrust/status/2134302764993802488",
+        "action_url": "https://x.com/playrust/status/2134302764993802488",
+        "completed_at": "03:05:23",
+        "reply_text": null
+      },
+      {
+        "post_id": "2134469586263191838",
+        "author": "RustSpain_com",
+        "text": "¿Alguien dijo cuevas submarinas para construir? Ya es posible generarlas proceduralmente con CobaltMaps. https://t.co/TOaLe3W29I",
+        "post_url": "https://x.com/RustSpain_com/status/2134469586263191838",
+        "action_url": "https://x.com/RustSpain_com/status/2134469586263191838",
+        "completed_at": "03:05:24",
+        "reply_text": null
+      },
+      {
+        "post_id": "2134690444260889071",
+        "author": "nazegamingtv",
+        "text": "https://t.co/Z0lu8DX092 DROPS ON!!! RETO NAVIDEÑO!!! VENI A VERME YA EN DIRECTO",
+        "post_url": "https://x.com/nazegamingtv/status/2134690444260889071",
+        "action_url": "https://x.com/nazegamingtv/status/2134690444260889071",
+        "completed_at": "03:05:22",
+        "reply_text": null
+      }
+    ],
+    "reply": [],
+    "repost": []
+  }
+}
