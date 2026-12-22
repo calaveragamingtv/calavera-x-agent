@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "updated_at": "2026-12-21T10:03:34.155930+00:00",
+  "updated_at": "2026-12-22T10:10:48.092864+00:00",
   "total": 39,
   "posts": [
     {
@@ -15,7 +15,7 @@
       "replies": 75,
       "reposts": 123,
       "likes": 1238,
-      "views": 389529,
+      "views": 389703,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -35,7 +35,7 @@
       "replies": 5,
       "reposts": 8,
       "likes": 120,
-      "views": 24183,
+      "views": 24192,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -91,7 +91,7 @@
       "replies": 2,
       "reposts": 0,
       "likes": 7,
-      "views": 2257,
+      "views": 2272,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -109,7 +109,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 6,
-      "views": 2329,
+      "views": 2343,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -130,7 +130,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 3,
-      "views": 1703,
+      "views": 1718,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -151,7 +151,7 @@
       "replies": 0,
       "reposts": 2,
       "likes": 35,
-      "views": 7889,
+      "views": 7898,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -189,7 +189,25 @@
       "replies": 2,
       "reposts": 2,
       "likes": 7,
-      "views": 856,
+      "views": 863,
+      "monitored_by": [
+        {
+          "account_id": "779120759000137728",
+          "account_type": "server"
+        }
+      ]
+    },
+    {
+      "id": "2135033816565559354",
+      "author_id": "779120759000137728",
+      "text": "Nuestros servidores Vanilla Mondays, Vanilla Trio Mondays y x5 wipeados y online!!",
+      "url": "https://x.com/RustSpain_com/status/2135033816565559354",
+      "expanded_urls": [],
+      "created_at": "2026-12-21T15:25:03.000Z",
+      "replies": 0,
+      "reposts": 0,
+      "likes": 4,
+      "views": 426,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -206,10 +224,10 @@
         "https://twitter.com/RustSpain_com/status/2134469586263191838/video/1"
       ],
       "created_at": "2026-12-20T02:03:00.000Z",
-      "replies": 2,
+      "replies": 3,
       "reposts": 2,
-      "likes": 20,
-      "views": 4015,
+      "likes": 22,
+      "views": 4198,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -227,7 +245,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 1,
-      "views": 66,
+      "views": 94,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -247,27 +265,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 1,
-      "views": 184,
-      "monitored_by": [
-        {
-          "account_id": "779120759000137728",
-          "account_type": "server"
-        }
-      ]
-    },
-    {
-      "id": "2134465396665114991",
-      "author_id": "779120759000137728",
-      "text": "https://t.co/45JOJk7irp",
-      "url": "https://x.com/RustSpain_com/status/2134465396665114991",
-      "expanded_urls": [
-        "https://twitter.com/RustSpain_com/status/2134465396665114991/photo/1"
-      ],
-      "created_at": "2026-12-20T01:46:21.000Z",
-      "replies": 0,
-      "reposts": 0,
-      "likes": 0,
-      "views": 61,
+      "views": 195,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -285,10 +283,10 @@
         "https://twitter.com/playrust/status/2134695348350185902/video/1"
       ],
       "created_at": "2026-12-20T17:00:06.000Z",
-      "replies": 7,
-      "reposts": 20,
-      "likes": 125,
-      "views": 14424,
+      "replies": 9,
+      "reposts": 24,
+      "likes": 151,
+      "views": 20619,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -307,9 +305,9 @@
       ],
       "created_at": "2026-12-19T15:00:07.000Z",
       "replies": 7,
-      "reposts": 19,
-      "likes": 207,
-      "views": 23794,
+      "reposts": 20,
+      "likes": 211,
+      "views": 24996,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -330,7 +328,7 @@
       "replies": 2,
       "reposts": 26,
       "likes": 168,
-      "views": 16417,
+      "views": 17002,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -349,9 +347,9 @@
       ],
       "created_at": "2026-12-17T18:30:17.000Z",
       "replies": 16,
-      "reposts": 24,
+      "reposts": 23,
       "likes": 194,
-      "views": 20715,
+      "views": 21179,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -369,11 +367,29 @@
       "replies": 0,
       "reposts": 8,
       "likes": 0,
-      "views": 3292,
+      "views": 3310,
       "monitored_by": [
         {
           "account_id": "1542707718",
           "account_type": "official"
+        }
+      ]
+    },
+    {
+      "id": "2135077318909694363",
+      "author_id": "1262844103814983688",
+      "text": "Familia hoy no hay stream, mañana snowball? Se pica",
+      "url": "https://x.com/deowasd/status/2135077318909694363",
+      "expanded_urls": [],
+      "created_at": "2026-12-21T18:17:55.000Z",
+      "replies": 1,
+      "reposts": 0,
+      "likes": 21,
+      "views": 2395,
+      "monitored_by": [
+        {
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
         }
       ]
     },
@@ -389,7 +405,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 4,
-      "views": 334,
+      "views": 365,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -407,7 +423,7 @@
       "replies": 5,
       "reposts": 3,
       "likes": 51,
-      "views": 4774,
+      "views": 4859,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -425,7 +441,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 9,
-      "views": 792,
+      "views": 806,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -443,7 +459,7 @@
       "replies": 2,
       "reposts": 0,
       "likes": 31,
-      "views": 1550,
+      "views": 1573,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -452,21 +468,19 @@
       ]
     },
     {
-      "id": "2133963768996798601",
-      "author_id": "1262844103814983688",
-      "text": "FARM KICK DROPS HERE, LONG STREAM 🎁DROPS🎁https://t.co/pcHbgAfBMs RUST NEVER DIES",
-      "url": "https://x.com/deowasd/status/2133963768996798601",
-      "expanded_urls": [
-        "https://kick.com/DEOWASD"
-      ],
-      "created_at": "2026-12-18T16:33:04.000Z",
+      "id": "2135080919501246487",
+      "author_id": "3085086228",
+      "text": "RT @RicardoRdzGG: Este seria mi primer fan art? 🥺\n\nMuchas gracias a @ataplaygame y a @AtapadaenG junto con todo el equipo de @NexusCreators…",
+      "url": "https://x.com/Karinios0/status/2135080919501246487",
+      "expanded_urls": [],
+      "created_at": "2026-12-21T18:32:13.000Z",
       "replies": 0,
-      "reposts": 0,
-      "likes": 5,
-      "views": 317,
+      "reposts": 1,
+      "likes": 0,
+      "views": 0,
       "monitored_by": [
         {
-          "account_id": "1262844103814983688",
+          "account_id": "3085086228",
           "account_type": "streamer"
         }
       ]
@@ -501,7 +515,7 @@
       "replies": 2,
       "reposts": 0,
       "likes": 6,
-      "views": 619,
+      "views": 625,
       "monitored_by": [
         {
           "account_id": "3085086228",
@@ -546,24 +560,6 @@
       ]
     },
     {
-      "id": "2130524619773813110",
-      "author_id": "3085086228",
-      "text": "Hace tiempo que vengo muy inconsistente en tanto streams, contenido incluso mismo simplemente jugar y pasarla bien, ultimamente se me han cruzado miles de situaciones en la cabeza, si dejar de stremear, si retirarme de Rust y jugar cosas que me hagam sentir esa chispa que el rust solia generarme o encontrar un rumbo en el que me sienta comodo o feliz para dar mi mejor version. Agradezco y valoro muchisimo aquel que a pesar de TODOS mis defectos me sigue eligiendo todos los dias para acompañarlo en su tarde/noche.\nEsto no es una excusa o algo por el estilo, es un descargo o un pedido de ayuda como quieran tomarlo, ya no siento la misma motivacion de antes y siento que cada vez me alejo mas de todo. El fin de semana voy a tomarme unos dias para desconectar y ver si eso es lo que necesito. Como siempre, no me alcanza para agradecer a toda la gente que siempre me apoyo, pero aveces hay que saber cuando parar.\n\nKS2 ON TOP ❤️‍🩹🐻 los quiero mucho",
-      "url": "https://x.com/Karinios0/status/2130524619773813110",
-      "expanded_urls": [],
-      "created_at": "2026-12-09T04:47:07.000Z",
-      "replies": 11,
-      "reposts": 0,
-      "likes": 33,
-      "views": 3077,
-      "monitored_by": [
-        {
-          "account_id": "3085086228",
-          "account_type": "streamer"
-        }
-      ]
-    },
-    {
       "id": "2134360975168164103",
       "author_id": "736974333424369664",
       "text": "ESTAMOS ON 🔴\n\nPues vamos al vicio de Sábado y el cuerpo lo sabe ....\n\nhttps://t.co/6f3pAsoWWB",
@@ -575,7 +571,7 @@
       "replies": 0,
       "reposts": 1,
       "likes": 35,
-      "views": 2260,
+      "views": 2403,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -595,7 +591,7 @@
       "replies": 1,
       "reposts": 2,
       "likes": 30,
-      "views": 2579,
+      "views": 2651,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -615,7 +611,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 31,
-      "views": 2995,
+      "views": 3040,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -633,7 +629,7 @@
       "replies": 68,
       "reposts": 8,
       "likes": 396,
-      "views": 78602,
+      "views": 78654,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -653,10 +649,30 @@
       "replies": 0,
       "reposts": 2,
       "likes": 27,
-      "views": 3304,
+      "views": 3314,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
+          "account_type": "streamer"
+        }
+      ]
+    },
+    {
+      "id": "2135025677392810064",
+      "author_id": "792712514429673472",
+      "text": "estaba caminando y me encontre el auto de @ivankodcerro amigo esto tiene que parar ya… https://t.co/J4AdKpj0yW",
+      "url": "https://x.com/nazegamingtv/status/2135025677392810064",
+      "expanded_urls": [
+        "https://twitter.com/nazegamingtv/status/2135025677392810064/photo/1"
+      ],
+      "created_at": "2026-12-21T14:52:43.000Z",
+      "replies": 3,
+      "reposts": 6,
+      "likes": 145,
+      "views": 4127,
+      "monitored_by": [
+        {
+          "account_id": "792712514429673472",
           "account_type": "streamer"
         }
       ]
@@ -673,7 +689,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 5,
-      "views": 125,
+      "views": 198,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -693,7 +709,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 3,
-      "views": 212,
+      "views": 238,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -713,7 +729,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 8,
-      "views": 769,
+      "views": 849,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -731,27 +747,7 @@
       "replies": 5,
       "reposts": 1,
       "likes": 36,
-      "views": 1656,
-      "monitored_by": [
-        {
-          "account_id": "792712514429673472",
-          "account_type": "streamer"
-        }
-      ]
-    },
-    {
-      "id": "2132196577301475452",
-      "author_id": "792712514429673472",
-      "text": "CONSTRUI UNA BASE RECICLADORA Y TODOS ME ODIAN 😂 https://t.co/YUMBTKfOM0 vía @YouTube",
-      "url": "https://x.com/nazegamingtv/status/2132196577301475452",
-      "expanded_urls": [
-        "https://www.youtube.com/watch?si=OuA_L7eDBBW4wTel&v=0SoAuQhXwgk&feature=youtu.be"
-      ],
-      "created_at": "2026-12-13T19:30:52.000Z",
-      "replies": 0,
-      "reposts": 0,
-      "likes": 6,
-      "views": 437,
+      "views": 1679,
       "monitored_by": [
         {
           "account_id": "792712514429673472",

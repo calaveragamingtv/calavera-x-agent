@@ -1,7 +1,7 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-21T10:03:34.171038+00:00",
-  "model": null,
+  "analyzed_at": "2026-12-22T10:10:49.992561+00:00",
+  "model": "gemini-3.5-flash-lite",
   "total": 39,
   "ranking": [
     {
@@ -117,6 +117,14 @@
       "reason": "Anuncio de un nuevo servidor mensual sin wipes de RustSpain. Ofrece una excelente oportunidad para debatir sobre este formato de juego en la comunidad hispana."
     },
     {
+      "post_id": "2135033816565559354",
+      "score": 65,
+      "category": "community",
+      "priority": "medium",
+      "recommended_action": "ignore",
+      "reason": "Anuncia el wipe de servidores hispanos de Rust, relevante para jugadores pero con baja capacidad directa de interacción o aporte para un creador de contenido."
+    },
+    {
       "post_id": "2132945592909476205",
       "score": 65,
       "category": "event",
@@ -133,14 +141,6 @@
       "reason": "Reflexión sobre el estado actual de los viewers de Rust en Twitch y Kick (mencionando eventos tipo Rivals). Muy relevante para debatir sobre la salud del juego como creador de contenido."
     },
     {
-      "post_id": "2132196577301475452",
-      "score": 60,
-      "category": "creator",
-      "priority": "medium",
-      "recommended_action": "reply",
-      "reason": "Contenido de gaming/Rust de otro creador sobre bases recicladoras, ideal para interactuar dentro del nicho y generar comunidad, aunque no sea información oficial."
-    },
-    {
       "post_id": "2130653133869080961",
       "score": 58,
       "category": "community",
@@ -149,12 +149,12 @@
       "reason": "Mención sobre jugadores con miles de horas en la lineup de Rust Twitch Rivals, abre debate sobre el balance y grinders del juego."
     },
     {
-      "post_id": "2133963768996798601",
+      "post_id": "2135077318909694363",
       "score": 50,
       "category": "creator",
       "priority": "medium",
-      "recommended_action": "ignore",
-      "reason": "Publicación genérica de un creador farmeando drops en Kick. Aporta poca sustancia informativa más allá de la temporada de drops."
+      "recommended_action": "reply",
+      "reason": "Menciona 'snowball' y stream de Rust, permitiendo a CalaveraGaming interactuar con otro creador sobre dinámicas del juego."
     },
     {
       "post_id": "2134744178076586081",
@@ -189,14 +189,6 @@
       "reason": "Pregunta genérica sobre la petición de servidores en LATAM para otro juego o contexto poco claro, con bajo valor estratégico directo para Rust."
     },
     {
-      "post_id": "2130524619773813110",
-      "score": 45,
-      "category": "creator",
-      "priority": "medium",
-      "recommended_action": "reply",
-      "reason": "Es un post de un creador relacionado con Rust expresando frustración y dudas sobre seguir jugando o stremeando el juego. Para CalaveraGaming, que es un creador de contenido de Rust, representa una oportunidad de mostrar empatía, apoyar a un colega del ecosistema y generar conversación genuina en la comunidad."
-    },
-    {
       "post_id": "2134690444260889071",
       "score": 45,
       "category": "creator",
@@ -219,6 +211,14 @@
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Mención críptica o interna sobre un jugador (shelao) sin contexto técnico o de valor general para el nicho de Rust de CalaveraGaming."
+    },
+    {
+      "post_id": "2135025677392810064",
+      "score": 35,
+      "category": "community",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "Interacción entre creadores y jugadores sobre una situación cotidiana que menciona a un colega, pero con poca sustancia general sobre Rust."
     },
     {
       "post_id": "2102836402421387646",
@@ -253,15 +253,15 @@
       "reason": "Es un aviso genérico de directo sin especificar que el contenido sea de Rust ('vicio de chill con la tropa'), por lo que aporta poco valor estratégico para una cuenta enfocada exclusivamente en el juego."
     },
     {
-      "post_id": "2134469588335407345",
-      "score": 15,
+      "post_id": "2135080919501246487",
+      "score": 20,
       "category": "other",
       "priority": "low",
       "recommended_action": "ignore",
-      "reason": "La publicación contiene únicamente un enlace sin texto descriptivo ni contexto claro sobre Rust."
+      "reason": "Es un retweet sobre fan arts y proyectos de creadores que no está directamente enfocado en el contenido o la jugabilidad de Rust."
     },
     {
-      "post_id": "2134465396665114991",
+      "post_id": "2134469588335407345",
       "score": 15,
       "category": "other",
       "priority": "low",

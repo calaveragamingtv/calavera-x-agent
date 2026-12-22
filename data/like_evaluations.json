@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21T06:05:21.158900+00:00",
-  "total": 235,
+  "updated_at": "2026-12-22T10:10:51.846764+00:00",
+  "total": 239,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1646,6 +1646,34 @@
       "score": 60,
       "category": "rust",
       "reason": "La publicación menciona la comunidad de Rust y etiqueta a un usuario, pero no aporta suficiente valor por sí sola ni incluye enlaces prioritarios para justificar un Like."
+    },
+    "2135025677392810064": {
+      "post_id": "2135025677392810064",
+      "should_like": true,
+      "score": 80,
+      "category": "entertainment",
+      "reason": "Contenido humorístico y casual que fomenta la interacción natural y cercana entre creadores y su comunidad."
+    },
+    "2135033816565559354": {
+      "post_id": "2135033816565559354",
+      "should_like": true,
+      "score": 78,
+      "category": "rust",
+      "reason": "La publicación aporta información útil para la comunidad de Rust anunciando el reinicio y disponibilidad de servidores populares."
+    },
+    "2135077318909694363": {
+      "post_id": "2135077318909694363",
+      "should_like": true,
+      "score": 76,
+      "category": "streaming",
+      "reason": "Permite mantener una conexión y relación cercana con la comunidad de un creador de contenido informando sobre sus directos."
+    },
+    "2135080919501246487": {
+      "post_id": "2135080919501246487",
+      "should_like": false,
+      "score": 50,
+      "category": "community",
+      "reason": "Es un retweet de contenido ajeno sin aportar valor adicional propio ni generar una interacción directa relevante en este perfil."
     }
   }
 }

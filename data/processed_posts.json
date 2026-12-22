@@ -63,7 +63,7 @@
         }
       },
       "likes": 1238,
-      "views": 389529,
+      "views": 389703,
       "replies": 75,
       "reposts": 123
     },
@@ -134,7 +134,7 @@
         }
       },
       "likes": 120,
-      "views": 24183,
+      "views": 24192,
       "replies": 5,
       "reposts": 8
     },
@@ -8885,7 +8885,7 @@
         }
       },
       "likes": 3,
-      "views": 1703,
+      "views": 1718,
       "replies": 1,
       "reposts": 0
     },
@@ -8956,7 +8956,7 @@
         }
       },
       "likes": 35,
-      "views": 7889,
+      "views": 7898,
       "replies": 0,
       "reposts": 2
     },
@@ -9337,7 +9337,7 @@
         }
       },
       "likes": 7,
-      "views": 2257,
+      "views": 2272,
       "replies": 2,
       "reposts": 0
     },
@@ -9401,7 +9401,7 @@
         }
       },
       "likes": 6,
-      "views": 2329,
+      "views": 2343,
       "replies": 0,
       "reposts": 0
     },
@@ -9466,7 +9466,7 @@
         }
       },
       "likes": 7,
-      "views": 856,
+      "views": 863,
       "replies": 2,
       "reposts": 2
     },
@@ -11297,7 +11297,7 @@
         }
       },
       "likes": 27,
-      "views": 3304,
+      "views": 3314,
       "replies": 0,
       "reposts": 2
     },
@@ -12601,7 +12601,7 @@
         }
       },
       "likes": 396,
-      "views": 78602,
+      "views": 78654,
       "replies": 68,
       "reposts": 8
     },
@@ -13717,7 +13717,7 @@
         }
       },
       "likes": 6,
-      "views": 619,
+      "views": 625,
       "replies": 2,
       "reposts": 0
     },
@@ -13786,7 +13786,7 @@
         }
       },
       "likes": 36,
-      "views": 1656,
+      "views": 1679,
       "replies": 5,
       "reposts": 1
     },
@@ -13915,7 +13915,7 @@
         }
       },
       "likes": 0,
-      "views": 3292,
+      "views": 3310,
       "replies": 0,
       "reposts": 8
     },
@@ -13981,7 +13981,7 @@
         }
       },
       "likes": 31,
-      "views": 2995,
+      "views": 3040,
       "replies": 0,
       "reposts": 0
     },
@@ -14184,7 +14184,7 @@
         }
       },
       "likes": 30,
-      "views": 2579,
+      "views": 2651,
       "replies": 1,
       "reposts": 2
     },
@@ -14321,9 +14321,9 @@
         }
       },
       "likes": 194,
-      "views": 20715,
+      "views": 21179,
       "replies": 16,
-      "reposts": 24
+      "reposts": 23
     },
     "2133640900698055045": {
       "id": "2133640900698055045",
@@ -14454,7 +14454,7 @@
         }
       },
       "likes": 8,
-      "views": 769,
+      "views": 849,
       "replies": 0,
       "reposts": 0
     },
@@ -14597,7 +14597,7 @@
         }
       },
       "likes": 168,
-      "views": 16417,
+      "views": 17002,
       "replies": 2,
       "reposts": 26
     },
@@ -14629,13 +14629,17 @@
       },
       "actions": {
         "like": {
-          "status": "not_started",
-          "attempts": 0,
-          "last_attempt_at": null,
-          "completed_at": null,
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-22T10:10:54.100059+00:00",
+          "completed_at": "2026-12-22T10:10:55.307554+00:00",
           "error": null,
-          "external_id": null,
-          "payload": null
+          "external_id": "2134157834480955508",
+          "payload": {
+            "post_id": "2134157834480955508",
+            "mode": "live",
+            "stage": "completed"
+          }
         },
         "reply": {
           "status": "completed",
@@ -14662,7 +14666,7 @@
         }
       },
       "likes": 51,
-      "views": 4774,
+      "views": 4859,
       "replies": 5,
       "reposts": 3
     },
@@ -14722,7 +14726,7 @@
         }
       },
       "likes": 9,
-      "views": 792,
+      "views": 806,
       "replies": 1,
       "reposts": 0
     },
@@ -14782,7 +14786,7 @@
         }
       },
       "likes": 31,
-      "views": 1550,
+      "views": 1573,
       "replies": 2,
       "reposts": 0
     },
@@ -14918,10 +14922,10 @@
           }
         }
       },
-      "likes": 207,
-      "views": 23794,
+      "likes": 211,
+      "views": 24996,
       "replies": 7,
-      "reposts": 19
+      "reposts": 20
     },
     "2134310480089100486": {
       "id": "2134310480089100486",
@@ -14985,7 +14989,7 @@
         }
       },
       "likes": 4,
-      "views": 334,
+      "views": 365,
       "replies": 1,
       "reposts": 0
     },
@@ -15054,9 +15058,9 @@
           }
         }
       },
-      "likes": 20,
-      "views": 4015,
-      "replies": 2,
+      "likes": 22,
+      "views": 4198,
+      "replies": 3,
       "reposts": 2
     },
     "2134469588335407345": {
@@ -15117,7 +15121,7 @@
         }
       },
       "likes": 1,
-      "views": 184,
+      "views": 195,
       "replies": 0,
       "reposts": 0
     },
@@ -15307,7 +15311,7 @@
         }
       },
       "likes": 35,
-      "views": 2260,
+      "views": 2403,
       "replies": 0,
       "reposts": 1
     },
@@ -15373,7 +15377,7 @@
         }
       },
       "likes": 3,
-      "views": 212,
+      "views": 238,
       "replies": 0,
       "reposts": 0
     },
@@ -15408,13 +15412,17 @@
       },
       "actions": {
         "like": {
-          "status": "not_started",
-          "attempts": 0,
-          "last_attempt_at": null,
-          "completed_at": null,
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-22T10:10:52.913519+00:00",
+          "completed_at": "2026-12-22T10:10:54.079059+00:00",
           "error": null,
-          "external_id": null,
-          "payload": null
+          "external_id": "2134695348350185902",
+          "payload": {
+            "post_id": "2134695348350185902",
+            "mode": "live",
+            "stage": "completed"
+          }
         },
         "reply": {
           "status": "not_started",
@@ -15439,10 +15447,10 @@
           }
         }
       },
-      "likes": 125,
-      "views": 14424,
-      "replies": 7,
-      "reposts": 20
+      "likes": 151,
+      "views": 20619,
+      "replies": 9,
+      "reposts": 24
     },
     "2134690444260889071": {
       "id": "2134690444260889071",
@@ -15506,7 +15514,7 @@
         }
       },
       "likes": 5,
-      "views": 125,
+      "views": 198,
       "replies": 1,
       "reposts": 0
     },
@@ -15566,9 +15574,260 @@
         }
       },
       "likes": 1,
-      "views": 66,
+      "views": 94,
       "replies": 0,
       "reposts": 0
+    },
+    "2135033816565559354": {
+      "id": "2135033816565559354",
+      "author_id": "779120759000137728",
+      "text": "Nuestros servidores Vanilla Mondays, Vanilla Trio Mondays y x5 wipeados y online!!",
+      "url": "https://x.com/RustSpain_com/status/2135033816565559354",
+      "created_at": "2026-12-21T15:25:03.000Z",
+      "expanded_urls": [],
+      "monitored_by": [
+        {
+          "account_id": "779120759000137728",
+          "account_type": "server"
+        }
+      ],
+      "first_seen_at": "2026-12-22T10:10:48.101846+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2135033816565559354",
+          "score": 65,
+          "category": "community",
+          "priority": "medium",
+          "recommended_action": "ignore",
+          "reason": "Anuncia el wipe de servidores hispanos de Rust, relevante para jugadores pero con baja capacidad directa de interacción o aporte para un creador de contenido."
+        },
+        "completed_at": "2026-12-22T10:10:49.917319+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 4,
+      "views": 426,
+      "replies": 0,
+      "reposts": 0
+    },
+    "2135077318909694363": {
+      "id": "2135077318909694363",
+      "author_id": "1262844103814983688",
+      "text": "Familia hoy no hay stream, mañana snowball? Se pica",
+      "url": "https://x.com/deowasd/status/2135077318909694363",
+      "created_at": "2026-12-21T18:17:55.000Z",
+      "expanded_urls": [],
+      "monitored_by": [
+        {
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-22T10:10:48.101905+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2135077318909694363",
+          "score": 50,
+          "category": "creator",
+          "priority": "medium",
+          "recommended_action": "reply",
+          "reason": "Menciona 'snowball' y stream de Rust, permitiendo a CalaveraGaming interactuar con otro creador sobre dinámicas del juego."
+        },
+        "completed_at": "2026-12-22T10:10:49.939469+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-22T10:10:51.901864+00:00",
+          "completed_at": "2026-12-22T10:10:52.895629+00:00",
+          "error": null,
+          "external_id": "2135317138328162525",
+          "payload": {
+            "post_id": "2135077318909694363",
+            "reply_text": "Hay que arrancar con una doble barrel y robar el primer kit del server, se re pica",
+            "mode": "live",
+            "stage": "completed"
+          }
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 21,
+      "views": 2395,
+      "replies": 1,
+      "reposts": 0
+    },
+    "2135080919501246487": {
+      "id": "2135080919501246487",
+      "author_id": "3085086228",
+      "text": "RT @RicardoRdzGG: Este seria mi primer fan art? 🥺\n\nMuchas gracias a @ataplaygame y a @AtapadaenG junto con todo el equipo de @NexusCreators…",
+      "url": "https://x.com/Karinios0/status/2135080919501246487",
+      "created_at": "2026-12-21T18:32:13.000Z",
+      "expanded_urls": [],
+      "monitored_by": [
+        {
+          "account_id": "3085086228",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-22T10:10:48.101928+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2135080919501246487",
+          "score": 20,
+          "category": "other",
+          "priority": "low",
+          "recommended_action": "ignore",
+          "reason": "Es un retweet sobre fan arts y proyectos de creadores que no está directamente enfocado en el contenido o la jugabilidad de Rust."
+        },
+        "completed_at": "2026-12-22T10:10:49.960053+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 0,
+      "views": 0,
+      "replies": 0,
+      "reposts": 1
+    },
+    "2135025677392810064": {
+      "id": "2135025677392810064",
+      "author_id": "792712514429673472",
+      "text": "estaba caminando y me encontre el auto de @ivankodcerro amigo esto tiene que parar ya… https://t.co/J4AdKpj0yW",
+      "url": "https://x.com/nazegamingtv/status/2135025677392810064",
+      "created_at": "2026-12-21T14:52:43.000Z",
+      "expanded_urls": [
+        "https://twitter.com/nazegamingtv/status/2135025677392810064/photo/1"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "792712514429673472",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-22T10:10:48.101973+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2135025677392810064",
+          "score": 35,
+          "category": "community",
+          "priority": "low",
+          "recommended_action": "ignore",
+          "reason": "Interacción entre creadores y jugadores sobre una situación cotidiana que menciona a un colega, pero con poca sustancia general sobre Rust."
+        },
+        "completed_at": "2026-12-22T10:10:49.976184+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-22T10:10:55.328739+00:00",
+          "completed_at": "2026-12-22T10:10:56.454599+00:00",
+          "error": null,
+          "external_id": "2135025677392810064",
+          "payload": {
+            "post_id": "2135025677392810064",
+            "mode": "live",
+            "stage": "completed"
+          }
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 145,
+      "views": 4127,
+      "replies": 3,
+      "reposts": 6
     }
   }
 }
