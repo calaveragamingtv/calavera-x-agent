@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-22",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "totals": {
+    "like": 3,
+    "reply": 1,
+    "repost": 0,
+    "analyzed": 5,
+    "failed": 0,
+    "drafted": 0,
+    "interactions": 4
+  },
+  "actions": {
+    "like": [
+      {
+        "post_id": "2134157834480955508",
+        "author": "deowasd",
+        "text": "Probe el nuevo motor de rust y me va a 728 fps",
+        "post_url": "https://x.com/deowasd/status/2134157834480955508",
+        "action_url": "https://x.com/deowasd/status/2134157834480955508",
+        "completed_at": "07:10:55",
+        "reply_text": null
+      },
+      {
+        "post_id": "2134695348350185902",
+        "author": "playrust",
+        "text": "Nothing says Christmas like gifting your friends thousands of hours of chaos and permanent trust issues. 🎁☢️🫂\n\nRust and all Steam DLC are now discounted up to 50% off as part of the Steam Winter Sale!\n\nGet your copy here: https://t.co/23R2SVePPR https://t.co/fu2rED8yog",
+        "post_url": "https://x.com/playrust/status/2134695348350185902",
+        "action_url": "https://x.com/playrust/status/2134695348350185902",
+        "completed_at": "07:10:54",
+        "reply_text": null
+      },
+      {
+        "post_id": "2135025677392810064",
+        "author": "nazegamingtv",
+        "text": "estaba caminando y me encontre el auto de @ivankodcerro amigo esto tiene que parar ya… https://t.co/J4AdKpj0yW",
+        "post_url": "https://x.com/nazegamingtv/status/2135025677392810064",
+        "action_url": "https://x.com/nazegamingtv/status/2135025677392810064",
+        "completed_at": "07:10:56",
+        "reply_text": null
+      }
+    ],
+    "reply": [
+      {
+        "post_id": "2135077318909694363",
+        "author": "deowasd",
+        "text": "Familia hoy no hay stream, mañana snowball? Se pica",
+        "post_url": "https://x.com/deowasd/status/2135077318909694363",
+        "action_url": "https://x.com/i/status/2135317138328162525",
+        "completed_at": "07:10:52",
+        "reply_text": "Hay que arrancar con una doble barrel y robar el primer kit del server, se re pica"
+      }
+    ],
+    "repost": []
+  }
+}
