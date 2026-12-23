@@ -11,7 +11,7 @@
     "replies": 75,
     "reposts": 123,
     "likes": 1237,
-    "views": 390009,
+    "views": 390031,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -28,10 +28,10 @@
       "https://twitter.com/RustoriaServers/status/2135418900737364268/video/1"
     ],
     "created_at": "2026-12-22T16:55:14.000Z",
-    "replies": 25,
-    "reposts": 12,
-    "likes": 190,
-    "views": 24746,
+    "replies": 27,
+    "reposts": 14,
+    "likes": 205,
+    "views": 27521,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -51,7 +51,7 @@
     "replies": 5,
     "reposts": 8,
     "likes": 120,
-    "views": 24239,
+    "views": 24241,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -107,7 +107,7 @@
     "replies": 2,
     "reposts": 0,
     "likes": 7,
-    "views": 2279,
+    "views": 2280,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -125,7 +125,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 6,
-    "views": 2349,
+    "views": 2350,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -146,7 +146,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 3,
-    "views": 1723,
+    "views": 1724,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -167,7 +167,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 35,
-    "views": 7902,
+    "views": 7903,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -223,10 +223,10 @@
       "https://kick.com/rustspain"
     ],
     "created_at": "2026-12-22T23:28:09.000Z",
-    "replies": 0,
+    "replies": 1,
     "reposts": 0,
-    "likes": 4,
-    "views": 351,
+    "likes": 5,
+    "views": 398,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -244,7 +244,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 4,
-    "views": 502,
+    "views": 505,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -264,7 +264,7 @@
     "replies": 3,
     "reposts": 2,
     "likes": 22,
-    "views": 4228,
+    "views": 4230,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -296,14 +296,13 @@
     "text": "Discover how the world of Rust was built. 🎨☢️🖌️\n\nThe Art of Rust is a beautifully crafted, full-colour hardback book that showcases Rust's journey from concept to final game.\n\nGet your copy here: https://t.co/sgXegXlAGE https://t.co/DyKWyNXecC",
     "url": "https://x.com/playrust/status/2135390252676026661",
     "expanded_urls": [
-      "https://www.darkhorse.com/books/3009-843/art-of-rust-hc/",
       "https://twitter.com/playrust/status/2135390252676026661/video/1"
     ],
     "created_at": "2026-12-22T15:01:24.000Z",
     "replies": 12,
-    "reposts": 7,
-    "likes": 105,
-    "views": 11580,
+    "reposts": 9,
+    "likes": 111,
+    "views": 12162,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -323,8 +322,8 @@
     "created_at": "2026-12-20T17:00:06.000Z",
     "replies": 9,
     "reposts": 25,
-    "likes": 160,
-    "views": 22373,
+    "likes": 161,
+    "views": 22493,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -342,10 +341,10 @@
       "https://twitter.com/playrust/status/2134302764993802488/video/1"
     ],
     "created_at": "2026-12-19T15:00:07.000Z",
-    "replies": 8,
+    "replies": 7,
     "reposts": 20,
-    "likes": 212,
-    "views": 25643,
+    "likes": 213,
+    "views": 25724,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -365,8 +364,8 @@
     "created_at": "2026-12-18T15:00:07.000Z",
     "replies": 2,
     "reposts": 26,
-    "likes": 169,
-    "views": 17463,
+    "likes": 170,
+    "views": 17514,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -386,12 +385,32 @@
     "created_at": "2026-12-17T18:30:17.000Z",
     "replies": 16,
     "reposts": 23,
-    "likes": 194,
-    "views": 21560,
+    "likes": 195,
+    "views": 21610,
     "monitored_by": [
       {
         "account_id": "1542707718",
         "account_type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2135754268049072192",
+    "author_id": "1262844103814983688",
+    "text": "MIERCOLES DE SOLOPLAYER https://t.co/pcHbgAf3WU",
+    "url": "https://x.com/deowasd/status/2135754268049072192",
+    "expanded_urls": [
+      "https://kick.com/DEOWASD"
+    ],
+    "created_at": "2026-12-23T15:07:52.000Z",
+    "replies": 1,
+    "reposts": 0,
+    "likes": 3,
+    "views": 118,
+    "monitored_by": [
+      {
+        "account_id": "1262844103814983688",
+        "account_type": "streamer"
       }
     ]
   },
@@ -406,8 +425,8 @@
     "created_at": "2026-12-22T19:36:23.000Z",
     "replies": 0,
     "reposts": 0,
-    "likes": 11,
-    "views": 656,
+    "likes": 12,
+    "views": 695,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -422,10 +441,10 @@
     "url": "https://x.com/deowasd/status/2135457653929197932",
     "expanded_urls": [],
     "created_at": "2026-12-22T19:29:14.000Z",
-    "replies": 2,
+    "replies": 3,
     "reposts": 0,
     "likes": 7,
-    "views": 476,
+    "views": 499,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -443,7 +462,7 @@
     "replies": 2,
     "reposts": 0,
     "likes": 24,
-    "views": 3014,
+    "views": 3048,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -463,25 +482,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 4,
-    "views": 382,
-    "monitored_by": [
-      {
-        "account_id": "1262844103814983688",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
-    "id": "2134157834480955508",
-    "author_id": "1262844103814983688",
-    "text": "Probe el nuevo motor de rust y me va a 728 fps",
-    "url": "https://x.com/deowasd/status/2134157834480955508",
-    "expanded_urls": [],
-    "created_at": "2026-12-19T05:24:13.000Z",
-    "replies": 5,
-    "reposts": 3,
-    "likes": 53,
-    "views": 4923,
+    "views": 386,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -499,7 +500,7 @@
     ],
     "created_at": "2026-12-22T12:24:36.000Z",
     "replies": 0,
-    "reposts": 78625,
+    "reposts": 80123,
     "likes": 0,
     "views": 0,
     "monitored_by": [
@@ -557,7 +558,7 @@
     "replies": 2,
     "reposts": 0,
     "likes": 6,
-    "views": 626,
+    "views": 627,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -584,6 +585,26 @@
     ]
   },
   {
+    "id": "2135784474688225697",
+    "author_id": "736974333424369664",
+    "text": "ESTAMOS ON 🔴\n\nPues le damos de chill al vicio ...\n\nhttps://t.co/6f3pAsop73",
+    "url": "https://x.com/Agustabell212/status/2135784474688225697",
+    "expanded_urls": [
+      "https://kick.com/agustabell212"
+    ],
+    "created_at": "2026-12-23T17:07:54.000Z",
+    "replies": 1,
+    "reposts": 0,
+    "likes": 10,
+    "views": 911,
+    "monitored_by": [
+      {
+        "account_id": "736974333424369664",
+        "account_type": "streamer"
+      }
+    ]
+  },
+  {
     "id": "2134360975168164103",
     "author_id": "736974333424369664",
     "text": "ESTAMOS ON 🔴\n\nPues vamos al vicio de Sábado y el cuerpo lo sabe ....\n\nhttps://t.co/6f3pAsoWWB",
@@ -595,7 +616,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 35,
-    "views": 2468,
+    "views": 2487,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -615,7 +636,7 @@
     "replies": 1,
     "reposts": 2,
     "likes": 30,
-    "views": 2691,
+    "views": 2707,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -635,7 +656,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 31,
-    "views": 3067,
+    "views": 3076,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -653,27 +674,7 @@
     "replies": 68,
     "reposts": 8,
     "likes": 396,
-    "views": 78685,
-    "monitored_by": [
-      {
-        "account_id": "736974333424369664",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
-    "id": "2130360628682400094",
-    "author_id": "736974333424369664",
-    "text": "ESTAMOS ON 🔴\n\nPues arrancamos directito de chill ...\n\nhttps://t.co/6f3pAsop73",
-    "url": "https://x.com/Agustabell212/status/2130360628682400094",
-    "expanded_urls": [
-      "https://kick.com/agustabell212"
-    ],
-    "created_at": "2026-12-08T17:55:28.000Z",
-    "replies": 0,
-    "reposts": 2,
-    "likes": 27,
-    "views": 3317,
+    "views": 78693,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -693,7 +694,7 @@
     "replies": 3,
     "reposts": 6,
     "likes": 166,
-    "views": 5003,
+    "views": 5031,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -753,7 +754,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 8,
-    "views": 919,
+    "views": 924,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
