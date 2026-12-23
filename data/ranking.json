@@ -1,8 +1,8 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-22T14:14:20.541065+00:00",
+  "analyzed_at": "2026-12-23T14:14:32.323009+00:00",
   "model": "gemini-3.5-flash-lite",
-  "total": 39,
+  "total": 40,
   "ranking": [
     {
       "post_id": "2128514829275341175",
@@ -19,6 +19,14 @@
       "priority": "high",
       "recommended_action": "repost",
       "reason": "Anuncio oficial de Facepunch sobre el evento de Navidad y los drops de Rustmas, información crucial para creadores de contenido de Rust y su comunidad."
+    },
+    {
+      "post_id": "2135418900737364268",
+      "score": 92,
+      "category": "update",
+      "priority": "high",
+      "recommended_action": "repost",
+      "reason": "Anuncia la llegada de la personalización de personajes en Rust, una de las novedades más esperadas e impactantes para la comunidad. Excelente oportunidad para compartir y generar expectativa."
     },
     {
       "post_id": "2115490600191688909",
@@ -53,6 +61,14 @@
       "reason": "Anuncio oficial de Facepunch sobre los Drops de Rustmas en Kicked, contenido esencial para la comunidad y creadores de Rust."
     },
     {
+      "post_id": "2135390252676026661",
+      "score": 85,
+      "category": "official_news",
+      "priority": "high",
+      "recommended_action": "repost",
+      "reason": "Publicación oficial de PlayRust sobre el lanzamiento del libro 'The Art of Rust'. Es contenido relevante de la desarrolladora que interesa directamente a los fanáticos del juego."
+    },
+    {
       "post_id": "2134695348350185902",
       "score": 85,
       "category": "official_news",
@@ -75,6 +91,14 @@
       "priority": "high",
       "recommended_action": "repost",
       "reason": "Trata sobre generación procedural de cuevas submarinas para construir usando CobaltMaps, un tema muy relevante, útil y de gran interés para la comunidad hispanohablante de Rust."
+    },
+    {
+      "post_id": "2135517781751689572",
+      "score": 78,
+      "category": "community",
+      "priority": "high",
+      "recommended_action": "reply",
+      "reason": "Publicación en español de RustSpain sobre la personalización de personajes y el lanzamiento de un nuevo servidor aimtrain. Ideal para interactuar con la comunidad hispanohablante."
     },
     {
       "post_id": "2128561393993457668",
@@ -125,20 +149,20 @@
       "reason": "Anuncia el wipe de servidores hispanos de Rust, relevante para jugadores pero con baja capacidad directa de interacción o aporte para un creador de contenido."
     },
     {
-      "post_id": "2132945592909476205",
-      "score": 65,
-      "category": "event",
-      "priority": "medium",
-      "recommended_action": "repost",
-      "reason": "Menciona un evento oficial importante de Rust como Twitch Rivals Team Battle VII. Es relevante para la comunidad, aunque al ser un RT de una cuenta oficial el margen para una respuesta propia original es menor."
-    },
-    {
       "post_id": "2131499536098947241",
       "score": 65,
       "category": "discussion",
       "priority": "medium",
       "recommended_action": "reply",
       "reason": "Reflexión sobre el estado actual de los viewers de Rust en Twitch y Kick (mencionando eventos tipo Rivals). Muy relevante para debatir sobre la salud del juego como creador de contenido."
+    },
+    {
+      "post_id": "2135457653929197932",
+      "score": 55,
+      "category": "discussion",
+      "priority": "medium",
+      "recommended_action": "reply",
+      "reason": "Toca el tema del wipe navideño, generando conversación sobre la actualidad del juego y los preparativos para las fiestas. Permite aportar la perspectiva propia como creador de contenido."
     },
     {
       "post_id": "2135077318909694363",
@@ -155,6 +179,14 @@
       "priority": "medium",
       "recommended_action": "ignore",
       "reason": "Es una mención directa en la comunidad hispana de Rust (RustSpain), pero el contenido del texto es una mención personal a otro usuario sin aportar información sobre el juego, actualizaciones o debate general."
+    },
+    {
+      "post_id": "2135459455965999113",
+      "score": 45,
+      "category": "creator",
+      "priority": "medium",
+      "recommended_action": "ignore",
+      "reason": "Menciona un logro personal relacionado con aparecer en un video de SerWinterGaming. Aunque involucra a un creador relevante, es una anécdota personal con baja oportunidad de aporte para CalaveraGaming."
     },
     {
       "post_id": "2134310480089100486",
@@ -197,14 +229,6 @@
       "reason": "Creación ingeniosa dentro del juego por parte de un creador."
     },
     {
-      "post_id": "2134152209864466690",
-      "score": 35,
-      "category": "community",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Mención críptica o interna sobre un jugador (shelao) sin contexto técnico o de valor general para el nicho de Rust de CalaveraGaming."
-    },
-    {
       "post_id": "2135025677392810064",
       "score": 35,
       "category": "community",
@@ -219,14 +243,6 @@
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Anuncio del evento Rust Isles por Abe."
-    },
-    {
-      "post_id": "2134143100452798959",
-      "score": 30,
-      "category": "community",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Comentario aislado sobre eventos de stream o streamers sin relación directa con mecánicas, actualizaciones o contenido profundo de Rust."
     },
     {
       "post_id": "2119206284591591697",
@@ -251,14 +267,6 @@
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Es un retweet sobre fan arts y proyectos de creadores que no está directamente enfocado en el contenido o la jugabilidad de Rust."
-    },
-    {
-      "post_id": "2134469588335407345",
-      "score": 15,
-      "category": "other",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "La publicación contiene únicamente un enlace sin texto descriptivo ni contexto claro sobre Rust."
     },
     {
       "post_id": "2133309369584345298",

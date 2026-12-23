@@ -1,7 +1,7 @@
 {
   "account": "monitored_accounts",
-  "updated_at": "2026-12-22T14:14:11.437073+00:00",
-  "total": 39,
+  "updated_at": "2026-12-23T14:13:57.074468+00:00",
+  "total": 40,
   "posts": [
     {
       "id": "2102836402421387646",
@@ -14,8 +14,28 @@
       "created_at": "2026-09-23T19:04:01.000Z",
       "replies": 75,
       "reposts": 123,
-      "likes": 1238,
-      "views": 389727,
+      "likes": 1237,
+      "views": 390009,
+      "monitored_by": [
+        {
+          "account_id": "742290493292285952",
+          "account_type": "server"
+        }
+      ]
+    },
+    {
+      "id": "2135418900737364268",
+      "author_id": "742290493292285952",
+      "text": "Character Customization in Rust is here, first looks. 👀 https://t.co/up37ePOq9H",
+      "url": "https://x.com/RustoriaServers/status/2135418900737364268",
+      "expanded_urls": [
+        "https://twitter.com/RustoriaServers/status/2135418900737364268/video/1"
+      ],
+      "created_at": "2026-12-22T16:55:14.000Z",
+      "replies": 25,
+      "reposts": 12,
+      "likes": 190,
+      "views": 24746,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -35,7 +55,7 @@
       "replies": 5,
       "reposts": 8,
       "likes": 120,
-      "views": 24195,
+      "views": 24239,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -91,7 +111,7 @@
       "replies": 2,
       "reposts": 0,
       "likes": 7,
-      "views": 2272,
+      "views": 2279,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -109,7 +129,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 6,
-      "views": 2343,
+      "views": 2349,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -130,7 +150,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 3,
-      "views": 1718,
+      "views": 1723,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -151,7 +171,7 @@
       "replies": 0,
       "reposts": 2,
       "likes": 35,
-      "views": 7898,
+      "views": 7902,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -189,7 +209,28 @@
       "replies": 2,
       "reposts": 2,
       "likes": 7,
-      "views": 864,
+      "views": 866,
+      "monitored_by": [
+        {
+          "account_id": "779120759000137728",
+          "account_type": "server"
+        }
+      ]
+    },
+    {
+      "id": "2135517781751689572",
+      "author_id": "779120759000137728",
+      "text": "Personalización de Personajes ¡Echamos un vistazo! + NUEVO SERVER AIMTRAIN Facechecks / Targets / NPC y más!\nhttps://t.co/7uapTNINKx\nhttps://t.co/cTqyq4jJ6U",
+      "url": "https://x.com/RustSpain_com/status/2135517781751689572",
+      "expanded_urls": [
+        "https://www.twitch.tv/rustspain",
+        "https://kick.com/rustspain"
+      ],
+      "created_at": "2026-12-22T23:28:09.000Z",
+      "replies": 0,
+      "reposts": 0,
+      "likes": 4,
+      "views": 351,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -207,7 +248,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 4,
-      "views": 456,
+      "views": 502,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -227,7 +268,7 @@
       "replies": 3,
       "reposts": 2,
       "likes": 22,
-      "views": 4207,
+      "views": 4228,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -245,7 +286,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 1,
-      "views": 99,
+      "views": 108,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -254,22 +295,23 @@
       ]
     },
     {
-      "id": "2134469588335407345",
-      "author_id": "779120759000137728",
-      "text": "https://t.co/snfescFrBY",
-      "url": "https://x.com/RustSpain_com/status/2134469588335407345",
+      "id": "2135390252676026661",
+      "author_id": "1542707718",
+      "text": "Discover how the world of Rust was built. 🎨☢️🖌️\n\nThe Art of Rust is a beautifully crafted, full-colour hardback book that showcases Rust's journey from concept to final game.\n\nGet your copy here: https://t.co/sgXegXlAGE https://t.co/DyKWyNXecC",
+      "url": "https://x.com/playrust/status/2135390252676026661",
       "expanded_urls": [
-        "https://twitter.com/RustSpain_com/status/2134469588335407345/photo/1"
+        "https://www.darkhorse.com/books/3009-843/art-of-rust-hc/",
+        "https://twitter.com/playrust/status/2135390252676026661/video/1"
       ],
-      "created_at": "2026-12-20T02:03:01.000Z",
-      "replies": 0,
-      "reposts": 0,
-      "likes": 1,
-      "views": 196,
+      "created_at": "2026-12-22T15:01:24.000Z",
+      "replies": 12,
+      "reposts": 7,
+      "likes": 105,
+      "views": 11580,
       "monitored_by": [
         {
-          "account_id": "779120759000137728",
-          "account_type": "server"
+          "account_id": "1542707718",
+          "account_type": "official"
         }
       ]
     },
@@ -285,8 +327,8 @@
       "created_at": "2026-12-20T17:00:06.000Z",
       "replies": 9,
       "reposts": 25,
-      "likes": 158,
-      "views": 21173,
+      "likes": 160,
+      "views": 22373,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -304,10 +346,10 @@
         "https://twitter.com/playrust/status/2134302764993802488/video/1"
       ],
       "created_at": "2026-12-19T15:00:07.000Z",
-      "replies": 7,
+      "replies": 8,
       "reposts": 20,
-      "likes": 211,
-      "views": 25104,
+      "likes": 212,
+      "views": 25643,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -327,8 +369,8 @@
       "created_at": "2026-12-18T15:00:07.000Z",
       "replies": 2,
       "reposts": 26,
-      "likes": 168,
-      "views": 17080,
+      "likes": 169,
+      "views": 17463,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -349,7 +391,7 @@
       "replies": 16,
       "reposts": 23,
       "likes": 194,
-      "views": 21231,
+      "views": 21560,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -358,20 +400,40 @@
       ]
     },
     {
-      "id": "2132945592909476205",
-      "author_id": "1542707718",
-      "text": "RT @TwitchRivals: 5 moments when @playrust Team Battle VII at Twitch Rivals was pure Rust chaos. 🔥 From the island to your mobile.\n\nFeaturi…",
-      "url": "https://x.com/playrust/status/2132945592909476205",
-      "expanded_urls": [],
-      "created_at": "2026-12-15T21:07:12.000Z",
+      "id": "2135459455965999113",
+      "author_id": "1262844103814983688",
+      "text": "New milestone reached as a rust player.. im in a @SerWinterGaming video. 2027 is going to be epic. https://t.co/JACY4vC16F",
+      "url": "https://x.com/deowasd/status/2135459455965999113",
+      "expanded_urls": [
+        "https://twitter.com/deowasd/status/2135459455965999113/photo/1"
+      ],
+      "created_at": "2026-12-22T19:36:23.000Z",
       "replies": 0,
-      "reposts": 8,
-      "likes": 0,
-      "views": 3314,
+      "reposts": 0,
+      "likes": 11,
+      "views": 656,
       "monitored_by": [
         {
-          "account_id": "1542707718",
-          "account_type": "official"
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
+        }
+      ]
+    },
+    {
+      "id": "2135457653929197932",
+      "author_id": "1262844103814983688",
+      "text": "Bueno dejo de rascarme las pelotas y me pongo a laburar? WIPE Navideño?",
+      "url": "https://x.com/deowasd/status/2135457653929197932",
+      "expanded_urls": [],
+      "created_at": "2026-12-22T19:29:14.000Z",
+      "replies": 2,
+      "reposts": 0,
+      "likes": 7,
+      "views": 476,
+      "monitored_by": [
+        {
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
         }
       ]
     },
@@ -384,8 +446,8 @@
       "created_at": "2026-12-21T18:17:55.000Z",
       "replies": 2,
       "reposts": 0,
-      "likes": 21,
-      "views": 2495,
+      "likes": 24,
+      "views": 3014,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -405,7 +467,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 4,
-      "views": 369,
+      "views": 382,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -423,43 +485,7 @@
       "replies": 5,
       "reposts": 3,
       "likes": 53,
-      "views": 4874,
-      "monitored_by": [
-        {
-          "account_id": "1262844103814983688",
-          "account_type": "streamer"
-        }
-      ]
-    },
-    {
-      "id": "2134152209864466690",
-      "author_id": "1262844103814983688",
-      "text": "Bueno casi muere shelao, de chill",
-      "url": "https://x.com/deowasd/status/2134152209864466690",
-      "expanded_urls": [],
-      "created_at": "2026-12-19T05:01:52.000Z",
-      "replies": 1,
-      "reposts": 0,
-      "likes": 9,
-      "views": 809,
-      "monitored_by": [
-        {
-          "account_id": "1262844103814983688",
-          "account_type": "streamer"
-        }
-      ]
-    },
-    {
-      "id": "2134143100452798959",
-      "author_id": "1262844103814983688",
-      "text": "Pobre momo lo hicieron pija",
-      "url": "https://x.com/deowasd/status/2134143100452798959",
-      "expanded_urls": [],
-      "created_at": "2026-12-19T04:25:40.000Z",
-      "replies": 2,
-      "reposts": 0,
-      "likes": 31,
-      "views": 1576,
+      "views": 4923,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -477,7 +503,7 @@
       ],
       "created_at": "2026-12-22T12:24:36.000Z",
       "replies": 0,
-      "reposts": 37118,
+      "reposts": 78625,
       "likes": 0,
       "views": 0,
       "monitored_by": [
@@ -535,7 +561,7 @@
       "replies": 2,
       "reposts": 0,
       "likes": 6,
-      "views": 625,
+      "views": 626,
       "monitored_by": [
         {
           "account_id": "3085086228",
@@ -573,7 +599,7 @@
       "replies": 0,
       "reposts": 1,
       "likes": 35,
-      "views": 2418,
+      "views": 2468,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -593,7 +619,7 @@
       "replies": 1,
       "reposts": 2,
       "likes": 30,
-      "views": 2661,
+      "views": 2691,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -613,7 +639,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 31,
-      "views": 3046,
+      "views": 3067,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -631,7 +657,7 @@
       "replies": 68,
       "reposts": 8,
       "likes": 396,
-      "views": 78659,
+      "views": 78685,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -651,7 +677,7 @@
       "replies": 0,
       "reposts": 2,
       "likes": 27,
-      "views": 3315,
+      "views": 3317,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -670,8 +696,8 @@
       "created_at": "2026-12-21T14:52:43.000Z",
       "replies": 3,
       "reposts": 6,
-      "likes": 152,
-      "views": 4325,
+      "likes": 166,
+      "views": 5003,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -691,7 +717,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 5,
-      "views": 202,
+      "views": 206,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -711,7 +737,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 3,
-      "views": 238,
+      "views": 239,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -731,7 +757,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 8,
-      "views": 858,
+      "views": 919,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -749,7 +775,7 @@
       "replies": 5,
       "reposts": 1,
       "likes": 36,
-      "views": 1679,
+      "views": 1684,
       "monitored_by": [
         {
           "account_id": "792712514429673472",

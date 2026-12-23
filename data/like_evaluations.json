@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-22T14:14:27.228642+00:00",
-  "total": 240,
+  "updated_at": "2026-12-23T14:14:42.213729+00:00",
+  "total": 245,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1681,6 +1681,41 @@
       "score": 45,
       "category": "other",
       "reason": "La publicación es un retweet genérico que solo contiene un enlace a una imagen multimedia sin texto descriptivo, aportando escaso valor o contexto para una interacción genuina."
+    },
+    "2135517781751689572": {
+      "post_id": "2135517781751689572",
+      "should_like": true,
+      "score": 90,
+      "category": "twitch",
+      "reason": "La publicación incluye un enlace válido a Twitch (twitch.tv/rustspain), cumpliendo con la prioridad de plataformas de contenido."
+    },
+    "2135390252676026661": {
+      "post_id": "2135390252676026661",
+      "should_like": true,
+      "score": 88,
+      "category": "rust",
+      "reason": "Contenido oficial y relevante que destaca el libro de arte de Rust, aportando valor genuino e información de interés para la comunidad."
+    },
+    "2135418900737364268": {
+      "post_id": "2135418900737364268",
+      "should_like": true,
+      "score": 85,
+      "category": "rust",
+      "reason": "La publicación aporta valor genuino al mostrar un primer vistazo a la nueva característica de personalización de personajes en Rust, generando interés en la comunidad."
+    },
+    "2135459455965999113": {
+      "post_id": "2135459455965999113",
+      "should_like": true,
+      "score": 80,
+      "category": "gaming",
+      "reason": "Refleja un logro personal y una oportunidad de relación con creadores al mencionar una aparición en un video de SerWinterGaming."
+    },
+    "2135457653929197932": {
+      "post_id": "2135457653929197932",
+      "should_like": false,
+      "score": 65,
+      "category": "rust",
+      "reason": "Contenido moderadamente interesante sobre el juego pero con escaso desarrollo o valor informativo para justificar un Like."
     }
   }
 }
