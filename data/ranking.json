@@ -1,7 +1,7 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-24T06:09:15.441307+00:00",
-  "model": "gemini-3.5-flash-lite",
+  "analyzed_at": "2026-12-24T10:02:06.031114+00:00",
+  "model": null,
   "total": 40,
   "ranking": [
     {
