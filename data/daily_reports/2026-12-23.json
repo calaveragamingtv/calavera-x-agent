@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-23",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "totals": {
+    "like": 3,
+    "reply": 2,
+    "repost": 2,
+    "analyzed": 7,
+    "failed": 0,
+    "drafted": 0,
+    "interactions": 7
+  },
+  "actions": {
+    "like": [
+      {
+        "post_id": "2135418900737364268",
+        "author": "RustoriaServers",
+        "text": "Character Customization in Rust is here, first looks. 👀 https://t.co/up37ePOq9H",
+        "post_url": "https://x.com/RustoriaServers/status/2135418900737364268",
+        "action_url": "https://x.com/RustoriaServers/status/2135418900737364268",
+        "completed_at": "11:14:47",
+        "reply_text": null
+      },
+      {
+        "post_id": "2135517781751689572",
+        "author": "RustSpain_com",
+        "text": "Personalización de Personajes ¡Echamos un vistazo! + NUEVO SERVER AIMTRAIN Facechecks / Targets / NPC y más!\nhttps://t.co/7uapTNINKx\nhttps://t.co/cTqyq4jJ6U",
+        "post_url": "https://x.com/RustSpain_com/status/2135517781751689572",
+        "action_url": "https://x.com/RustSpain_com/status/2135517781751689572",
+        "completed_at": "11:14:45",
+        "reply_text": null
+      },
+      {
+        "post_id": "2135390252676026661",
+        "author": "playrust",
+        "text": "Discover how the world of Rust was built. 🎨☢️🖌️\n\nThe Art of Rust is a beautifully crafted, full-colour hardback book that showcases Rust's journey from concept to final game.\n\nGet your copy here: https://t.co/sgXegXlAGE https://t.co/DyKWyNXecC",
+        "post_url": "https://x.com/playrust/status/2135390252676026661",
+        "action_url": "https://x.com/playrust/status/2135390252676026661",
+        "completed_at": "11:14:47",
+        "reply_text": null
+      }
+    ],
+    "reply": [
+      {
+        "post_id": "2135517781751689572",
+        "author": "RustSpain_com",
+        "text": "Personalización de Personajes ¡Echamos un vistazo! + NUEVO SERVER AIMTRAIN Facechecks / Targets / NPC y más!\nhttps://t.co/7uapTNINKx\nhttps://t.co/cTqyq4jJ6U",
+        "post_url": "https://x.com/RustSpain_com/status/2135517781751689572",
+        "action_url": "https://x.com/i/status/2135740889058422870",
+        "completed_at": "11:14:42",
+        "reply_text": "El server de aimtrain con targets y bots viene joya para calentar antes de entrar al oficial. Buena iniciativa."
+      },
+      {
+        "post_id": "2135457653929197932",
+        "author": "deowasd",
+        "text": "Bueno dejo de rascarme las pelotas y me pongo a laburar? WIPE Navideño?",
+        "post_url": "https://x.com/deowasd/status/2135457653929197932",
+        "action_url": "https://x.com/i/status/2135740891864388061",
+        "completed_at": "11:14:43",
+        "reply_text": "Se viene el jengibre radioactivo y los regalos choreados en el monumento. Arranca la tortura navideña."
+      }
+    ],
+    "repost": [
+      {
+        "post_id": "2135418900737364268",
+        "author": "RustoriaServers",
+        "text": "Character Customization in Rust is here, first looks. 👀 https://t.co/up37ePOq9H",
+        "post_url": "https://x.com/RustoriaServers/status/2135418900737364268",
+        "action_url": "https://x.com/RustoriaServers/status/2135418900737364268",
+        "completed_at": "11:14:44",
+        "reply_text": null
+      },
+      {
+        "post_id": "2135390252676026661",
+        "author": "playrust",
+        "text": "Discover how the world of Rust was built. 🎨☢️🖌️\n\nThe Art of Rust is a beautifully crafted, full-colour hardback book that showcases Rust's journey from concept to final game.\n\nGet your copy here: https://t.co/sgXegXlAGE https://t.co/DyKWyNXecC",
+        "post_url": "https://x.com/playrust/status/2135390252676026661",
+        "action_url": "https://x.com/playrust/status/2135390252676026661",
+        "completed_at": "11:14:44",
+        "reply_text": null
+      }
+    ]
+  }
+}
