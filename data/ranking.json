@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-23T18:11:42.988864+00:00",
+  "analyzed_at": "2026-12-24T06:09:15.441307+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 40,
   "ranking": [
@@ -141,6 +141,14 @@
       "reason": "Anuncia el wipe de servidores hispanos de Rust, relevante para jugadores pero con baja capacidad directa de interacción o aporte para un creador de contenido."
     },
     {
+      "post_id": "2135876732251165004",
+      "score": 65,
+      "category": "gameplay",
+      "priority": "medium",
+      "recommended_action": "reply",
+      "reason": "Menciona directamente a @playrust y el estado de un wipe, lo cual es relevante para la comunidad y genera oportunidad de interactuar compartiendo experiencias de juego."
+    },
+    {
       "post_id": "2131499536098947241",
       "score": 65,
       "category": "discussion",
@@ -157,14 +165,6 @@
       "reason": "Toca el tema del wipe navideño, generando conversación sobre la actualidad del juego y los preparativos para las fiestas. Permite aportar la perspectiva propia como creador de contenido."
     },
     {
-      "post_id": "2135077318909694363",
-      "score": 50,
-      "category": "creator",
-      "priority": "medium",
-      "recommended_action": "reply",
-      "reason": "Menciona 'snowball' y stream de Rust, permitiendo a CalaveraGaming interactuar con otro creador sobre dinámicas del juego."
-    },
-    {
       "post_id": "2134744178076586081",
       "score": 45,
       "category": "community",
@@ -179,14 +179,6 @@
       "priority": "medium",
       "recommended_action": "ignore",
       "reason": "Menciona un logro personal relacionado con aparecer en un video de SerWinterGaming. Aunque involucra a un creador relevante, es una anécdota personal con baja oportunidad de aporte para CalaveraGaming."
-    },
-    {
-      "post_id": "2134310480089100486",
-      "score": 45,
-      "category": "creator",
-      "priority": "medium",
-      "recommended_action": "ignore",
-      "reason": "Publicación de un creador menor anunciando sus streams de drops en Kick, baja oportunidad de aporte original para CalaveraGaming."
     },
     {
       "post_id": "2132806118451696029",
@@ -219,6 +211,14 @@
       "priority": "medium",
       "recommended_action": "ignore",
       "reason": "Creación ingeniosa dentro del juego por parte de un creador."
+    },
+    {
+      "post_id": "2135812213440938180",
+      "score": 35,
+      "category": "community",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "Menciona a Rust pero es una frase muy general y coloquial sin información relevante, novedad ni potencial claro de conversación profunda."
     },
     {
       "post_id": "2135025677392810064",

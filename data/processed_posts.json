@@ -63,7 +63,7 @@
         }
       },
       "likes": 1237,
-      "views": 390031,
+      "views": 390128,
       "replies": 75,
       "reposts": 123
     },
@@ -134,7 +134,7 @@
         }
       },
       "likes": 120,
-      "views": 24241,
+      "views": 24247,
       "replies": 5,
       "reposts": 8
     },
@@ -8885,7 +8885,7 @@
         }
       },
       "likes": 3,
-      "views": 1724,
+      "views": 1726,
       "replies": 1,
       "reposts": 0
     },
@@ -8956,7 +8956,7 @@
         }
       },
       "likes": 35,
-      "views": 7903,
+      "views": 7905,
       "replies": 0,
       "reposts": 2
     },
@@ -9337,7 +9337,7 @@
         }
       },
       "likes": 7,
-      "views": 2280,
+      "views": 2282,
       "replies": 2,
       "reposts": 0
     },
@@ -9401,7 +9401,7 @@
         }
       },
       "likes": 6,
-      "views": 2350,
+      "views": 2352,
       "replies": 0,
       "reposts": 0
     },
@@ -9466,7 +9466,7 @@
         }
       },
       "likes": 7,
-      "views": 866,
+      "views": 869,
       "replies": 2,
       "reposts": 2
     },
@@ -12601,7 +12601,7 @@
         }
       },
       "likes": 396,
-      "views": 78693,
+      "views": 78716,
       "replies": 68,
       "reposts": 8
     },
@@ -13717,7 +13717,7 @@
         }
       },
       "likes": 6,
-      "views": 627,
+      "views": 630,
       "replies": 2,
       "reposts": 0
     },
@@ -13786,7 +13786,7 @@
         }
       },
       "likes": 36,
-      "views": 1684,
+      "views": 1687,
       "replies": 5,
       "reposts": 1
     },
@@ -13981,7 +13981,7 @@
         }
       },
       "likes": 31,
-      "views": 3076,
+      "views": 3083,
       "replies": 0,
       "reposts": 0
     },
@@ -14184,7 +14184,7 @@
         }
       },
       "likes": 30,
-      "views": 2707,
+      "views": 2727,
       "replies": 1,
       "reposts": 2
     },
@@ -14320,10 +14320,10 @@
           }
         }
       },
-      "likes": 195,
-      "views": 21610,
+      "likes": 196,
+      "views": 21823,
       "replies": 16,
-      "reposts": 23
+      "reposts": 24
     },
     "2133640900698055045": {
       "id": "2133640900698055045",
@@ -14454,7 +14454,7 @@
         }
       },
       "likes": 8,
-      "views": 924,
+      "views": 961,
       "replies": 0,
       "reposts": 0
     },
@@ -14597,7 +14597,7 @@
         }
       },
       "likes": 170,
-      "views": 17514,
+      "views": 17677,
       "replies": 2,
       "reposts": 26
     },
@@ -14923,7 +14923,7 @@
         }
       },
       "likes": 213,
-      "views": 25724,
+      "views": 25947,
       "replies": 7,
       "reposts": 20
     },
@@ -15059,7 +15059,7 @@
         }
       },
       "likes": 22,
-      "views": 4230,
+      "views": 4236,
       "replies": 3,
       "reposts": 2
     },
@@ -15311,7 +15311,7 @@
         }
       },
       "likes": 35,
-      "views": 2487,
+      "views": 2510,
       "replies": 0,
       "reposts": 1
     },
@@ -15377,7 +15377,7 @@
         }
       },
       "likes": 3,
-      "views": 239,
+      "views": 241,
       "replies": 0,
       "reposts": 0
     },
@@ -15447,9 +15447,9 @@
           }
         }
       },
-      "likes": 161,
-      "views": 22493,
-      "replies": 9,
+      "likes": 162,
+      "views": 22811,
+      "replies": 11,
       "reposts": 25
     },
     "2134690444260889071": {
@@ -15514,7 +15514,7 @@
         }
       },
       "likes": 5,
-      "views": 206,
+      "views": 208,
       "replies": 1,
       "reposts": 0
     },
@@ -15574,7 +15574,7 @@
         }
       },
       "likes": 1,
-      "views": 108,
+      "views": 112,
       "replies": 0,
       "reposts": 0
     },
@@ -15606,13 +15606,17 @@
       },
       "actions": {
         "like": {
-          "status": "not_started",
-          "attempts": 0,
-          "last_attempt_at": null,
-          "completed_at": null,
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-24T06:09:21.581156+00:00",
+          "completed_at": "2026-12-24T06:09:22.739528+00:00",
           "error": null,
-          "external_id": null,
-          "payload": null
+          "external_id": "2135033816565559354",
+          "payload": {
+            "post_id": "2135033816565559354",
+            "mode": "live",
+            "stage": "completed"
+          }
         },
         "reply": {
           "status": "not_started",
@@ -15634,7 +15638,7 @@
         }
       },
       "likes": 4,
-      "views": 505,
+      "views": 511,
       "replies": 0,
       "reposts": 0
     },
@@ -15825,7 +15829,7 @@
         }
       },
       "likes": 166,
-      "views": 5031,
+      "views": 5077,
       "replies": 3,
       "reposts": 6
     },
@@ -15889,7 +15893,7 @@
       "likes": 0,
       "views": 0,
       "replies": 0,
-      "reposts": 80123
+      "reposts": 82763
     },
     "2135418900737364268": {
       "id": "2135418900737364268",
@@ -15956,10 +15960,10 @@
           }
         }
       },
-      "likes": 205,
-      "views": 27521,
-      "replies": 27,
-      "reposts": 14
+      "likes": 225,
+      "views": 29470,
+      "replies": 29,
+      "reposts": 18
     },
     "2135517781751689572": {
       "id": "2135517781751689572",
@@ -16029,7 +16033,7 @@
         }
       },
       "likes": 5,
-      "views": 398,
+      "views": 442,
       "replies": 1,
       "reposts": 0
     },
@@ -16040,6 +16044,7 @@
       "url": "https://x.com/playrust/status/2135390252676026661",
       "created_at": "2026-12-22T15:01:24.000Z",
       "expanded_urls": [
+        "https://www.darkhorse.com/books/3009-843/art-of-rust-hc/",
         "https://twitter.com/playrust/status/2135390252676026661/video/1"
       ],
       "monitored_by": [
@@ -16098,10 +16103,10 @@
           }
         }
       },
-      "likes": 111,
-      "views": 12162,
-      "replies": 12,
-      "reposts": 9
+      "likes": 120,
+      "views": 13324,
+      "replies": 15,
+      "reposts": 10
     },
     "2135459455965999113": {
       "id": "2135459455965999113",
@@ -16161,7 +16166,7 @@
         }
       },
       "likes": 12,
-      "views": 695,
+      "views": 822,
       "replies": 0,
       "reposts": 0
     },
@@ -16226,7 +16231,7 @@
         }
       },
       "likes": 7,
-      "views": 499,
+      "views": 540,
       "replies": 3,
       "reposts": 0
     },
@@ -16260,13 +16265,17 @@
       },
       "actions": {
         "like": {
-          "status": "not_started",
-          "attempts": 0,
-          "last_attempt_at": null,
-          "completed_at": null,
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-24T06:09:20.293929+00:00",
+          "completed_at": "2026-12-24T06:09:21.563289+00:00",
           "error": null,
-          "external_id": null,
-          "payload": null
+          "external_id": "2135754268049072192",
+          "payload": {
+            "post_id": "2135754268049072192",
+            "mode": "live",
+            "stage": "completed"
+          }
         },
         "reply": {
           "status": "not_started",
@@ -16287,8 +16296,8 @@
           "payload": null
         }
       },
-      "likes": 3,
-      "views": 118,
+      "likes": 4,
+      "views": 192,
       "replies": 1,
       "reposts": 0
     },
@@ -16322,6 +16331,137 @@
       },
       "actions": {
         "like": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-24T06:09:19.008522+00:00",
+          "completed_at": "2026-12-24T06:09:20.276284+00:00",
+          "error": null,
+          "external_id": "2135784474688225697",
+          "payload": {
+            "post_id": "2135784474688225697",
+            "mode": "live",
+            "stage": "completed"
+          }
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 23,
+      "views": 1790,
+      "replies": 1,
+      "reposts": 2
+    },
+    "2135876732251165004": {
+      "id": "2135876732251165004",
+      "author_id": "1262844103814983688",
+      "text": "Solo wipe going ok @playrust https://t.co/P9S3u253bE",
+      "url": "https://x.com/deowasd/status/2135876732251165004",
+      "created_at": "2026-12-23T23:14:30.000Z",
+      "expanded_urls": [
+        "https://twitter.com/deowasd/status/2135876732251165004/photo/1"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-24T06:08:40.020400+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2135876732251165004",
+          "score": 65,
+          "category": "gameplay",
+          "priority": "medium",
+          "recommended_action": "reply",
+          "reason": "Menciona directamente a @playrust y el estado de un wipe, lo cual es relevante para la comunidad y genera oportunidad de interactuar compartiendo experiencias de juego."
+        },
+        "completed_at": "2026-12-24T06:09:15.405053+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-24T06:09:17.813685+00:00",
+          "completed_at": "2026-12-24T06:09:18.990940+00:00",
+          "error": null,
+          "external_id": "2135981122085584917",
+          "payload": {
+            "post_id": "2135876732251165004",
+            "reply_text": "Solo is always suffering, good luck keeping that base up 😂",
+            "mode": "live",
+            "stage": "completed"
+          }
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 13,
+      "views": 519,
+      "replies": 2,
+      "reposts": 0
+    },
+    "2135812213440938180": {
+      "id": "2135812213440938180",
+      "author_id": "1262844103814983688",
+      "text": "RUST amigos, nos busquen mas",
+      "url": "https://x.com/deowasd/status/2135812213440938180",
+      "created_at": "2026-12-23T18:58:07.000Z",
+      "expanded_urls": [],
+      "monitored_by": [
+        {
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-24T06:08:40.020416+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2135812213440938180",
+          "score": 35,
+          "category": "community",
+          "priority": "low",
+          "recommended_action": "ignore",
+          "reason": "Menciona a Rust pero es una frase muy general y coloquial sin información relevante, novedad ni potencial claro de conversación profunda."
+        },
+        "completed_at": "2026-12-24T06:09:15.422435+00:00"
+      },
+      "actions": {
+        "like": {
           "status": "not_started",
           "attempts": 0,
           "last_attempt_at": null,
@@ -16349,9 +16489,9 @@
           "payload": null
         }
       },
-      "likes": 10,
-      "views": 911,
-      "replies": 1,
+      "likes": 35,
+      "views": 2918,
+      "replies": 2,
       "reposts": 0
     }
   }

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23T14:14:42.213729+00:00",
-  "total": 245,
+  "updated_at": "2026-12-24T06:09:17.757146+00:00",
+  "total": 249,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1716,6 +1716,34 @@
       "score": 65,
       "category": "rust",
       "reason": "Contenido moderadamente interesante sobre el juego pero con escaso desarrollo o valor informativo para justificar un Like."
+    },
+    "2135754268049072192": {
+      "post_id": "2135754268049072192",
+      "should_like": true,
+      "score": 90,
+      "category": "kick",
+      "reason": "La publicación contiene un enlace válido a la plataforma Kick, aplicando la prioridad correspondiente para oportunidades con creadores."
+    },
+    "2135784474688225697": {
+      "post_id": "2135784474688225697",
+      "should_like": true,
+      "score": 90,
+      "category": "kick",
+      "reason": "La publicación incluye un enlace válido a la plataforma Kick, cumpliendo con la prioridad para apoyar transmisiones de creadores."
+    },
+    "2135876732251165004": {
+      "post_id": "2135876732251165004",
+      "should_like": true,
+      "score": 80,
+      "category": "rust",
+      "reason": "La publicación comparte una experiencia personal sobre un solo wipe en Rust con buena recepción en la comunidad."
+    },
+    "2135812213440938180": {
+      "post_id": "2135812213440938180",
+      "should_like": true,
+      "score": 76,
+      "category": "rust",
+      "reason": "Es un comentario entretenido y cercano sobre el juego Rust que genera interacción con la comunidad."
     }
   }
 }

@@ -11,7 +11,7 @@
     "replies": 75,
     "reposts": 123,
     "likes": 1237,
-    "views": 390031,
+    "views": 390128,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -28,10 +28,10 @@
       "https://twitter.com/RustoriaServers/status/2135418900737364268/video/1"
     ],
     "created_at": "2026-12-22T16:55:14.000Z",
-    "replies": 27,
-    "reposts": 14,
-    "likes": 205,
-    "views": 27521,
+    "replies": 29,
+    "reposts": 18,
+    "likes": 225,
+    "views": 29470,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -51,7 +51,7 @@
     "replies": 5,
     "reposts": 8,
     "likes": 120,
-    "views": 24241,
+    "views": 24247,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -107,7 +107,7 @@
     "replies": 2,
     "reposts": 0,
     "likes": 7,
-    "views": 2280,
+    "views": 2282,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -125,7 +125,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 6,
-    "views": 2350,
+    "views": 2352,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -146,7 +146,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 3,
-    "views": 1724,
+    "views": 1726,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -167,7 +167,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 35,
-    "views": 7903,
+    "views": 7905,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -205,7 +205,7 @@
     "replies": 2,
     "reposts": 2,
     "likes": 7,
-    "views": 866,
+    "views": 869,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -226,7 +226,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 5,
-    "views": 398,
+    "views": 442,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -244,7 +244,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 4,
-    "views": 505,
+    "views": 511,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -264,7 +264,7 @@
     "replies": 3,
     "reposts": 2,
     "likes": 22,
-    "views": 4230,
+    "views": 4236,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -282,7 +282,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 1,
-    "views": 108,
+    "views": 112,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -296,13 +296,14 @@
     "text": "Discover how the world of Rust was built. 🎨☢️🖌️\n\nThe Art of Rust is a beautifully crafted, full-colour hardback book that showcases Rust's journey from concept to final game.\n\nGet your copy here: https://t.co/sgXegXlAGE https://t.co/DyKWyNXecC",
     "url": "https://x.com/playrust/status/2135390252676026661",
     "expanded_urls": [
+      "https://www.darkhorse.com/books/3009-843/art-of-rust-hc/",
       "https://twitter.com/playrust/status/2135390252676026661/video/1"
     ],
     "created_at": "2026-12-22T15:01:24.000Z",
-    "replies": 12,
-    "reposts": 9,
-    "likes": 111,
-    "views": 12162,
+    "replies": 15,
+    "reposts": 10,
+    "likes": 120,
+    "views": 13324,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -320,10 +321,10 @@
       "https://twitter.com/playrust/status/2134695348350185902/video/1"
     ],
     "created_at": "2026-12-20T17:00:06.000Z",
-    "replies": 9,
+    "replies": 11,
     "reposts": 25,
-    "likes": 161,
-    "views": 22493,
+    "likes": 162,
+    "views": 22811,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -344,7 +345,7 @@
     "replies": 7,
     "reposts": 20,
     "likes": 213,
-    "views": 25724,
+    "views": 25947,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -365,7 +366,7 @@
     "replies": 2,
     "reposts": 26,
     "likes": 170,
-    "views": 17514,
+    "views": 17677,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -384,13 +385,51 @@
     ],
     "created_at": "2026-12-17T18:30:17.000Z",
     "replies": 16,
-    "reposts": 23,
-    "likes": 195,
-    "views": 21610,
+    "reposts": 24,
+    "likes": 196,
+    "views": 21823,
     "monitored_by": [
       {
         "account_id": "1542707718",
         "account_type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2135876732251165004",
+    "author_id": "1262844103814983688",
+    "text": "Solo wipe going ok @playrust https://t.co/P9S3u253bE",
+    "url": "https://x.com/deowasd/status/2135876732251165004",
+    "expanded_urls": [
+      "https://twitter.com/deowasd/status/2135876732251165004/photo/1"
+    ],
+    "created_at": "2026-12-23T23:14:30.000Z",
+    "replies": 2,
+    "reposts": 0,
+    "likes": 13,
+    "views": 519,
+    "monitored_by": [
+      {
+        "account_id": "1262844103814983688",
+        "account_type": "streamer"
+      }
+    ]
+  },
+  {
+    "id": "2135812213440938180",
+    "author_id": "1262844103814983688",
+    "text": "RUST amigos, nos busquen mas",
+    "url": "https://x.com/deowasd/status/2135812213440938180",
+    "expanded_urls": [],
+    "created_at": "2026-12-23T18:58:07.000Z",
+    "replies": 2,
+    "reposts": 0,
+    "likes": 35,
+    "views": 2918,
+    "monitored_by": [
+      {
+        "account_id": "1262844103814983688",
+        "account_type": "streamer"
       }
     ]
   },
@@ -405,8 +444,8 @@
     "created_at": "2026-12-23T15:07:52.000Z",
     "replies": 1,
     "reposts": 0,
-    "likes": 3,
-    "views": 118,
+    "likes": 4,
+    "views": 192,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -426,7 +465,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 12,
-    "views": 695,
+    "views": 822,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -444,45 +483,7 @@
     "replies": 3,
     "reposts": 0,
     "likes": 7,
-    "views": 499,
-    "monitored_by": [
-      {
-        "account_id": "1262844103814983688",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
-    "id": "2135077318909694363",
-    "author_id": "1262844103814983688",
-    "text": "Familia hoy no hay stream, mañana snowball? Se pica",
-    "url": "https://x.com/deowasd/status/2135077318909694363",
-    "expanded_urls": [],
-    "created_at": "2026-12-21T18:17:55.000Z",
-    "replies": 2,
-    "reposts": 0,
-    "likes": 24,
-    "views": 3048,
-    "monitored_by": [
-      {
-        "account_id": "1262844103814983688",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
-    "id": "2134310480089100486",
-    "author_id": "1262844103814983688",
-    "text": "Фармите дропы на Kick — долгий стрим! 🎁DROPS🎁 https://t.co/pcHbgAfBMs Rust никогда не умирает",
-    "url": "https://x.com/deowasd/status/2134310480089100486",
-    "expanded_urls": [
-      "https://kick.com/DEOWASD"
-    ],
-    "created_at": "2026-12-19T15:30:46.000Z",
-    "replies": 1,
-    "reposts": 0,
-    "likes": 4,
-    "views": 386,
+    "views": 540,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -500,7 +501,7 @@
     ],
     "created_at": "2026-12-22T12:24:36.000Z",
     "replies": 0,
-    "reposts": 80123,
+    "reposts": 82763,
     "likes": 0,
     "views": 0,
     "monitored_by": [
@@ -558,7 +559,7 @@
     "replies": 2,
     "reposts": 0,
     "likes": 6,
-    "views": 627,
+    "views": 630,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -594,9 +595,9 @@
     ],
     "created_at": "2026-12-23T17:07:54.000Z",
     "replies": 1,
-    "reposts": 0,
-    "likes": 10,
-    "views": 911,
+    "reposts": 2,
+    "likes": 23,
+    "views": 1790,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -616,7 +617,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 35,
-    "views": 2487,
+    "views": 2510,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -636,7 +637,7 @@
     "replies": 1,
     "reposts": 2,
     "likes": 30,
-    "views": 2707,
+    "views": 2727,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -656,7 +657,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 31,
-    "views": 3076,
+    "views": 3083,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -674,7 +675,7 @@
     "replies": 68,
     "reposts": 8,
     "likes": 396,
-    "views": 78693,
+    "views": 78716,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -694,7 +695,7 @@
     "replies": 3,
     "reposts": 6,
     "likes": 166,
-    "views": 5031,
+    "views": 5077,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -714,7 +715,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 5,
-    "views": 206,
+    "views": 208,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -734,7 +735,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 3,
-    "views": 239,
+    "views": 241,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -754,7 +755,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 8,
-    "views": 924,
+    "views": 961,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -772,7 +773,7 @@
     "replies": 5,
     "reposts": 1,
     "likes": 36,
-    "views": 1684,
+    "views": 1687,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
