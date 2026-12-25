@@ -63,7 +63,7 @@
         }
       },
       "likes": 1237,
-      "views": 390155,
+      "views": 390340,
       "replies": 75,
       "reposts": 123
     },
@@ -134,7 +134,7 @@
         }
       },
       "likes": 120,
-      "views": 24248,
+      "views": 24262,
       "replies": 5,
       "reposts": 8
     },
@@ -8885,7 +8885,7 @@
         }
       },
       "likes": 3,
-      "views": 1726,
+      "views": 1736,
       "replies": 1,
       "reposts": 0
     },
@@ -8956,7 +8956,7 @@
         }
       },
       "likes": 35,
-      "views": 7905,
+      "views": 7913,
       "replies": 0,
       "reposts": 2
     },
@@ -9337,7 +9337,7 @@
         }
       },
       "likes": 7,
-      "views": 2282,
+      "views": 2292,
       "replies": 2,
       "reposts": 0
     },
@@ -9401,7 +9401,7 @@
         }
       },
       "likes": 6,
-      "views": 2352,
+      "views": 2362,
       "replies": 0,
       "reposts": 0
     },
@@ -9466,7 +9466,7 @@
         }
       },
       "likes": 7,
-      "views": 869,
+      "views": 871,
       "replies": 2,
       "reposts": 2
     },
@@ -12601,7 +12601,7 @@
         }
       },
       "likes": 396,
-      "views": 78723,
+      "views": 78755,
       "replies": 68,
       "reposts": 8
     },
@@ -13981,7 +13981,7 @@
         }
       },
       "likes": 31,
-      "views": 3090,
+      "views": 3103,
       "replies": 0,
       "reposts": 0
     },
@@ -14184,7 +14184,7 @@
         }
       },
       "likes": 30,
-      "views": 2734,
+      "views": 2759,
       "replies": 1,
       "reposts": 2
     },
@@ -14454,7 +14454,7 @@
         }
       },
       "likes": 8,
-      "views": 961,
+      "views": 973,
       "replies": 0,
       "reposts": 0
     },
@@ -14596,8 +14596,8 @@
           }
         }
       },
-      "likes": 170,
-      "views": 17705,
+      "likes": 171,
+      "views": 17975,
       "replies": 2,
       "reposts": 26
     },
@@ -14923,7 +14923,7 @@
         }
       },
       "likes": 213,
-      "views": 25993,
+      "views": 26349,
       "replies": 7,
       "reposts": 20
     },
@@ -15059,7 +15059,7 @@
         }
       },
       "likes": 22,
-      "views": 4237,
+      "views": 4243,
       "replies": 3,
       "reposts": 2
     },
@@ -15310,8 +15310,8 @@
           "payload": null
         }
       },
-      "likes": 35,
-      "views": 2516,
+      "likes": 36,
+      "views": 2549,
       "replies": 0,
       "reposts": 1
     },
@@ -15377,7 +15377,7 @@
         }
       },
       "likes": 3,
-      "views": 241,
+      "views": 242,
       "replies": 0,
       "reposts": 0
     },
@@ -15447,8 +15447,8 @@
           }
         }
       },
-      "likes": 162,
-      "views": 22879,
+      "likes": 163,
+      "views": 23391,
       "replies": 11,
       "reposts": 25
     },
@@ -15514,7 +15514,7 @@
         }
       },
       "likes": 5,
-      "views": 208,
+      "views": 211,
       "replies": 1,
       "reposts": 0
     },
@@ -15638,7 +15638,7 @@
         }
       },
       "likes": 5,
-      "views": 514,
+      "views": 523,
       "replies": 0,
       "reposts": 0
     },
@@ -15829,7 +15829,7 @@
         }
       },
       "likes": 166,
-      "views": 5079,
+      "views": 5100,
       "replies": 3,
       "reposts": 6
     },
@@ -15893,7 +15893,7 @@
       "likes": 0,
       "views": 0,
       "replies": 0,
-      "reposts": 82965
+      "reposts": 83328
     },
     "2135418900737364268": {
       "id": "2135418900737364268",
@@ -15960,9 +15960,9 @@
           }
         }
       },
-      "likes": 226,
-      "views": 29916,
-      "replies": 29,
+      "likes": 231,
+      "views": 30768,
+      "replies": 30,
       "reposts": 18
     },
     "2135517781751689572": {
@@ -16033,7 +16033,7 @@
         }
       },
       "likes": 5,
-      "views": 448,
+      "views": 500,
       "replies": 1,
       "reposts": 0
     },
@@ -16103,9 +16103,9 @@
           }
         }
       },
-      "likes": 121,
-      "views": 13592,
-      "replies": 16,
+      "likes": 122,
+      "views": 14517,
+      "replies": 17,
       "reposts": 10
     },
     "2135459455965999113": {
@@ -16362,8 +16362,8 @@
           "payload": null
         }
       },
-      "likes": 24,
-      "views": 1862,
+      "likes": 29,
+      "views": 2136,
       "replies": 1,
       "reposts": 2
     },
@@ -16429,8 +16429,8 @@
           "payload": null
         }
       },
-      "likes": 13,
-      "views": 554,
+      "likes": 15,
+      "views": 680,
       "replies": 3,
       "reposts": 0
     },
@@ -16489,10 +16489,592 @@
           "payload": null
         }
       },
-      "likes": 38,
-      "views": 3134,
-      "replies": 2,
+      "likes": 48,
+      "views": 3828,
+      "replies": 3,
       "reposts": 1
+    },
+    "2136065524857815173": {
+      "id": "2136065524857815173",
+      "author_id": "742290493292285952",
+      "text": "RTG just got a MASSIVE update 🔥\n\nNew features, new additions, all live right now on Rustoria Training Grounds. Get your practice in before today's wipes!\n\nServers in EU, US and AU 🌍 https://t.co/gSVl2PdsWI",
+      "url": "https://x.com/RustoriaServers/status/2136065524857815173",
+      "created_at": "2026-12-24T11:44:41.000Z",
+      "expanded_urls": [
+        "https://twitter.com/RustoriaServers/status/2136065524857815173/video/1"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "742290493292285952",
+          "account_type": "server"
+        }
+      ],
+      "first_seen_at": "2026-12-25T06:04:17.466991+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2136065524857815173",
+          "score": 85,
+          "category": "update",
+          "priority": "high",
+          "recommended_action": "repost",
+          "reason": "Anuncio de una actualización masiva en los servidores de entrenamiento de Rustoria (RTG) justo antes del wipe, muy relevante para la comunidad competitiva de Rust."
+        },
+        "completed_at": "2026-12-25T06:04:22.175986+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-25T06:05:09.147336+00:00",
+          "completed_at": "2026-12-25T06:05:09.790207+00:00",
+          "error": null,
+          "external_id": "2136065524857815173",
+          "payload": {
+            "post_id": "2136065524857815173",
+            "mode": "live",
+            "stage": "completed"
+          }
+        }
+      },
+      "likes": 47,
+      "views": 6206,
+      "replies": 1,
+      "reposts": 3
+    },
+    "2136125394357035209": {
+      "id": "2136125394357035209",
+      "author_id": "779120759000137728",
+      "text": "Wipeados nuestros servidores RustSpain x5, Vanilla Main y Vanilla Solo Only.\n\n¡Disfruta de este Wipe en tus vacaciones de Navidad! ¡Felices Fiestas! 🎅",
+      "url": "https://x.com/RustSpain_com/status/2136125394357035209",
+      "created_at": "2026-12-24T15:42:35.000Z",
+      "expanded_urls": [],
+      "monitored_by": [
+        {
+          "account_id": "779120759000137728",
+          "account_type": "server"
+        }
+      ],
+      "first_seen_at": "2026-12-25T06:04:17.467051+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2136125394357035209",
+          "score": 80,
+          "category": "community",
+          "priority": "high",
+          "recommended_action": "repost",
+          "reason": "Aviso de wipe de RustSpain para servidores importantes (x5, Vanilla Main y Solo Only), información clave para jugadores de la comunidad hispanohablante."
+        },
+        "completed_at": "2026-12-25T06:04:22.194194+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-25T06:05:09.808197+00:00",
+          "completed_at": "2026-12-25T06:05:10.453180+00:00",
+          "error": null,
+          "external_id": "2136125394357035209",
+          "payload": {
+            "post_id": "2136125394357035209",
+            "mode": "live",
+            "stage": "completed"
+          }
+        }
+      },
+      "likes": 0,
+      "views": 256,
+      "replies": 0,
+      "reposts": 0
+    },
+    "2136114933884506389": {
+      "id": "2136114933884506389",
+      "author_id": "1542707718",
+      "text": "Come to the coast, take Oil Rig, have a few laughs… 🕯️☢️💥 https://t.co/cTIOjmgSOu",
+      "url": "https://x.com/playrust/status/2136114933884506389",
+      "created_at": "2026-12-24T15:01:01.000Z",
+      "expanded_urls": [
+        "https://twitter.com/playrust/status/2136114933884506389/video/1"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "1542707718",
+          "account_type": "official"
+        }
+      ],
+      "first_seen_at": "2026-12-25T06:04:17.467072+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2136114933884506389",
+          "score": 75,
+          "category": "official_news",
+          "priority": "high",
+          "recommended_action": "reply",
+          "reason": "Publicación oficial de la cuenta de PlayRust haciendo referencia a la jugabilidad en Oil Rig, excelente oportunidad para interactuar desde el perfil de CalaveraGaming."
+        },
+        "completed_at": "2026-12-25T06:04:22.209643+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-25T06:05:12.788353+00:00",
+          "completed_at": "2026-12-25T06:05:13.894550+00:00",
+          "error": null,
+          "external_id": "2136114933884506389",
+          "payload": {
+            "post_id": "2136114933884506389",
+            "mode": "live",
+            "stage": "completed"
+          }
+        },
+        "reply": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-25T06:05:07.098257+00:00",
+          "completed_at": "2026-12-25T06:05:08.029355+00:00",
+          "error": null,
+          "external_id": "2136342457470341175",
+          "payload": {
+            "post_id": "2136114933884506389",
+            "reply_text": "Famous last words before getting heavies spawned right on top of you 💀",
+            "mode": "live",
+            "stage": "completed"
+          }
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 395,
+      "views": 25043,
+      "replies": 16,
+      "reposts": 18
+    },
+    "2136145980852498688": {
+      "id": "2136145980852498688",
+      "author_id": "1262844103814983688",
+      "text": "🎁MERRY XMASS🎁 https://t.co/i5LpG4wb0w",
+      "url": "https://x.com/deowasd/status/2136145980852498688",
+      "created_at": "2026-12-24T17:04:24.000Z",
+      "expanded_urls": [
+        "https://twitter.com/deowasd/status/2136145980852498688/photo/1"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-25T06:04:17.467091+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2136145980852498688",
+          "score": 25,
+          "category": "community",
+          "priority": "low",
+          "recommended_action": "ignore",
+          "reason": "Contenido multimedia navideño genérico de un creador, escasa relación directa con la jugabilidad de Rust."
+        },
+        "completed_at": "2026-12-25T06:04:22.239985+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 23,
+      "views": 436,
+      "replies": 3,
+      "reposts": 0
+    },
+    "2136137692413108720": {
+      "id": "2136137692413108720",
+      "author_id": "1262844103814983688",
+      "text": "🎄FELIZ NAVIDAD🎄 DISFRUTEN LA VIDA 🎄 CELEBREN CON AMIGOS Y FAMILIA 🎄 CELEBREN CON RUST 🎄",
+      "url": "https://x.com/deowasd/status/2136137692413108720",
+      "created_at": "2026-12-24T16:31:28.000Z",
+      "expanded_urls": [],
+      "monitored_by": [
+        {
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-25T06:04:17.467097+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2136137692413108720",
+          "score": 45,
+          "category": "community",
+          "priority": "medium",
+          "recommended_action": "ignore",
+          "reason": "Mensaje festivo general vinculado a Rust, con poca sustancia técnica o de interacción profunda."
+        },
+        "completed_at": "2026-12-25T06:04:22.253759+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 32,
+      "views": 849,
+      "replies": 5,
+      "reposts": 0
+    },
+    "2136131692544815153": {
+      "id": "2136131692544815153",
+      "author_id": "1262844103814983688",
+      "text": "Stream especial de Navidad! Elegimos el mejor arbol de la comunidad, charlamos de las fiestas y jugamos un ratito. https://t.co/pcHbgAf3WU",
+      "url": "https://x.com/deowasd/status/2136131692544815153",
+      "created_at": "2026-12-24T16:07:37.000Z",
+      "expanded_urls": [
+        "https://kick.com/DEOWASD"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-25T06:04:17.467101+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2136131692544815153",
+          "score": 50,
+          "category": "creator",
+          "priority": "medium",
+          "recommended_action": "ignore",
+          "reason": "Anuncio de stream navideño con contenido mixto de charla y gameplay, de menor relevancia directa para análisis técnico de Rust."
+        },
+        "completed_at": "2026-12-25T06:04:22.267635+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-25T06:05:11.695335+00:00",
+          "completed_at": "2026-12-25T06:05:12.771055+00:00",
+          "error": null,
+          "external_id": "2136131692544815153",
+          "payload": {
+            "post_id": "2136131692544815153",
+            "mode": "live",
+            "stage": "completed"
+          }
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 5,
+      "views": 230,
+      "replies": 0,
+      "reposts": 0
+    },
+    "2136294184675869043": {
+      "id": "2136294184675869043",
+      "author_id": "3085086228",
+      "text": "RT @iamSuskid_: Best video to use 12:00AM 🎄 https://t.co/o6At0RqU9p",
+      "url": "https://x.com/Karinios0/status/2136294184675869043",
+      "created_at": "2026-12-25T02:53:18.000Z",
+      "expanded_urls": [
+        "https://twitter.com/iamSuskid_/status/2136178557537685735/video/1"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "3085086228",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-25T06:04:17.467112+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2136294184675869043",
+          "score": 30,
+          "category": "community",
+          "priority": "low",
+          "recommended_action": "ignore",
+          "reason": "Retweet de contenido festivo sin información sustancial sobre Rust."
+        },
+        "completed_at": "2026-12-25T06:04:22.281885+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 0,
+      "views": 1,
+      "replies": 0,
+      "reposts": 5666
+    },
+    "2136129888645959978": {
+      "id": "2136129888645959978",
+      "author_id": "3085086228",
+      "text": "Apesar de mi odio a las fiestas, espero que todos pasen una hermosa navidad y año nuevo en familia. Gracias por acompañarme un año maa ❤️‍🩹",
+      "url": "https://x.com/Karinios0/status/2136129888645959978",
+      "created_at": "2026-12-24T16:00:27.000Z",
+      "expanded_urls": [],
+      "monitored_by": [
+        {
+          "account_id": "3085086228",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-25T06:04:17.467117+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2136129888645959978",
+          "score": 20,
+          "category": "community",
+          "priority": "low",
+          "recommended_action": "ignore",
+          "reason": "Mensaje personal de salutación por las fiestas, sin mención específica al juego."
+        },
+        "completed_at": "2026-12-25T06:04:22.302639+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 21,
+      "views": 407,
+      "replies": 0,
+      "reposts": 0
+    },
+    "2136124783750508918": {
+      "id": "2136124783750508918",
+      "author_id": "792712514429673472",
+      "text": "CONSTRUI UNA BASE ARBOL DE NAVIDAD EN SOLITARIO 😱\nhttps://t.co/0Dp7ZR49LF",
+      "url": "https://x.com/nazegamingtv/status/2136124783750508918",
+      "created_at": "2026-12-24T15:40:10.000Z",
+      "expanded_urls": [
+        "https://www.youtube.com/watch?v=Wxq5NzrllfM&feature=youtu.be"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "792712514429673472",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-25T06:04:17.467147+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2136124783750508918",
+          "score": 68,
+          "category": "creator",
+          "priority": "medium",
+          "recommended_action": "reply",
+          "reason": "Contenido de un creador sobre una base temática de Navidad en solitario en Rust, ideal para interactuar y comentar sobre estrategias de construcción."
+        },
+        "completed_at": "2026-12-25T06:04:22.318834+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-25T06:05:10.468353+00:00",
+          "completed_at": "2026-12-25T06:05:11.678917+00:00",
+          "error": null,
+          "external_id": "2136124783750508918",
+          "payload": {
+            "post_id": "2136124783750508918",
+            "mode": "live",
+            "stage": "completed"
+          }
+        },
+        "reply": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-25T06:05:08.045345+00:00",
+          "completed_at": "2026-12-25T06:05:09.047675+00:00",
+          "error": null,
+          "external_id": "2136342461786333342",
+          "payload": {
+            "post_id": "2136124783750508918",
+            "reply_text": "Construir eso solo en oficial es un dolor de cabeza asegurado jajaja, bien ahí.",
+            "mode": "live",
+            "stage": "completed"
+          }
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 5,
+      "views": 375,
+      "replies": 1,
+      "reposts": 0
     }
   }
 }

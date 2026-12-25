@@ -11,7 +11,27 @@
     "replies": 75,
     "reposts": 123,
     "likes": 1237,
-    "views": 390155,
+    "views": 390340,
+    "monitored_by": [
+      {
+        "account_id": "742290493292285952",
+        "account_type": "server"
+      }
+    ]
+  },
+  {
+    "id": "2136065524857815173",
+    "author_id": "742290493292285952",
+    "text": "RTG just got a MASSIVE update 🔥\n\nNew features, new additions, all live right now on Rustoria Training Grounds. Get your practice in before today's wipes!\n\nServers in EU, US and AU 🌍 https://t.co/gSVl2PdsWI",
+    "url": "https://x.com/RustoriaServers/status/2136065524857815173",
+    "expanded_urls": [
+      "https://twitter.com/RustoriaServers/status/2136065524857815173/video/1"
+    ],
+    "created_at": "2026-12-24T11:44:41.000Z",
+    "replies": 1,
+    "reposts": 3,
+    "likes": 47,
+    "views": 6206,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -28,10 +48,10 @@
       "https://twitter.com/RustoriaServers/status/2135418900737364268/video/1"
     ],
     "created_at": "2026-12-22T16:55:14.000Z",
-    "replies": 29,
+    "replies": 30,
     "reposts": 18,
-    "likes": 226,
-    "views": 29916,
+    "likes": 231,
+    "views": 30768,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -51,7 +71,7 @@
     "replies": 5,
     "reposts": 8,
     "likes": 120,
-    "views": 24248,
+    "views": 24262,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -78,26 +98,6 @@
     ]
   },
   {
-    "id": "2106695712423788928",
-    "author_id": "742290493292285952",
-    "text": "RT @HeyYouVideoGame: what a beautiful gift to receive! https://t.co/hKLwFN0PYa",
-    "url": "https://x.com/RustoriaServers/status/2106695712423788928",
-    "expanded_urls": [
-      "https://twitter.com/HeyYouVideoGame/status/2106056469196267801/video/1"
-    ],
-    "created_at": "2026-10-04T10:39:33.000Z",
-    "replies": 0,
-    "reposts": 3,
-    "likes": 0,
-    "views": 2532,
-    "monitored_by": [
-      {
-        "account_id": "742290493292285952",
-        "account_type": "server"
-      }
-    ]
-  },
-  {
     "id": "2128561393993457668",
     "author_id": "2508236846",
     "text": "Client update just hit! Have a great wipe all!",
@@ -107,7 +107,7 @@
     "replies": 2,
     "reposts": 0,
     "likes": 7,
-    "views": 2282,
+    "views": 2292,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -125,7 +125,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 6,
-    "views": 2352,
+    "views": 2362,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -146,7 +146,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 3,
-    "views": 1726,
+    "views": 1736,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -167,7 +167,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 35,
-    "views": 7905,
+    "views": 7913,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -205,7 +205,25 @@
     "replies": 2,
     "reposts": 2,
     "likes": 7,
-    "views": 869,
+    "views": 871,
+    "monitored_by": [
+      {
+        "account_id": "779120759000137728",
+        "account_type": "server"
+      }
+    ]
+  },
+  {
+    "id": "2136125394357035209",
+    "author_id": "779120759000137728",
+    "text": "Wipeados nuestros servidores RustSpain x5, Vanilla Main y Vanilla Solo Only.\n\n¡Disfruta de este Wipe en tus vacaciones de Navidad! ¡Felices Fiestas! 🎅",
+    "url": "https://x.com/RustSpain_com/status/2136125394357035209",
+    "expanded_urls": [],
+    "created_at": "2026-12-24T15:42:35.000Z",
+    "replies": 0,
+    "reposts": 0,
+    "likes": 0,
+    "views": 256,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -226,7 +244,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 5,
-    "views": 448,
+    "views": 500,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -244,7 +262,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 5,
-    "views": 514,
+    "views": 523,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -264,7 +282,7 @@
     "replies": 3,
     "reposts": 2,
     "likes": 22,
-    "views": 4237,
+    "views": 4243,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -273,20 +291,22 @@
     ]
   },
   {
-    "id": "2134744178076586081",
-    "author_id": "779120759000137728",
-    "text": "@ElWasabiTM seguro que te gustaría esto 😏",
-    "url": "https://x.com/RustSpain_com/status/2134744178076586081",
-    "expanded_urls": [],
-    "created_at": "2026-12-20T20:14:08.000Z",
-    "replies": 0,
-    "reposts": 0,
-    "likes": 1,
-    "views": 113,
+    "id": "2136114933884506389",
+    "author_id": "1542707718",
+    "text": "Come to the coast, take Oil Rig, have a few laughs… 🕯️☢️💥 https://t.co/cTIOjmgSOu",
+    "url": "https://x.com/playrust/status/2136114933884506389",
+    "expanded_urls": [
+      "https://twitter.com/playrust/status/2136114933884506389/video/1"
+    ],
+    "created_at": "2026-12-24T15:01:01.000Z",
+    "replies": 16,
+    "reposts": 18,
+    "likes": 395,
+    "views": 25043,
     "monitored_by": [
       {
-        "account_id": "779120759000137728",
-        "account_type": "server"
+        "account_id": "1542707718",
+        "account_type": "official"
       }
     ]
   },
@@ -300,10 +320,10 @@
       "https://twitter.com/playrust/status/2135390252676026661/video/1"
     ],
     "created_at": "2026-12-22T15:01:24.000Z",
-    "replies": 16,
+    "replies": 17,
     "reposts": 10,
-    "likes": 121,
-    "views": 13592,
+    "likes": 122,
+    "views": 14517,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -323,8 +343,8 @@
     "created_at": "2026-12-20T17:00:06.000Z",
     "replies": 11,
     "reposts": 25,
-    "likes": 162,
-    "views": 22879,
+    "likes": 163,
+    "views": 23391,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -345,7 +365,7 @@
     "replies": 7,
     "reposts": 20,
     "likes": 213,
-    "views": 25993,
+    "views": 26349,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -365,8 +385,8 @@
     "created_at": "2026-12-18T15:00:07.000Z",
     "replies": 2,
     "reposts": 26,
-    "likes": 170,
-    "views": 17705,
+    "likes": 171,
+    "views": 17975,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -375,23 +395,60 @@
     ]
   },
   {
-    "id": "2133630879180202020",
-    "author_id": "1542707718",
-    "text": "It's the most wonderful time of the year! Stay safe if you Roam Alone. 🤜☢️☃️\n\nThe Christmas event is (s)now live, and Rustmas festive Drops are here!\n\nRead more about what's happening over the holiday period in our DevBlog:  https://t.co/NH9G7ipOJ5 https://t.co/9QaobBqnpj",
-    "url": "https://x.com/playrust/status/2133630879180202020",
+    "id": "2136145980852498688",
+    "author_id": "1262844103814983688",
+    "text": "🎁MERRY XMASS🎁 https://t.co/i5LpG4wb0w",
+    "url": "https://x.com/deowasd/status/2136145980852498688",
     "expanded_urls": [
-      "https://rust.facepunch.com/news/merry-rustmas-26",
-      "https://twitter.com/playrust/status/2133630879180202020/video/1"
+      "https://twitter.com/deowasd/status/2136145980852498688/photo/1"
     ],
-    "created_at": "2026-12-17T18:30:17.000Z",
-    "replies": 16,
-    "reposts": 24,
-    "likes": 196,
-    "views": 21894,
+    "created_at": "2026-12-24T17:04:24.000Z",
+    "replies": 3,
+    "reposts": 0,
+    "likes": 23,
+    "views": 436,
     "monitored_by": [
       {
-        "account_id": "1542707718",
-        "account_type": "official"
+        "account_id": "1262844103814983688",
+        "account_type": "streamer"
+      }
+    ]
+  },
+  {
+    "id": "2136137692413108720",
+    "author_id": "1262844103814983688",
+    "text": "🎄FELIZ NAVIDAD🎄 DISFRUTEN LA VIDA 🎄 CELEBREN CON AMIGOS Y FAMILIA 🎄 CELEBREN CON RUST 🎄",
+    "url": "https://x.com/deowasd/status/2136137692413108720",
+    "expanded_urls": [],
+    "created_at": "2026-12-24T16:31:28.000Z",
+    "replies": 5,
+    "reposts": 0,
+    "likes": 32,
+    "views": 849,
+    "monitored_by": [
+      {
+        "account_id": "1262844103814983688",
+        "account_type": "streamer"
+      }
+    ]
+  },
+  {
+    "id": "2136131692544815153",
+    "author_id": "1262844103814983688",
+    "text": "Stream especial de Navidad! Elegimos el mejor arbol de la comunidad, charlamos de las fiestas y jugamos un ratito. https://t.co/pcHbgAf3WU",
+    "url": "https://x.com/deowasd/status/2136131692544815153",
+    "expanded_urls": [
+      "https://kick.com/DEOWASD"
+    ],
+    "created_at": "2026-12-24T16:07:37.000Z",
+    "replies": 0,
+    "reposts": 0,
+    "likes": 5,
+    "views": 230,
+    "monitored_by": [
+      {
+        "account_id": "1262844103814983688",
+        "account_type": "streamer"
       }
     ]
   },
@@ -406,8 +463,8 @@
     "created_at": "2026-12-23T23:14:30.000Z",
     "replies": 3,
     "reposts": 0,
-    "likes": 13,
-    "views": 554,
+    "likes": 15,
+    "views": 680,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -422,10 +479,10 @@
     "url": "https://x.com/deowasd/status/2135812213440938180",
     "expanded_urls": [],
     "created_at": "2026-12-23T18:58:07.000Z",
-    "replies": 2,
+    "replies": 3,
     "reposts": 1,
-    "likes": 38,
-    "views": 3134,
+    "likes": 48,
+    "views": 3828,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -434,59 +491,39 @@
     ]
   },
   {
-    "id": "2135754268049072192",
-    "author_id": "1262844103814983688",
-    "text": "MIERCOLES DE SOLOPLAYER https://t.co/pcHbgAf3WU",
-    "url": "https://x.com/deowasd/status/2135754268049072192",
+    "id": "2136294184675869043",
+    "author_id": "3085086228",
+    "text": "RT @iamSuskid_: Best video to use 12:00AM 🎄 https://t.co/o6At0RqU9p",
+    "url": "https://x.com/Karinios0/status/2136294184675869043",
     "expanded_urls": [
-      "https://kick.com/DEOWASD"
+      "https://twitter.com/iamSuskid_/status/2136178557537685735/video/1"
     ],
-    "created_at": "2026-12-23T15:07:52.000Z",
-    "replies": 1,
-    "reposts": 0,
-    "likes": 5,
-    "views": 197,
+    "created_at": "2026-12-25T02:53:18.000Z",
+    "replies": 0,
+    "reposts": 5666,
+    "likes": 0,
+    "views": 1,
     "monitored_by": [
       {
-        "account_id": "1262844103814983688",
+        "account_id": "3085086228",
         "account_type": "streamer"
       }
     ]
   },
   {
-    "id": "2135459455965999113",
-    "author_id": "1262844103814983688",
-    "text": "New milestone reached as a rust player.. im in a @SerWinterGaming video. 2027 is going to be epic. https://t.co/JACY4vC16F",
-    "url": "https://x.com/deowasd/status/2135459455965999113",
-    "expanded_urls": [
-      "https://twitter.com/deowasd/status/2135459455965999113/photo/1"
-    ],
-    "created_at": "2026-12-22T19:36:23.000Z",
+    "id": "2136129888645959978",
+    "author_id": "3085086228",
+    "text": "Apesar de mi odio a las fiestas, espero que todos pasen una hermosa navidad y año nuevo en familia. Gracias por acompañarme un año maa ❤️‍🩹",
+    "url": "https://x.com/Karinios0/status/2136129888645959978",
+    "expanded_urls": [],
+    "created_at": "2026-12-24T16:00:27.000Z",
     "replies": 0,
     "reposts": 0,
-    "likes": 12,
-    "views": 827,
+    "likes": 21,
+    "views": 407,
     "monitored_by": [
       {
-        "account_id": "1262844103814983688",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
-    "id": "2135457653929197932",
-    "author_id": "1262844103814983688",
-    "text": "Bueno dejo de rascarme las pelotas y me pongo a laburar? WIPE Navideño?",
-    "url": "https://x.com/deowasd/status/2135457653929197932",
-    "expanded_urls": [],
-    "created_at": "2026-12-22T19:29:14.000Z",
-    "replies": 3,
-    "reposts": 0,
-    "likes": 7,
-    "views": 547,
-    "monitored_by": [
-      {
-        "account_id": "1262844103814983688",
+        "account_id": "3085086228",
         "account_type": "streamer"
       }
     ]
@@ -501,7 +538,7 @@
     ],
     "created_at": "2026-12-22T12:24:36.000Z",
     "replies": 0,
-    "reposts": 82965,
+    "reposts": 83328,
     "likes": 0,
     "views": 0,
     "monitored_by": [
@@ -550,42 +587,6 @@
     ]
   },
   {
-    "id": "2132806118451696029",
-    "author_id": "3085086228",
-    "text": "Caso de estudio psicologico grave, los que chitean en cualquier cosa y se creen BUENOS",
-    "url": "https://x.com/Karinios0/status/2132806118451696029",
-    "expanded_urls": [],
-    "created_at": "2026-12-15T11:52:58.000Z",
-    "replies": 2,
-    "reposts": 0,
-    "likes": 6,
-    "views": 630,
-    "monitored_by": [
-      {
-        "account_id": "3085086228",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
-    "id": "2130791219785593195",
-    "author_id": "3085086228",
-    "text": "RT @ivankodcerro: Ey @ROBRUNGame cuantos likes en este tweet para que pongan servers en LATAM ?",
-    "url": "https://x.com/Karinios0/status/2130791219785593195",
-    "expanded_urls": [],
-    "created_at": "2026-12-09T22:26:29.000Z",
-    "replies": 0,
-    "reposts": 64,
-    "likes": 0,
-    "views": 0,
-    "monitored_by": [
-      {
-        "account_id": "3085086228",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
     "id": "2135784474688225697",
     "author_id": "736974333424369664",
     "text": "ESTAMOS ON 🔴\n\nPues le damos de chill al vicio ...\n\nhttps://t.co/6f3pAsop73",
@@ -596,8 +597,8 @@
     "created_at": "2026-12-23T17:07:54.000Z",
     "replies": 1,
     "reposts": 2,
-    "likes": 24,
-    "views": 1862,
+    "likes": 29,
+    "views": 2136,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -616,8 +617,8 @@
     "created_at": "2026-12-19T18:51:25.000Z",
     "replies": 0,
     "reposts": 1,
-    "likes": 35,
-    "views": 2516,
+    "likes": 36,
+    "views": 2549,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -637,7 +638,7 @@
     "replies": 1,
     "reposts": 2,
     "likes": 30,
-    "views": 2734,
+    "views": 2759,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -657,7 +658,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 31,
-    "views": 3090,
+    "views": 3103,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -675,10 +676,30 @@
     "replies": 68,
     "reposts": 8,
     "likes": 396,
-    "views": 78723,
+    "views": 78755,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
+        "account_type": "streamer"
+      }
+    ]
+  },
+  {
+    "id": "2136124783750508918",
+    "author_id": "792712514429673472",
+    "text": "CONSTRUI UNA BASE ARBOL DE NAVIDAD EN SOLITARIO 😱\nhttps://t.co/0Dp7ZR49LF",
+    "url": "https://x.com/nazegamingtv/status/2136124783750508918",
+    "expanded_urls": [
+      "https://www.youtube.com/watch?v=Wxq5NzrllfM&feature=youtu.be"
+    ],
+    "created_at": "2026-12-24T15:40:10.000Z",
+    "replies": 1,
+    "reposts": 0,
+    "likes": 5,
+    "views": 375,
+    "monitored_by": [
+      {
+        "account_id": "792712514429673472",
         "account_type": "streamer"
       }
     ]
@@ -695,7 +716,7 @@
     "replies": 3,
     "reposts": 6,
     "likes": 166,
-    "views": 5079,
+    "views": 5100,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -715,7 +736,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 5,
-    "views": 208,
+    "views": 211,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -735,7 +756,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 3,
-    "views": 241,
+    "views": 242,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -755,25 +776,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 8,
-    "views": 961,
-    "monitored_by": [
-      {
-        "account_id": "792712514429673472",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
-    "id": "2132825479312793622",
-    "author_id": "792712514429673472",
-    "text": "viaje mas de 24 horas hasta buenos aires pero creanme que valió cada segundo, vivi el show de spreen y rubius, tuve la suerte de conocer a estos chads, y que me firmen la waifu, fue un fin de semana bastante irrealista para mi, pasar de estar sentado en la pc a vivir todo esto me deja pensando mucho, también muy motivado y quiero dejar acá mis metas para cumplir este 2027 así vuelvo a fin de año<3\n1 - LLEGAR A 1 MILLON DE SUSCRIPTORES\n2 - HACER SERIE DE RUST PARA CREADORES (FEBRERO)\n3 - DROP DE REMERAS X NAZE\n4 - MAS CONTENT EN TIKTOK\n5 - VOLVER A MI PRIME DE MINECRAFT\n6 - CONOCER A SPREEN\n7 - LOGRAR PAGARLE UN VIAJE A MI MAMA Y PAPA",
-    "url": "https://x.com/nazegamingtv/status/2132825479312793622",
-    "expanded_urls": [],
-    "created_at": "2026-12-15T13:09:54.000Z",
-    "replies": 5,
-    "reposts": 1,
-    "likes": 36,
-    "views": 1687,
+    "views": 973,
     "monitored_by": [
       {
         "account_id": "792712514429673472",

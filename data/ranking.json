@@ -1,7 +1,7 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-24T10:02:06.031114+00:00",
-  "model": null,
+  "analyzed_at": "2026-12-25T06:04:22.334374+00:00",
+  "model": "gemini-3.5-flash-lite",
   "total": 40,
   "ranking": [
     {
@@ -11,14 +11,6 @@
       "priority": "high",
       "recommended_action": "repost",
       "reason": "Publicación directa de Rustafied anunciando la llegada de la actualización mensual. Es información crucial y de máxima actualidad para la comunidad de Rust."
-    },
-    {
-      "post_id": "2133630879180202020",
-      "score": 95,
-      "category": "official_news",
-      "priority": "high",
-      "recommended_action": "repost",
-      "reason": "Anuncio oficial de Facepunch sobre el evento de Navidad y los drops de Rustmas, información crucial para creadores de contenido de Rust y su comunidad."
     },
     {
       "post_id": "2135418900737364268",
@@ -61,6 +53,14 @@
       "reason": "Anuncio oficial de Facepunch sobre los Drops de Rustmas en Kicked, contenido esencial para la comunidad y creadores de Rust."
     },
     {
+      "post_id": "2136065524857815173",
+      "score": 85,
+      "category": "update",
+      "priority": "high",
+      "recommended_action": "repost",
+      "reason": "Anuncio de una actualización masiva en los servidores de entrenamiento de Rustoria (RTG) justo antes del wipe, muy relevante para la comunidad competitiva de Rust."
+    },
+    {
       "post_id": "2135390252676026661",
       "score": 85,
       "category": "official_news",
@@ -93,6 +93,14 @@
       "reason": "Trata sobre generación procedural de cuevas submarinas para construir usando CobaltMaps, un tema muy relevante, útil y de gran interés para la comunidad hispanohablante de Rust."
     },
     {
+      "post_id": "2136125394357035209",
+      "score": 80,
+      "category": "community",
+      "priority": "high",
+      "recommended_action": "repost",
+      "reason": "Aviso de wipe de RustSpain para servidores importantes (x5, Vanilla Main y Solo Only), información clave para jugadores de la comunidad hispanohablante."
+    },
+    {
       "post_id": "2135517781751689572",
       "score": 78,
       "category": "community",
@@ -109,12 +117,12 @@
       "reason": "Aviso directo de Rustafied sobre el lanzamiento del cliente y el inicio del wipe. Alta relevancia temporal pero menor capacidad de interacción original."
     },
     {
-      "post_id": "2132825479312793622",
+      "post_id": "2136114933884506389",
       "score": 75,
-      "category": "creator",
+      "category": "official_news",
       "priority": "high",
       "recommended_action": "reply",
-      "reason": "Anuncia una serie de Rust para creadores en febrero de 2027, lo cual es muy relevante para CalaveraGaming por las posibles oportunidades de colaboración o cobertura."
+      "reason": "Publicación oficial de la cuenta de PlayRust haciendo referencia a la jugabilidad en Oil Rig, excelente oportunidad para interactuar desde el perfil de CalaveraGaming."
     },
     {
       "post_id": "2128555154915881020",
@@ -131,6 +139,14 @@
       "priority": "medium",
       "recommended_action": "reply",
       "reason": "Anuncio de un nuevo servidor mensual sin wipes de RustSpain. Ofrece una excelente oportunidad para debatir sobre este formato de juego en la comunidad hispana."
+    },
+    {
+      "post_id": "2136124783750508918",
+      "score": 68,
+      "category": "creator",
+      "priority": "medium",
+      "recommended_action": "reply",
+      "reason": "Contenido de un creador sobre una base temática de Navidad en solitario en Rust, ideal para interactuar y comentar sobre estrategias de construcción."
     },
     {
       "post_id": "2135033816565559354",
@@ -157,44 +173,20 @@
       "reason": "Reflexión sobre el estado actual de los viewers de Rust en Twitch y Kick (mencionando eventos tipo Rivals). Muy relevante para debatir sobre la salud del juego como creador de contenido."
     },
     {
-      "post_id": "2135457653929197932",
-      "score": 55,
-      "category": "discussion",
+      "post_id": "2136131692544815153",
+      "score": 50,
+      "category": "creator",
       "priority": "medium",
-      "recommended_action": "reply",
-      "reason": "Toca el tema del wipe navideño, generando conversación sobre la actualidad del juego y los preparativos para las fiestas. Permite aportar la perspectiva propia como creador de contenido."
+      "recommended_action": "ignore",
+      "reason": "Anuncio de stream navideño con contenido mixto de charla y gameplay, de menor relevancia directa para análisis técnico de Rust."
     },
     {
-      "post_id": "2134744178076586081",
+      "post_id": "2136137692413108720",
       "score": 45,
       "category": "community",
       "priority": "medium",
       "recommended_action": "ignore",
-      "reason": "Es una mención directa en la comunidad hispana de Rust (RustSpain), pero el contenido del texto es una mención personal a otro usuario sin aportar información sobre el juego, actualizaciones o debate general."
-    },
-    {
-      "post_id": "2135459455965999113",
-      "score": 45,
-      "category": "creator",
-      "priority": "medium",
-      "recommended_action": "ignore",
-      "reason": "Menciona un logro personal relacionado con aparecer en un video de SerWinterGaming. Aunque involucra a un creador relevante, es una anécdota personal con baja oportunidad de aporte para CalaveraGaming."
-    },
-    {
-      "post_id": "2132806118451696029",
-      "score": 45,
-      "category": "discussion",
-      "priority": "medium",
-      "recommended_action": "reply",
-      "reason": "Habla sobre los cheaters, un problema constante y transversal en el gaming y muy presente en Rust, permitiendo aportar una opinión propia."
-    },
-    {
-      "post_id": "2130791219785593195",
-      "score": 45,
-      "category": "discussion",
-      "priority": "medium",
-      "recommended_action": "ignore",
-      "reason": "Pregunta genérica sobre la petición de servidores en LATAM para otro juego o contexto poco claro, con bajo valor estratégico directo para Rust."
+      "reason": "Mensaje festivo general vinculado a Rust, con poca sustancia técnica o de interacción profunda."
     },
     {
       "post_id": "2134690444260889071",
@@ -237,12 +229,28 @@
       "reason": "Anuncio del evento Rust Isles por Abe."
     },
     {
+      "post_id": "2136294184675869043",
+      "score": 30,
+      "category": "community",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "Retweet de contenido festivo sin información sustancial sobre Rust."
+    },
+    {
       "post_id": "2119206284591591697",
       "score": 28,
       "category": "other",
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Retweet genérico sin contexto claro en el texto."
+    },
+    {
+      "post_id": "2136145980852498688",
+      "score": 25,
+      "category": "community",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "Contenido multimedia navideño genérico de un creador, escasa relación directa con la jugabilidad de Rust."
     },
     {
       "post_id": "2132946822578499922",
@@ -253,6 +261,14 @@
       "reason": "Es un aviso genérico de directo sin especificar que el contenido sea de Rust ('vicio de chill con la tropa'), por lo que aporta poco valor estratégico para una cuenta enfocada exclusivamente en el juego."
     },
     {
+      "post_id": "2136129888645959978",
+      "score": 20,
+      "category": "community",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "Mensaje personal de salutación por las fiestas, sin mención específica al juego."
+    },
+    {
       "post_id": "2135080919501246487",
       "score": 20,
       "category": "other",
@@ -261,28 +277,12 @@
       "reason": "Es un retweet sobre fan arts y proyectos de creadores que no está directamente enfocado en el contenido o la jugabilidad de Rust."
     },
     {
-      "post_id": "2135754268049072192",
-      "score": 15,
-      "category": "other",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Aunque menciona \"SOLOPLAYER\" que suele asociarse a modalidades de juego, no hace referencia explícita ni directa al juego Rust, por lo que su relevancia es mínima para el perfil."
-    },
-    {
       "post_id": "2133309369584345298",
       "score": 15,
       "category": "other",
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Es un aviso genérico de directo sin mención explícita al juego Rust, por lo que no aporta valor directo al nicho de la cuenta."
-    },
-    {
-      "post_id": "2106695712423788928",
-      "score": 12,
-      "category": "other",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Retweet de contenido exterior o ambiguo."
     },
     {
       "post_id": "2135784474688225697",

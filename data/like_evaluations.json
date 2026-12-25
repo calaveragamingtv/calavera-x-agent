@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T06:09:17.757146+00:00",
-  "total": 249,
+  "updated_at": "2026-12-25T06:05:07.020761+00:00",
+  "total": 258,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1744,6 +1744,69 @@
       "score": 76,
       "category": "rust",
       "reason": "Es un comentario entretenido y cercano sobre el juego Rust que genera interacción con la comunidad."
+    },
+    "2136124783750508918": {
+      "post_id": "2136124783750508918",
+      "should_like": true,
+      "score": 95,
+      "category": "youtube",
+      "reason": "La publicación contiene un enlace válido a la plataforma YouTube, cumpliendo con la prioridad de enlaces y destacando un contenido original de gaming."
+    },
+    "2136131692544815153": {
+      "post_id": "2136131692544815153",
+      "should_like": true,
+      "score": 90,
+      "category": "kick",
+      "reason": "La publicación contiene un enlace válido a la plataforma Kick, cumpliendo con la prioridad de enlaces para fomentar relaciones con creadores."
+    },
+    "2136114933884506389": {
+      "post_id": "2136114933884506389",
+      "should_like": true,
+      "score": 88,
+      "category": "rust",
+      "reason": "Contenido original y entretenido de la cuenta oficial del juego que muestra una situación clásica y divertida de Rust, aportando valor genuino."
+    },
+    "2136065524857815173": {
+      "post_id": "2136065524857815173",
+      "should_like": true,
+      "score": 85,
+      "category": "rust",
+      "reason": "La publicación aporta valor genuino al informar sobre una actualización masiva y novedades de un servidor importante de Rust, resultando de gran utilidad para la comunidad."
+    },
+    "2136125394357035209": {
+      "post_id": "2136125394357035209",
+      "should_like": true,
+      "score": 78,
+      "category": "rust",
+      "reason": "La publicación ofrece información útil sobre el reinicio y wipe de servidores de Rust en un periodo festivo, conectando adecuadamente con su comunidad de jugadores."
+    },
+    "2136137692413108720": {
+      "post_id": "2136137692413108720",
+      "should_like": false,
+      "score": 65,
+      "category": "community",
+      "reason": "Es un mensaje festivo cordial pero de impacto moderado y escasa profundidad, insuficiente para alcanzar el umbral de aprobación."
+    },
+    "2136129888645959978": {
+      "post_id": "2136129888645959978",
+      "should_like": false,
+      "score": 65,
+      "category": "community",
+      "reason": "Un mensaje personal de agradecimiento a la comunidad que, aunque cercano, no aporta el valor genuino o la oportunidad de interacción necesaria para un Like."
+    },
+    "2136145980852498688": {
+      "post_id": "2136145980852498688",
+      "should_like": false,
+      "score": 60,
+      "category": "gaming",
+      "reason": "La publicación es demasiado genérica y escasa en contenidoinformativo o de entretenimiento como para justificar un Like por sí sola."
+    },
+    "2136294184675869043": {
+      "post_id": "2136294184675869043",
+      "should_like": false,
+      "score": 45,
+      "category": "other",
+      "reason": "Es una publicación compartida (retweet) sin texto propio relevante ni valor directo que justifique una interacción."
     }
   }
 }
