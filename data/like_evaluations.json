@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T06:05:07.020761+00:00",
-  "total": 258,
+  "updated_at": "2026-12-25T18:11:24.503882+00:00",
+  "total": 261,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1807,6 +1807,27 @@
       "score": 45,
       "category": "other",
       "reason": "Es una publicación compartida (retweet) sin texto propio relevante ni valor directo que justifique una interacción."
+    },
+    "2136477149779431707": {
+      "post_id": "2136477149779431707",
+      "should_like": true,
+      "score": 85,
+      "category": "rust",
+      "reason": "Publicación oficial de la cuenta de Rust con motivo de las fiestas navideñas acompañada de contenido audiovisual, aportando valor estacional a la comunidad."
+    },
+    "2136470623148732614": {
+      "post_id": "2136470623148732614",
+      "should_like": true,
+      "score": 80,
+      "category": "humor",
+      "reason": "Mensaje festivo con un toque humorístico original por parte de un creador, propicio para generar una interacción cercana con su comunidad."
+    },
+    "2136484754057056569": {
+      "post_id": "2136484754057056569",
+      "should_like": false,
+      "score": 60,
+      "category": "rust",
+      "reason": "Es un retweet sobre estrategias de raiding en Rust con escasa interacción y un enfoque genérico, insuficiente para justificar un Like."
     }
   }
 }

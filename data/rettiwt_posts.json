@@ -11,7 +11,7 @@
     "replies": 75,
     "reposts": 123,
     "likes": 1237,
-    "views": 390340,
+    "views": 390449,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -29,9 +29,9 @@
     ],
     "created_at": "2026-12-24T11:44:41.000Z",
     "replies": 1,
-    "reposts": 3,
-    "likes": 47,
-    "views": 6206,
+    "reposts": 4,
+    "likes": 53,
+    "views": 7143,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -51,7 +51,7 @@
     "replies": 30,
     "reposts": 18,
     "likes": 231,
-    "views": 30768,
+    "views": 30922,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -71,7 +71,7 @@
     "replies": 5,
     "reposts": 8,
     "likes": 120,
-    "views": 24262,
+    "views": 24270,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -107,7 +107,7 @@
     "replies": 2,
     "reposts": 0,
     "likes": 7,
-    "views": 2292,
+    "views": 2296,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -125,7 +125,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 6,
-    "views": 2362,
+    "views": 2365,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -146,7 +146,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 3,
-    "views": 1736,
+    "views": 1739,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -167,7 +167,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 35,
-    "views": 7913,
+    "views": 7916,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -205,7 +205,7 @@
     "replies": 2,
     "reposts": 2,
     "likes": 7,
-    "views": 871,
+    "views": 873,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -221,9 +221,9 @@
     "expanded_urls": [],
     "created_at": "2026-12-24T15:42:35.000Z",
     "replies": 0,
-    "reposts": 0,
+    "reposts": 1,
     "likes": 0,
-    "views": 256,
+    "views": 311,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -244,7 +244,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 5,
-    "views": 500,
+    "views": 511,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -262,7 +262,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 5,
-    "views": 523,
+    "views": 527,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -282,11 +282,49 @@
     "replies": 3,
     "reposts": 2,
     "likes": 22,
-    "views": 4243,
+    "views": 4245,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
         "account_type": "server"
+      }
+    ]
+  },
+  {
+    "id": "2136484754057056569",
+    "author_id": "1542707718",
+    "text": "RT @Oblivion_OnX: Realistically now is the best time to offline raid anyone",
+    "url": "https://x.com/playrust/status/2136484754057056569",
+    "expanded_urls": [],
+    "created_at": "2026-12-25T15:30:33.000Z",
+    "replies": 0,
+    "reposts": 2,
+    "likes": 0,
+    "views": 1977,
+    "monitored_by": [
+      {
+        "account_id": "1542707718",
+        "account_type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2136477149779431707",
+    "author_id": "1542707718",
+    "text": "Happy Holidays from Rust! 🎄☢️☃️ https://t.co/9jIRRcOaZE",
+    "url": "https://x.com/playrust/status/2136477149779431707",
+    "expanded_urls": [
+      "https://twitter.com/playrust/status/2136477149779431707/video/1"
+    ],
+    "created_at": "2026-12-25T15:00:20.000Z",
+    "replies": 18,
+    "reposts": 9,
+    "likes": 195,
+    "views": 7989,
+    "monitored_by": [
+      {
+        "account_id": "1542707718",
+        "account_type": "official"
       }
     ]
   },
@@ -299,10 +337,10 @@
       "https://twitter.com/playrust/status/2136114933884506389/video/1"
     ],
     "created_at": "2026-12-24T15:01:01.000Z",
-    "replies": 16,
-    "reposts": 18,
-    "likes": 395,
-    "views": 25043,
+    "replies": 20,
+    "reposts": 20,
+    "likes": 445,
+    "views": 28837,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -320,10 +358,10 @@
       "https://twitter.com/playrust/status/2135390252676026661/video/1"
     ],
     "created_at": "2026-12-22T15:01:24.000Z",
-    "replies": 17,
+    "replies": 18,
     "reposts": 10,
-    "likes": 122,
-    "views": 14517,
+    "likes": 124,
+    "views": 14856,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -343,50 +381,8 @@
     "created_at": "2026-12-20T17:00:06.000Z",
     "replies": 11,
     "reposts": 25,
-    "likes": 163,
-    "views": 23391,
-    "monitored_by": [
-      {
-        "account_id": "1542707718",
-        "account_type": "official"
-      }
-    ]
-  },
-  {
-    "id": "2134302764993802488",
-    "author_id": "1542707718",
-    "text": "Santa's not the only one dropping loot this Rustmas. 🎅☢️🟩\n\nHead over to KICK to earn some festive Drops.\n\nSync your account here: https://t.co/KrcergJnaK https://t.co/WbX22IKw4F",
-    "url": "https://x.com/playrust/status/2134302764993802488",
-    "expanded_urls": [
-      "https://kick.facepunch.com/",
-      "https://twitter.com/playrust/status/2134302764993802488/video/1"
-    ],
-    "created_at": "2026-12-19T15:00:07.000Z",
-    "replies": 7,
-    "reposts": 20,
-    "likes": 213,
-    "views": 26349,
-    "monitored_by": [
-      {
-        "account_id": "1542707718",
-        "account_type": "official"
-      }
-    ]
-  },
-  {
-    "id": "2133940379086962715",
-    "author_id": "1542707718",
-    "text": "Happy Rustmas! 🎄☢️💧\n\nCelebrate by tuning in to Rust on Twitch and earning exclusive festive Drops.\n\nSync your account here: https://t.co/Dazxq5qVAv https://t.co/QlruWnjsCw",
-    "url": "https://x.com/playrust/status/2133940379086962715",
-    "expanded_urls": [
-      "https://twitch.facepunch.com/",
-      "https://twitter.com/playrust/status/2133940379086962715/video/1"
-    ],
-    "created_at": "2026-12-18T15:00:07.000Z",
-    "replies": 2,
-    "reposts": 26,
-    "likes": 171,
-    "views": 17975,
+    "likes": 162,
+    "views": 23632,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -403,10 +399,10 @@
       "https://twitter.com/deowasd/status/2136145980852498688/photo/1"
     ],
     "created_at": "2026-12-24T17:04:24.000Z",
-    "replies": 3,
+    "replies": 4,
     "reposts": 0,
-    "likes": 23,
-    "views": 436,
+    "likes": 24,
+    "views": 500,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -421,10 +417,10 @@
     "url": "https://x.com/deowasd/status/2136137692413108720",
     "expanded_urls": [],
     "created_at": "2026-12-24T16:31:28.000Z",
-    "replies": 5,
+    "replies": 6,
     "reposts": 0,
-    "likes": 32,
-    "views": 849,
+    "likes": 35,
+    "views": 933,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -443,8 +439,8 @@
     "created_at": "2026-12-24T16:07:37.000Z",
     "replies": 0,
     "reposts": 0,
-    "likes": 5,
-    "views": 230,
+    "likes": 6,
+    "views": 244,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -461,10 +457,10 @@
       "https://twitter.com/deowasd/status/2135876732251165004/photo/1"
     ],
     "created_at": "2026-12-23T23:14:30.000Z",
-    "replies": 3,
+    "replies": 4,
     "reposts": 0,
-    "likes": 15,
-    "views": 680,
+    "likes": 16,
+    "views": 699,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -482,7 +478,7 @@
     "replies": 3,
     "reposts": 1,
     "likes": 48,
-    "views": 3828,
+    "views": 3993,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -500,7 +496,7 @@
     ],
     "created_at": "2026-12-25T02:53:18.000Z",
     "replies": 0,
-    "reposts": 5666,
+    "reposts": 6664,
     "likes": 0,
     "views": 1,
     "monitored_by": [
@@ -517,10 +513,10 @@
     "url": "https://x.com/Karinios0/status/2136129888645959978",
     "expanded_urls": [],
     "created_at": "2026-12-24T16:00:27.000Z",
-    "replies": 0,
+    "replies": 1,
     "reposts": 0,
     "likes": 21,
-    "views": 407,
+    "views": 442,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -538,7 +534,7 @@
     ],
     "created_at": "2026-12-22T12:24:36.000Z",
     "replies": 0,
-    "reposts": 83328,
+    "reposts": 83367,
     "likes": 0,
     "views": 0,
     "monitored_by": [
@@ -598,7 +594,7 @@
     "replies": 1,
     "reposts": 2,
     "likes": 29,
-    "views": 2136,
+    "views": 2240,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -618,7 +614,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 36,
-    "views": 2549,
+    "views": 2567,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -638,7 +634,7 @@
     "replies": 1,
     "reposts": 2,
     "likes": 30,
-    "views": 2759,
+    "views": 2772,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -658,7 +654,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 31,
-    "views": 3103,
+    "views": 3111,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -676,10 +672,28 @@
     "replies": 68,
     "reposts": 8,
     "likes": 396,
-    "views": 78755,
+    "views": 78771,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
+        "account_type": "streamer"
+      }
+    ]
+  },
+  {
+    "id": "2136470623148732614",
+    "author_id": "792712514429673472",
+    "text": "Feliz Navidad a todos! Se los digo de corazón, no como esos mensajes de cadena que solo se copia y pega sin ver qué se está enviando. Son el mejor equipo de basquet juvenil de todo Guadalajara. Un fuerte abrazo. Feliz Navidad y Feliz 2017🌲♥️",
+    "url": "https://x.com/nazegamingtv/status/2136470623148732614",
+    "expanded_urls": [],
+    "created_at": "2026-12-25T14:34:24.000Z",
+    "replies": 2,
+    "reposts": 0,
+    "likes": 12,
+    "views": 332,
+    "monitored_by": [
+      {
+        "account_id": "792712514429673472",
         "account_type": "streamer"
       }
     ]
@@ -693,10 +707,10 @@
       "https://www.youtube.com/watch?v=Wxq5NzrllfM&feature=youtu.be"
     ],
     "created_at": "2026-12-24T15:40:10.000Z",
-    "replies": 1,
+    "replies": 2,
     "reposts": 0,
-    "likes": 5,
-    "views": 375,
+    "likes": 6,
+    "views": 393,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -716,7 +730,7 @@
     "replies": 3,
     "reposts": 6,
     "likes": 166,
-    "views": 5100,
+    "views": 5107,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -757,26 +771,6 @@
     "reposts": 0,
     "likes": 3,
     "views": 242,
-    "monitored_by": [
-      {
-        "account_id": "792712514429673472",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
-    "id": "2133636527540367589",
-    "author_id": "792712514429673472",
-    "text": "FUI A VER A RUBIUS Y SPREEN EN ARGENTINA 2026 | NazE Vlog https://t.co/QpQdJOu3mh vía @YouTube",
-    "url": "https://x.com/nazegamingtv/status/2133636527540367589",
-    "expanded_urls": [
-      "https://www.youtube.com/watch?si=neogvFRPFPNwAZEU&v=7dPpt5_gyig&feature=youtu.be"
-    ],
-    "created_at": "2026-12-17T18:52:43.000Z",
-    "replies": 0,
-    "reposts": 0,
-    "likes": 8,
-    "views": 973,
     "monitored_by": [
       {
         "account_id": "792712514429673472",

@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-25T06:04:22.334374+00:00",
+  "analyzed_at": "2026-12-25T18:11:21.415108+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 40,
   "ranking": [
@@ -29,14 +29,6 @@
       "reason": "Presentación de la nueva arma Uzi con una mecánica única de culata. Excelente oportunidad para opinar sobre el meta de armas en Rust."
     },
     {
-      "post_id": "2133940379086962715",
-      "score": 92,
-      "category": "official_news",
-      "priority": "high",
-      "recommended_action": "repost",
-      "reason": "Anuncio oficial de Facepunch sobre los Twitch Drops navideños de Rust (Rustmas). Información esencial y de alto impacto para la comunidad que CalaveraGaming debe difundir."
-    },
-    {
       "post_id": "2128549837696102767",
       "score": 90,
       "category": "official_news",
@@ -45,20 +37,20 @@
       "reason": "Rustafied transmitiendo en vivo el stream de la actualización. Excelente oportunidad para interactuar y comentar sobre las novedades del parche."
     },
     {
-      "post_id": "2134302764993802488",
-      "score": 90,
-      "category": "official_news",
-      "priority": "high",
-      "recommended_action": "repost",
-      "reason": "Anuncio oficial de Facepunch sobre los Drops de Rustmas en Kicked, contenido esencial para la comunidad y creadores de Rust."
-    },
-    {
       "post_id": "2136065524857815173",
       "score": 85,
       "category": "update",
       "priority": "high",
       "recommended_action": "repost",
       "reason": "Anuncio de una actualización masiva en los servidores de entrenamiento de Rustoria (RTG) justo antes del wipe, muy relevante para la comunidad competitiva de Rust."
+    },
+    {
+      "post_id": "2136477149779431707",
+      "score": 85,
+      "category": "official_news",
+      "priority": "high",
+      "recommended_action": "repost",
+      "reason": "Es un saludo oficial navideño de la cuenta de Rust. Excelente oportunidad para interactuar con la comunidad deseando felices fiestas alineado con la temática del juego."
     },
     {
       "post_id": "2135390252676026661",
@@ -115,6 +107,14 @@
       "priority": "high",
       "recommended_action": "ignore",
       "reason": "Aviso directo de Rustafied sobre el lanzamiento del cliente y el inicio del wipe. Alta relevancia temporal pero menor capacidad de interacción original."
+    },
+    {
+      "post_id": "2136484754057056569",
+      "score": 75,
+      "category": "discussion",
+      "priority": "high",
+      "recommended_action": "reply",
+      "reason": "Toca un tema clásico y picante de la jugabilidad de Rust: los raids en offline. Ideal para responder generando debate con la comunidad sobre esta práctica."
     },
     {
       "post_id": "2136114933884506389",
@@ -301,20 +301,20 @@
       "reason": "Anuncio de directo genérico sin mención explícita al juego Rust en el texto."
     },
     {
+      "post_id": "2136470623148732614",
+      "score": 10,
+      "category": "other",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "A pesar de ser de una cuenta con 'gaming' en el nombre, el contenido es una felicitación navideña genérica dirigida a un equipo de básquet juvenil y no tiene ninguna relación con Rust."
+    },
+    {
       "post_id": "2134370268214657481",
       "score": 10,
       "category": "creator",
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Anuncio de directo navideño genérico sin mención explícita al juego Rust en el texto."
-    },
-    {
-      "post_id": "2133636527540367589",
-      "score": 10,
-      "category": "other",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Contenido sobre streamers generales (Rubius y Spreen) en Argentina sin relación directa con el juego Rust."
     },
     {
       "post_id": "2135350793691705403",
