@@ -63,7 +63,7 @@
         }
       },
       "likes": 1237,
-      "views": 390449,
+      "views": 390630,
       "replies": 75,
       "reposts": 123
     },
@@ -134,7 +134,7 @@
         }
       },
       "likes": 120,
-      "views": 24270,
+      "views": 24274,
       "replies": 5,
       "reposts": 8
     },
@@ -8885,7 +8885,7 @@
         }
       },
       "likes": 3,
-      "views": 1739,
+      "views": 1752,
       "replies": 1,
       "reposts": 0
     },
@@ -8956,7 +8956,7 @@
         }
       },
       "likes": 35,
-      "views": 7916,
+      "views": 7923,
       "replies": 0,
       "reposts": 2
     },
@@ -9337,7 +9337,7 @@
         }
       },
       "likes": 7,
-      "views": 2296,
+      "views": 2309,
       "replies": 2,
       "reposts": 0
     },
@@ -9401,7 +9401,7 @@
         }
       },
       "likes": 6,
-      "views": 2365,
+      "views": 2378,
       "replies": 0,
       "reposts": 0
     },
@@ -9466,7 +9466,7 @@
         }
       },
       "likes": 7,
-      "views": 873,
+      "views": 877,
       "replies": 2,
       "reposts": 2
     },
@@ -12601,7 +12601,7 @@
         }
       },
       "likes": 396,
-      "views": 78771,
+      "views": 78802,
       "replies": 68,
       "reposts": 8
     },
@@ -13981,7 +13981,7 @@
         }
       },
       "likes": 31,
-      "views": 3111,
+      "views": 3122,
       "replies": 0,
       "reposts": 0
     },
@@ -14184,7 +14184,7 @@
         }
       },
       "likes": 30,
-      "views": 2772,
+      "views": 2790,
       "replies": 1,
       "reposts": 2
     },
@@ -15311,7 +15311,7 @@
         }
       },
       "likes": 36,
-      "views": 2567,
+      "views": 2608,
       "replies": 0,
       "reposts": 1
     },
@@ -15448,7 +15448,7 @@
         }
       },
       "likes": 162,
-      "views": 23632,
+      "views": 23902,
       "replies": 11,
       "reposts": 25
     },
@@ -15514,7 +15514,7 @@
         }
       },
       "likes": 5,
-      "views": 211,
+      "views": 214,
       "replies": 1,
       "reposts": 0
     },
@@ -15638,7 +15638,7 @@
         }
       },
       "likes": 5,
-      "views": 527,
+      "views": 533,
       "replies": 0,
       "reposts": 0
     },
@@ -15829,7 +15829,7 @@
         }
       },
       "likes": 166,
-      "views": 5107,
+      "views": 5121,
       "replies": 3,
       "reposts": 6
     },
@@ -15893,7 +15893,7 @@
       "likes": 0,
       "views": 0,
       "replies": 0,
-      "reposts": 83367
+      "reposts": 83398
     },
     "2135418900737364268": {
       "id": "2135418900737364268",
@@ -15961,7 +15961,7 @@
         }
       },
       "likes": 231,
-      "views": 30922,
+      "views": 31080,
       "replies": 30,
       "reposts": 18
     },
@@ -16033,7 +16033,7 @@
         }
       },
       "likes": 5,
-      "views": 511,
+      "views": 519,
       "replies": 1,
       "reposts": 0
     },
@@ -16103,8 +16103,8 @@
           }
         }
       },
-      "likes": 124,
-      "views": 14856,
+      "likes": 125,
+      "views": 15240,
       "replies": 18,
       "reposts": 10
     },
@@ -16363,7 +16363,7 @@
         }
       },
       "likes": 29,
-      "views": 2240,
+      "views": 2313,
       "replies": 1,
       "reposts": 2
     },
@@ -16430,7 +16430,7 @@
         }
       },
       "likes": 16,
-      "views": 699,
+      "views": 724,
       "replies": 4,
       "reposts": 0
     },
@@ -16490,7 +16490,7 @@
         }
       },
       "likes": 48,
-      "views": 3993,
+      "views": 4040,
       "replies": 3,
       "reposts": 1
     },
@@ -16524,13 +16524,17 @@
       },
       "actions": {
         "like": {
-          "status": "not_started",
-          "attempts": 0,
-          "last_attempt_at": null,
-          "completed_at": null,
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-26T14:08:10.258022+00:00",
+          "completed_at": "2026-12-26T14:08:11.312150+00:00",
           "error": null,
-          "external_id": null,
-          "payload": null
+          "external_id": "2136065524857815173",
+          "payload": {
+            "post_id": "2136065524857815173",
+            "mode": "live",
+            "stage": "completed"
+          }
         },
         "reply": {
           "status": "not_started",
@@ -16555,8 +16559,8 @@
           }
         }
       },
-      "likes": 53,
-      "views": 7143,
+      "likes": 54,
+      "views": 7527,
       "replies": 1,
       "reposts": 4
     },
@@ -16619,9 +16623,9 @@
           }
         }
       },
-      "likes": 0,
-      "views": 311,
-      "replies": 0,
+      "likes": 1,
+      "views": 380,
+      "replies": 1,
       "reposts": 1
     },
     "2136114933884506389": {
@@ -16690,10 +16694,10 @@
           "payload": null
         }
       },
-      "likes": 445,
-      "views": 28837,
-      "replies": 20,
-      "reposts": 20
+      "likes": 466,
+      "views": 31274,
+      "replies": 19,
+      "reposts": 21
     },
     "2136145980852498688": {
       "id": "2136145980852498688",
@@ -16752,8 +16756,8 @@
           "payload": null
         }
       },
-      "likes": 24,
-      "views": 500,
+      "likes": 28,
+      "views": 555,
       "replies": 4,
       "reposts": 0
     },
@@ -16812,8 +16816,8 @@
           "payload": null
         }
       },
-      "likes": 35,
-      "views": 933,
+      "likes": 40,
+      "views": 1083,
       "replies": 6,
       "reposts": 0
     },
@@ -16878,8 +16882,8 @@
           "payload": null
         }
       },
-      "likes": 6,
-      "views": 244,
+      "likes": 7,
+      "views": 281,
       "replies": 0,
       "reposts": 0
     },
@@ -16943,7 +16947,7 @@
       "likes": 0,
       "views": 1,
       "replies": 0,
-      "reposts": 6664
+      "reposts": 7079
     },
     "2136129888645959978": {
       "id": "2136129888645959978",
@@ -17000,8 +17004,8 @@
           "payload": null
         }
       },
-      "likes": 21,
-      "views": 442,
+      "likes": 22,
+      "views": 488,
       "replies": 1,
       "reposts": 0
     },
@@ -17072,7 +17076,7 @@
         }
       },
       "likes": 6,
-      "views": 393,
+      "views": 415,
       "replies": 2,
       "reposts": 0
     },
@@ -17113,13 +17117,18 @@
           "payload": null
         },
         "reply": {
-          "status": "not_started",
-          "attempts": 0,
-          "last_attempt_at": null,
-          "completed_at": null,
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-26T14:08:08.621670+00:00",
+          "completed_at": "2026-12-26T14:08:09.560404+00:00",
           "error": null,
-          "external_id": null,
-          "payload": null
+          "external_id": "2136826402645365003",
+          "payload": {
+            "post_id": "2136484754057056569",
+            "reply_text": "True, but the offline paranoia right before work on a Monday hits different",
+            "mode": "live",
+            "stage": "completed"
+          }
         },
         "repost": {
           "status": "not_started",
@@ -17132,9 +17141,9 @@
         }
       },
       "likes": 0,
-      "views": 1977,
+      "views": 2894,
       "replies": 0,
-      "reposts": 2
+      "reposts": 4
     },
     "2136477149779431707": {
       "id": "2136477149779431707",
@@ -17166,13 +17175,17 @@
       },
       "actions": {
         "like": {
-          "status": "not_started",
-          "attempts": 0,
-          "last_attempt_at": null,
-          "completed_at": null,
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-26T14:08:12.386347+00:00",
+          "completed_at": "2026-12-26T14:08:13.361757+00:00",
           "error": null,
-          "external_id": null,
-          "payload": null
+          "external_id": "2136477149779431707",
+          "payload": {
+            "post_id": "2136477149779431707",
+            "mode": "live",
+            "stage": "completed"
+          }
         },
         "reply": {
           "status": "not_started",
@@ -17197,10 +17210,10 @@
           }
         }
       },
-      "likes": 195,
-      "views": 7989,
-      "replies": 18,
-      "reposts": 9
+      "likes": 335,
+      "views": 15990,
+      "replies": 31,
+      "reposts": 18
     },
     "2136470623148732614": {
       "id": "2136470623148732614",
@@ -17257,9 +17270,146 @@
           "payload": null
         }
       },
-      "likes": 12,
-      "views": 332,
+      "likes": 19,
+      "views": 419,
       "replies": 2,
+      "reposts": 0
+    },
+    "2136640518637727993": {
+      "id": "2136640518637727993",
+      "author_id": "779120759000137728",
+      "text": "¿Y si existieran otros monumentos que se puedan activar el sistema eléctrico del mapa para que no dependa exclusivamente de la Power Plant?\n\nCon CobaltMaps ya es posible desde hoy. https://t.co/PF6DjcVfb7",
+      "url": "https://x.com/RustSpain_com/status/2136640518637727993",
+      "created_at": "2026-12-26T01:49:31.000Z",
+      "expanded_urls": [
+        "https://twitter.com/RustSpain_com/status/2136640518637727993/video/1"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "779120759000137728",
+          "account_type": "server"
+        }
+      ],
+      "first_seen_at": "2026-12-26T14:08:00.364730+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2136640518637727993",
+          "score": 82,
+          "category": "community",
+          "priority": "high",
+          "recommended_action": "reply",
+          "reason": "Propone una novedad relevante sobre mapas y monumentos en Rust a través de CobaltMaps, ideal para generar debate y aportar la perspectiva de CalaveraGaming sobre la jugabilidad."
+        },
+        "completed_at": "2026-12-26T14:08:01.422198+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-26T14:08:11.330000+00:00",
+          "completed_at": "2026-12-26T14:08:12.367102+00:00",
+          "error": null,
+          "external_id": "2136640518637727993",
+          "payload": {
+            "post_id": "2136640518637727993",
+            "mode": "live",
+            "stage": "completed"
+          }
+        },
+        "reply": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-26T14:08:07.551564+00:00",
+          "completed_at": "2026-12-26T14:08:08.603543+00:00",
+          "error": null,
+          "external_id": "2136826398526636400",
+          "payload": {
+            "post_id": "2136640518637727993",
+            "reply_text": "Uf, cambiaría totalmente el meta de los roamer y cómo se controlan los monumentos en el mapa. Habría que probarlo en un wipe a ver qué tal se siente.",
+            "mode": "live",
+            "stage": "completed"
+          }
+        },
+        "repost": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        }
+      },
+      "likes": 11,
+      "views": 1487,
+      "replies": 0,
+      "reposts": 0
+    },
+    "2136558806414827860": {
+      "id": "2136558806414827860",
+      "author_id": "792712514429673472",
+      "text": "vamos a por un año con mas rust!!! https://t.co/RpDMzxCAU8",
+      "url": "https://x.com/nazegamingtv/status/2136558806414827860",
+      "created_at": "2026-12-25T20:24:49.000Z",
+      "expanded_urls": [
+        "https://twitter.com/nazegamingtv/status/2136558806414827860/photo/1"
+      ],
+      "monitored_by": [
+        {
+          "account_id": "792712514429673472",
+          "account_type": "streamer"
+        }
+      ],
+      "first_seen_at": "2026-12-26T14:08:00.364825+00:00",
+      "analysis": {
+        "status": "completed",
+        "result": {
+          "post_id": "2136558806414827860",
+          "score": 52,
+          "category": "creator",
+          "priority": "medium",
+          "recommended_action": "repost",
+          "reason": "Mensaje de otro creador enfocado en Rust sobre las expectativas para el nuevo año, útil para interactuar y mantener comunidad, aunque con menor profundidad técnica o de debate."
+        },
+        "completed_at": "2026-12-26T14:08:01.438303+00:00"
+      },
+      "actions": {
+        "like": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "reply": {
+          "status": "not_started",
+          "attempts": 0,
+          "last_attempt_at": null,
+          "completed_at": null,
+          "error": null,
+          "external_id": null,
+          "payload": null
+        },
+        "repost": {
+          "status": "completed",
+          "attempts": 1,
+          "last_attempt_at": "2026-12-26T14:08:09.577825+00:00",
+          "completed_at": "2026-12-26T14:08:10.242062+00:00",
+          "error": null,
+          "external_id": "2136558806414827860",
+          "payload": {
+            "post_id": "2136558806414827860",
+            "mode": "live",
+            "stage": "completed"
+          }
+        }
+      },
+      "likes": 6,
+      "views": 392,
+      "replies": 1,
       "reposts": 0
     }
   }

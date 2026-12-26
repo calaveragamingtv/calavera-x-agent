@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-25T18:11:21.415108+00:00",
+  "analyzed_at": "2026-12-26T14:08:01.453870+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 40,
   "ranking": [
@@ -77,12 +77,12 @@
       "reason": "Anuncia un evento importante de Rust (NaviRust 2026) con premios en efectivo y transmisión en Kick, lo cual es altamente relevante para la comunidad hispanohablante del juego."
     },
     {
-      "post_id": "2134469586263191838",
+      "post_id": "2136640518637727993",
       "score": 82,
       "category": "community",
       "priority": "high",
-      "recommended_action": "repost",
-      "reason": "Trata sobre generación procedural de cuevas submarinas para construir usando CobaltMaps, un tema muy relevante, útil y de gran interés para la comunidad hispanohablante de Rust."
+      "recommended_action": "reply",
+      "reason": "Propone una novedad relevante sobre mapas y monumentos en Rust a través de CobaltMaps, ideal para generar debate y aportar la perspectiva de CalaveraGaming sobre la jugabilidad."
     },
     {
       "post_id": "2136125394357035209",
@@ -171,6 +171,14 @@
       "priority": "medium",
       "recommended_action": "reply",
       "reason": "Reflexión sobre el estado actual de los viewers de Rust en Twitch y Kick (mencionando eventos tipo Rivals). Muy relevante para debatir sobre la salud del juego como creador de contenido."
+    },
+    {
+      "post_id": "2136558806414827860",
+      "score": 52,
+      "category": "creator",
+      "priority": "medium",
+      "recommended_action": "repost",
+      "reason": "Mensaje de otro creador enfocado en Rust sobre las expectativas para el nuevo año, útil para interactuar y mantener comunidad, aunque con menor profundidad técnica o de debate."
     },
     {
       "post_id": "2136131692544815153",
@@ -307,14 +315,6 @@
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "A pesar de ser de una cuenta con 'gaming' en el nombre, el contenido es una felicitación navideña genérica dirigida a un equipo de básquet juvenil y no tiene ninguna relación con Rust."
-    },
-    {
-      "post_id": "2134370268214657481",
-      "score": 10,
-      "category": "creator",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Anuncio de directo navideño genérico sin mención explícita al juego Rust en el texto."
     },
     {
       "post_id": "2135350793691705403",

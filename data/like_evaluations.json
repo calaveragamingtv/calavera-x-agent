@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T18:11:24.503882+00:00",
-  "total": 261,
+  "updated_at": "2026-12-26T14:08:07.429057+00:00",
+  "total": 263,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1828,6 +1828,20 @@
       "score": 60,
       "category": "rust",
       "reason": "Es un retweet sobre estrategias de raiding en Rust con escasa interacción y un enfoque genérico, insuficiente para justificar un Like."
+    },
+    "2136640518637727993": {
+      "post_id": "2136640518637727993",
+      "should_like": true,
+      "score": 85,
+      "category": "rust",
+      "reason": "La publicación presenta una propuesta y desarrollo original para Rust relacionado con mapas y mecánicas de juego, aportando valor genuino a la comunidad."
+    },
+    "2136558806414827860": {
+      "post_id": "2136558806414827860",
+      "should_like": false,
+      "score": 65,
+      "category": "gaming",
+      "reason": "La publicación es un mensaje motivacional de un creador sobre el año nuevo en Rust, pero carece de contenido detallado, enlaces prioritarios o información sustancial para alcanzar el umbral."
     }
   }
 }
