@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-25",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "totals": {
+    "like": 3,
+    "reply": 2,
+    "repost": 3,
+    "analyzed": 12,
+    "failed": 0,
+    "drafted": 0,
+    "interactions": 8
+  },
+  "actions": {
+    "like": [
+      {
+        "post_id": "2136114933884506389",
+        "author": "playrust",
+        "text": "Come to the coast, take Oil Rig, have a few laughs… 🕯️☢️💥 https://t.co/cTIOjmgSOu",
+        "post_url": "https://x.com/playrust/status/2136114933884506389",
+        "action_url": "https://x.com/playrust/status/2136114933884506389",
+        "completed_at": "03:05:13",
+        "reply_text": null
+      },
+      {
+        "post_id": "2136131692544815153",
+        "author": "deowasd",
+        "text": "Stream especial de Navidad! Elegimos el mejor arbol de la comunidad, charlamos de las fiestas y jugamos un ratito. https://t.co/pcHbgAf3WU",
+        "post_url": "https://x.com/deowasd/status/2136131692544815153",
+        "action_url": "https://x.com/deowasd/status/2136131692544815153",
+        "completed_at": "03:05:12",
+        "reply_text": null
+      },
+      {
+        "post_id": "2136124783750508918",
+        "author": "nazegamingtv",
+        "text": "CONSTRUI UNA BASE ARBOL DE NAVIDAD EN SOLITARIO 😱\nhttps://t.co/0Dp7ZR49LF",
+        "post_url": "https://x.com/nazegamingtv/status/2136124783750508918",
+        "action_url": "https://x.com/nazegamingtv/status/2136124783750508918",
+        "completed_at": "03:05:11",
+        "reply_text": null
+      }
+    ],
+    "reply": [
+      {
+        "post_id": "2136114933884506389",
+        "author": "playrust",
+        "text": "Come to the coast, take Oil Rig, have a few laughs… 🕯️☢️💥 https://t.co/cTIOjmgSOu",
+        "post_url": "https://x.com/playrust/status/2136114933884506389",
+        "action_url": "https://x.com/i/status/2136342457470341175",
+        "completed_at": "03:05:08",
+        "reply_text": "Famous last words before getting heavies spawned right on top of you 💀"
+      },
+      {
+        "post_id": "2136124783750508918",
+        "author": "nazegamingtv",
+        "text": "CONSTRUI UNA BASE ARBOL DE NAVIDAD EN SOLITARIO 😱\nhttps://t.co/0Dp7ZR49LF",
+        "post_url": "https://x.com/nazegamingtv/status/2136124783750508918",
+        "action_url": "https://x.com/i/status/2136342461786333342",
+        "completed_at": "03:05:09",
+        "reply_text": "Construir eso solo en oficial es un dolor de cabeza asegurado jajaja, bien ahí."
+      }
+    ],
+    "repost": [
+      {
+        "post_id": "2136065524857815173",
+        "author": "RustoriaServers",
+        "text": "RTG just got a MASSIVE update 🔥\n\nNew features, new additions, all live right now on Rustoria Training Grounds. Get your practice in before today's wipes!\n\nServers in EU, US and AU 🌍 https://t.co/gSVl2PdsWI",
+        "post_url": "https://x.com/RustoriaServers/status/2136065524857815173",
+        "action_url": "https://x.com/RustoriaServers/status/2136065524857815173",
+        "completed_at": "03:05:09",
+        "reply_text": null
+      },
+      {
+        "post_id": "2136125394357035209",
+        "author": "RustSpain_com",
+        "text": "Wipeados nuestros servidores RustSpain x5, Vanilla Main y Vanilla Solo Only.\n\n¡Disfruta de este Wipe en tus vacaciones de Navidad! ¡Felices Fiestas! 🎅",
+        "post_url": "https://x.com/RustSpain_com/status/2136125394357035209",
+        "action_url": "https://x.com/RustSpain_com/status/2136125394357035209",
+        "completed_at": "03:05:10",
+        "reply_text": null
+      },
+      {
+        "post_id": "2136477149779431707",
+        "author": "playrust",
+        "text": "Happy Holidays from Rust! 🎄☢️☃️ https://t.co/9jIRRcOaZE",
+        "post_url": "https://x.com/playrust/status/2136477149779431707",
+        "action_url": "https://x.com/playrust/status/2136477149779431707",
+        "completed_at": "15:11:25",
+        "reply_text": null
+      }
+    ]
+  }
+}
