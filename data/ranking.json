@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-27T06:11:16.266828+00:00",
+  "analyzed_at": "2026-12-27T18:15:02.700472+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 40,
   "ranking": [
@@ -45,6 +45,14 @@
       "reason": "Rustafied transmitiendo en vivo el stream de la actualización. Excelente oportunidad para interactuar y comentar sobre las novedades del parche."
     },
     {
+      "post_id": "2137232058707538192",
+      "score": 90,
+      "category": "official_news",
+      "priority": "high",
+      "recommended_action": "repost",
+      "reason": "Es un comunicado oficial de Facepunch sobre los Drops de Navidad (Rustmas) en Kick. Tiene un impacto directo en toda la comunidad de Rust y es información muy útil y actual que CalaveraGaming debe difundir."
+    },
+    {
       "post_id": "2136065524857815173",
       "score": 85,
       "category": "update",
@@ -69,14 +77,6 @@
       "reason": "Es un saludo oficial navideño de la cuenta de Rust. Excelente oportunidad para interactuar con la comunidad deseando felices fiestas alineado con la temática del juego."
     },
     {
-      "post_id": "2135390252676026661",
-      "score": 85,
-      "category": "official_news",
-      "priority": "high",
-      "recommended_action": "repost",
-      "reason": "Publicación oficial de PlayRust sobre el lanzamiento del libro 'The Art of Rust'. Es contenido relevante de la desarrolladora que interesa directamente a los fanáticos del juego."
-    },
-    {
       "post_id": "2133291706195816892",
       "score": 85,
       "category": "event",
@@ -99,6 +99,14 @@
       "priority": "high",
       "recommended_action": "ignore",
       "reason": "Aviso directo de Rustafied sobre el lanzamiento del cliente y el inicio del wipe. Alta relevancia temporal pero menor capacidad de interacción original."
+    },
+    {
+      "post_id": "2137236006923370564",
+      "score": 75,
+      "category": "community",
+      "priority": "high",
+      "recommended_action": "reply",
+      "reason": "Publicación de RustSpain sobre un benchmark para comparar rendimiento entre Unity y la nueva versión en un servidor. Es altamente relevante para la comunidad hispanohablante de Rust y permite aportar experiencia u opinión sobre optimización."
     },
     {
       "post_id": "2137056320973058286",
@@ -139,14 +147,6 @@
       "priority": "medium",
       "recommended_action": "reply",
       "reason": "Anuncio de un nuevo servidor mensual sin wipes de RustSpain. Ofrece una excelente oportunidad para debatir sobre este formato de juego en la comunidad hispana."
-    },
-    {
-      "post_id": "2136878010053841086",
-      "score": 68,
-      "category": "discussion",
-      "priority": "medium",
-      "recommended_action": "reply",
-      "reason": "Propone un debate interesante sobre la mecánica de los monumentos y el sistema eléctrico, excelente para generar conversación con la comunidad."
     },
     {
       "post_id": "2136124783750508918",

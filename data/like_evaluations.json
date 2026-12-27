@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T06:11:18.851007+00:00",
-  "total": 270,
+  "updated_at": "2026-12-27T18:15:07.604815+00:00",
+  "total": 272,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1891,6 +1891,20 @@
       "score": 60,
       "category": "rust",
       "reason": "Al tratarse de una republicación (RT) de un planteamiento genérico sin el desarrollo completo, su impacto es moderado y no alcanza el umbral de aprobación."
+    },
+    "2137232058707538192": {
+      "post_id": "2137232058707538192",
+      "should_like": true,
+      "score": 95,
+      "category": "kick",
+      "reason": "La publicación incluye un enlace válido a la plataforma Kick (kick.facepunch.com) relacionado con drops oficiales de Rust, aplicando la prioridad correspondiente."
+    },
+    "2137236006923370564": {
+      "post_id": "2137236006923370564",
+      "should_like": true,
+      "score": 80,
+      "category": "rust",
+      "reason": "La publicación aporta información útil sobre un benchmark de rendimiento para comparar configuraciones de PC entre versiones del juego en RustSpain_com."
     }
   }
 }
