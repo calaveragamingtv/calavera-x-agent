@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-26T14:08:01.453870+00:00",
+  "analyzed_at": "2026-12-27T06:11:16.266828+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 40,
   "ranking": [
@@ -29,6 +29,14 @@
       "reason": "Presentación de la nueva arma Uzi con una mecánica única de culata. Excelente oportunidad para opinar sobre el meta de armas en Rust."
     },
     {
+      "post_id": "2136839392845037830",
+      "score": 92,
+      "category": "official_news",
+      "priority": "high",
+      "recommended_action": "repost",
+      "reason": "Noticia oficial de Facepunch sobre los Rustmas Drops en Twitch. Es información de gran impacto para toda la comunidad que busca maximizar recompensas."
+    },
+    {
       "post_id": "2128549837696102767",
       "score": 90,
       "category": "official_news",
@@ -43,6 +51,14 @@
       "priority": "high",
       "recommended_action": "repost",
       "reason": "Anuncio de una actualización masiva en los servidores de entrenamiento de Rustoria (RTG) justo antes del wipe, muy relevante para la comunidad competitiva de Rust."
+    },
+    {
+      "post_id": "2137056314841051631",
+      "score": 85,
+      "category": "update",
+      "priority": "high",
+      "recommended_action": "reply",
+      "reason": "Aporta información muy relevante sobre la comparativa de rendimiento entre Unity y Ferrite con un benchmark práctico, ideal para debatir sobre el futuro técnico del juego."
     },
     {
       "post_id": "2136477149779431707",
@@ -61,14 +77,6 @@
       "reason": "Publicación oficial de PlayRust sobre el lanzamiento del libro 'The Art of Rust'. Es contenido relevante de la desarrolladora que interesa directamente a los fanáticos del juego."
     },
     {
-      "post_id": "2134695348350185902",
-      "score": 85,
-      "category": "official_news",
-      "priority": "high",
-      "recommended_action": "repost",
-      "reason": "Anuncio oficial de Facepunch sobre la oferta de invierno de Rust y sus DLCs con hasta 50% de descuento. Es una excelente oportunidad para compartir en la cuenta de CalaveraGaming y movilizar a la comunidad."
-    },
-    {
       "post_id": "2133291706195816892",
       "score": 85,
       "category": "event",
@@ -77,28 +85,12 @@
       "reason": "Anuncia un evento importante de Rust (NaviRust 2026) con premios en efectivo y transmisión en Kick, lo cual es altamente relevante para la comunidad hispanohablante del juego."
     },
     {
-      "post_id": "2136640518637727993",
+      "post_id": "2137056318200672408",
       "score": 82,
-      "category": "community",
-      "priority": "high",
-      "recommended_action": "reply",
-      "reason": "Propone una novedad relevante sobre mapas y monumentos en Rust a través de CobaltMaps, ideal para generar debate y aportar la perspectiva de CalaveraGaming sobre la jugabilidad."
-    },
-    {
-      "post_id": "2136125394357035209",
-      "score": 80,
-      "category": "community",
+      "category": "update",
       "priority": "high",
       "recommended_action": "repost",
-      "reason": "Aviso de wipe de RustSpain para servidores importantes (x5, Vanilla Main y Solo Only), información clave para jugadores de la comunidad hispanohablante."
-    },
-    {
-      "post_id": "2135517781751689572",
-      "score": 78,
-      "category": "community",
-      "priority": "high",
-      "recommended_action": "reply",
-      "reason": "Publicación en español de RustSpain sobre la personalización de personajes y el lanzamiento de un nuevo servidor aimtrain. Ideal para interactuar con la comunidad hispanohablante."
+      "reason": "Muestra visualmente la comparativa entre los motores Ferrite y Unity con el mismo hardware, un tema técnico de máxima actualidad e interés para los jugadores de Rust."
     },
     {
       "post_id": "2128561393993457668",
@@ -107,6 +99,14 @@
       "priority": "high",
       "recommended_action": "ignore",
       "reason": "Aviso directo de Rustafied sobre el lanzamiento del cliente y el inicio del wipe. Alta relevancia temporal pero menor capacidad de interacción original."
+    },
+    {
+      "post_id": "2137056320973058286",
+      "score": 75,
+      "category": "gameplay",
+      "priority": "high",
+      "recommended_action": "reply",
+      "reason": "Presenta un nuevo servidor de entrenamiento con funciones específicas, lo que permite aportar experiencia propia o comentar sobre herramientas de práctica."
     },
     {
       "post_id": "2136484754057056569",
@@ -141,6 +141,14 @@
       "reason": "Anuncio de un nuevo servidor mensual sin wipes de RustSpain. Ofrece una excelente oportunidad para debatir sobre este formato de juego en la comunidad hispana."
     },
     {
+      "post_id": "2136878010053841086",
+      "score": 68,
+      "category": "discussion",
+      "priority": "medium",
+      "recommended_action": "reply",
+      "reason": "Propone un debate interesante sobre la mecánica de los monumentos y el sistema eléctrico, excelente para generar conversación con la comunidad."
+    },
+    {
       "post_id": "2136124783750508918",
       "score": 68,
       "category": "creator",
@@ -149,28 +157,12 @@
       "reason": "Contenido de un creador sobre una base temática de Navidad en solitario en Rust, ideal para interactuar y comentar sobre estrategias de construcción."
     },
     {
-      "post_id": "2135033816565559354",
-      "score": 65,
-      "category": "community",
-      "priority": "medium",
-      "recommended_action": "ignore",
-      "reason": "Anuncia el wipe de servidores hispanos de Rust, relevante para jugadores pero con baja capacidad directa de interacción o aporte para un creador de contenido."
-    },
-    {
       "post_id": "2135876732251165004",
       "score": 65,
       "category": "gameplay",
       "priority": "medium",
       "recommended_action": "reply",
       "reason": "Menciona directamente a @playrust y el estado de un wipe, lo cual es relevante para la comunidad y genera oportunidad de interactuar compartiendo experiencias de juego."
-    },
-    {
-      "post_id": "2131499536098947241",
-      "score": 65,
-      "category": "discussion",
-      "priority": "medium",
-      "recommended_action": "reply",
-      "reason": "Reflexión sobre el estado actual de los viewers de Rust en Twitch y Kick (mencionando eventos tipo Rivals). Muy relevante para debatir sobre la salud del juego como creador de contenido."
     },
     {
       "post_id": "2136558806414827860",
@@ -195,14 +187,6 @@
       "priority": "medium",
       "recommended_action": "ignore",
       "reason": "Mensaje festivo general vinculado a Rust, con poca sustancia técnica o de interacción profunda."
-    },
-    {
-      "post_id": "2134690444260889071",
-      "score": 45,
-      "category": "creator",
-      "priority": "medium",
-      "recommended_action": "ignore",
-      "reason": "Un creador anunciando sus directos y drops navideños. Está relacionado con Rust, pero al ser autopromoción directa de otro canal, el valor de interacción o aporte para CalaveraGaming es bajo."
     },
     {
       "post_id": "2107596052765299159",
@@ -261,6 +245,14 @@
       "reason": "Contenido multimedia navideño genérico de un creador, escasa relación directa con la jugabilidad de Rust."
     },
     {
+      "post_id": "2136875419806941577",
+      "score": 25,
+      "category": "creator",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "Es un aviso genérico de inicio de directo de un creador, sin aportar contenido analítico, novedades o temas específicos para debatir."
+    },
+    {
       "post_id": "2132946822578499922",
       "score": 25,
       "category": "creator",
@@ -283,6 +275,14 @@
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Es un retweet sobre fan arts y proyectos de creadores que no está directamente enfocado en el contenido o la jugabilidad de Rust."
+    },
+    {
+      "post_id": "2136923678449263087",
+      "score": 20,
+      "category": "creator",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "Anuncio promocional de directo de otro creador sin contenido sustancial sobre Rust para analizar o comentar."
     },
     {
       "post_id": "2133309369584345298",

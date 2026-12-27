@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T14:08:07.429057+00:00",
-  "total": 263,
+  "updated_at": "2026-12-27T06:11:18.851007+00:00",
+  "total": 270,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1842,6 +1842,55 @@
       "score": 65,
       "category": "gaming",
       "reason": "La publicación es un mensaje motivacional de un creador sobre el año nuevo en Rust, pero carece de contenido detallado, enlaces prioritarios o información sustancial para alcanzar el umbral."
+    },
+    "2136839392845037830": {
+      "post_id": "2136839392845037830",
+      "should_like": true,
+      "score": 95,
+      "category": "twitch",
+      "reason": "La publicación incluye un enlace válido a twitch.facepunch.com, cumpliendo con la prioridad de enlaces a plataformas de contenido."
+    },
+    "2136875419806941577": {
+      "post_id": "2136875419806941577",
+      "should_like": true,
+      "score": 90,
+      "category": "kick",
+      "reason": "La publicación incluye un enlace válido a kick.com, cumpliendo con la prioridad para creadores en directo."
+    },
+    "2136923678449263087": {
+      "post_id": "2136923678449263087",
+      "should_like": true,
+      "score": 90,
+      "category": "kick",
+      "reason": "La publicación contiene un enlace válido a kick.com, cumpliendo con la prioridad para transmisiones de streamers."
+    },
+    "2137056314841051631": {
+      "post_id": "2137056314841051631",
+      "should_like": true,
+      "score": 85,
+      "category": "rust",
+      "reason": "La publicación aporta información valiosa sobre el nuevo servidor AIMPLAY y su benchmark para comparar rendimiento entre Unity y Ferrite."
+    },
+    "2137056318200672408": {
+      "post_id": "2137056318200672408",
+      "should_like": true,
+      "score": 85,
+      "category": "rust",
+      "reason": "Contiene material audiovisual comparativo y de gran interés técnico sobre el rendimiento y apartado visual entre los motores Unity y Ferrite en Rust."
+    },
+    "2137056320973058286": {
+      "post_id": "2137056320973058286",
+      "should_like": true,
+      "score": 80,
+      "category": "rust",
+      "reason": "Presenta detalles de un nuevo servidor de entrenamiento, resultando útil y relevante para la comunidad de jugadores."
+    },
+    "2136878010053841086": {
+      "post_id": "2136878010053841086",
+      "should_like": false,
+      "score": 60,
+      "category": "rust",
+      "reason": "Al tratarse de una republicación (RT) de un planteamiento genérico sin el desarrollo completo, su impacto es moderado y no alcanza el umbral de aprobación."
     }
   }
 }

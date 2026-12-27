@@ -11,7 +11,7 @@
     "replies": 75,
     "reposts": 123,
     "likes": 1237,
-    "views": 390630,
+    "views": 390960,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -30,8 +30,8 @@
     "created_at": "2026-12-24T11:44:41.000Z",
     "replies": 1,
     "reposts": 4,
-    "likes": 54,
-    "views": 7527,
+    "likes": 55,
+    "views": 7657,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -51,7 +51,7 @@
     "replies": 30,
     "reposts": 18,
     "likes": 231,
-    "views": 31080,
+    "views": 31170,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -71,7 +71,7 @@
     "replies": 5,
     "reposts": 8,
     "likes": 120,
-    "views": 24274,
+    "views": 24277,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -107,7 +107,7 @@
     "replies": 2,
     "reposts": 0,
     "likes": 7,
-    "views": 2309,
+    "views": 2314,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -125,7 +125,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 6,
-    "views": 2378,
+    "views": 2383,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -146,7 +146,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 3,
-    "views": 1752,
+    "views": 1757,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -167,7 +167,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 35,
-    "views": 7923,
+    "views": 7928,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -205,7 +205,7 @@
     "replies": 2,
     "reposts": 2,
     "likes": 7,
-    "views": 877,
+    "views": 880,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -214,36 +214,18 @@
     ]
   },
   {
-    "id": "2136640518637727993",
+    "id": "2137056314841051631",
     "author_id": "779120759000137728",
-    "text": "¿Y si existieran otros monumentos que se puedan activar el sistema eléctrico del mapa para que no dependa exclusivamente de la Power Plant?\n\nCon CobaltMaps ya es posible desde hoy. https://t.co/PF6DjcVfb7",
-    "url": "https://x.com/RustSpain_com/status/2136640518637727993",
+    "text": "En el nuevo server AIMPLAY existe un Benchmark para que puedas ejecutarlo y comparar tu PC entre la versión de Unity y Ferrite. https://t.co/q4aunoUAGV",
+    "url": "https://x.com/RustSpain_com/status/2137056314841051631",
     "expanded_urls": [
-      "https://twitter.com/RustSpain_com/status/2136640518637727993/video/1"
+      "https://twitter.com/RustSpain_com/status/2137056314841051631/photo/1"
     ],
-    "created_at": "2026-12-26T01:49:31.000Z",
-    "replies": 0,
-    "reposts": 0,
-    "likes": 11,
-    "views": 1487,
-    "monitored_by": [
-      {
-        "account_id": "779120759000137728",
-        "account_type": "server"
-      }
-    ]
-  },
-  {
-    "id": "2136125394357035209",
-    "author_id": "779120759000137728",
-    "text": "Wipeados nuestros servidores RustSpain x5, Vanilla Main y Vanilla Solo Only.\n\n¡Disfruta de este Wipe en tus vacaciones de Navidad! ¡Felices Fiestas! 🎅",
-    "url": "https://x.com/RustSpain_com/status/2136125394357035209",
-    "expanded_urls": [],
-    "created_at": "2026-12-24T15:42:35.000Z",
+    "created_at": "2026-12-27T05:21:44.000Z",
     "replies": 1,
-    "reposts": 1,
+    "reposts": 0,
     "likes": 1,
-    "views": 380,
+    "views": 57,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -252,19 +234,18 @@
     ]
   },
   {
-    "id": "2135517781751689572",
+    "id": "2137056318200672408",
     "author_id": "779120759000137728",
-    "text": "Personalización de Personajes ¡Echamos un vistazo! + NUEVO SERVER AIMTRAIN Facechecks / Targets / NPC y más!\nhttps://t.co/7uapTNINKx\nhttps://t.co/cTqyq4jJ6U",
-    "url": "https://x.com/RustSpain_com/status/2135517781751689572",
+    "text": "Comparativa con Ferrite (primer vídeo) y Unity (segundo vídeo) usando el mismo Hardware. \n\nDe paso, también podemos ver las diferencias visuales (actuales) entre un motor y otro. https://t.co/YBMpjcXFeP",
+    "url": "https://x.com/RustSpain_com/status/2137056318200672408",
     "expanded_urls": [
-      "https://www.twitch.tv/rustspain",
-      "https://kick.com/rustspain"
+      "https://twitter.com/RustSpain_com/status/2137056318200672408/video/1"
     ],
-    "created_at": "2026-12-22T23:28:09.000Z",
+    "created_at": "2026-12-27T05:21:45.000Z",
     "replies": 1,
     "reposts": 0,
-    "likes": 5,
-    "views": 519,
+    "likes": 1,
+    "views": 28,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -273,20 +254,61 @@
     ]
   },
   {
-    "id": "2135033816565559354",
+    "id": "2137056320973058286",
     "author_id": "779120759000137728",
-    "text": "Nuestros servidores Vanilla Mondays, Vanilla Trio Mondays y x5 wipeados y online!!",
-    "url": "https://x.com/RustSpain_com/status/2135033816565559354",
-    "expanded_urls": [],
-    "created_at": "2026-12-21T15:25:03.000Z",
+    "text": "Este es el nuevo servidor de entrenamiento que incluye, entre otras cosas, esta función. https://t.co/BSfjIUMZ9q",
+    "url": "https://x.com/RustSpain_com/status/2137056320973058286",
+    "expanded_urls": [
+      "https://twitter.com/RustSpain_com/status/2137056320973058286/photo/1"
+    ],
+    "created_at": "2026-12-27T05:21:46.000Z",
     "replies": 0,
     "reposts": 0,
-    "likes": 5,
-    "views": 533,
+    "likes": 1,
+    "views": 17,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
         "account_type": "server"
+      }
+    ]
+  },
+  {
+    "id": "2136878010053841086",
+    "author_id": "779120759000137728",
+    "text": "RT @RustSpain_com: ¿Y si existieran otros monumentos que se puedan activar el sistema eléctrico del mapa para que no dependa exclusivamente…",
+    "url": "https://x.com/RustSpain_com/status/2136878010053841086",
+    "expanded_urls": [],
+    "created_at": "2026-12-26T17:33:13.000Z",
+    "replies": 0,
+    "reposts": 1,
+    "likes": 0,
+    "views": 0,
+    "monitored_by": [
+      {
+        "account_id": "779120759000137728",
+        "account_type": "server"
+      }
+    ]
+  },
+  {
+    "id": "2136839392845037830",
+    "author_id": "1542707718",
+    "text": "Don't miss out on the exclusive Rustmas Drops, only on Twitch! 🎅☢️☃️\n\nAvailable until 7th Jan.\n\nView the full collection and sync your accounts here: https://t.co/Dazxq5qVAv\n\nBeware of scams. Facepunch will never DM you about Drops. https://t.co/tMZUx2cocW",
+    "url": "https://x.com/playrust/status/2136839392845037830",
+    "expanded_urls": [
+      "https://twitch.facepunch.com/",
+      "https://twitter.com/playrust/status/2136839392845037830/photo/1"
+    ],
+    "created_at": "2026-12-26T14:59:46.000Z",
+    "replies": 2,
+    "reposts": 4,
+    "likes": 80,
+    "views": 11334,
+    "monitored_by": [
+      {
+        "account_id": "1542707718",
+        "account_type": "official"
       }
     ]
   },
@@ -300,7 +322,7 @@
     "replies": 0,
     "reposts": 4,
     "likes": 0,
-    "views": 2894,
+    "views": 3061,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -317,10 +339,10 @@
       "https://twitter.com/playrust/status/2136477149779431707/video/1"
     ],
     "created_at": "2026-12-25T15:00:20.000Z",
-    "replies": 31,
+    "replies": 33,
     "reposts": 18,
-    "likes": 335,
-    "views": 15990,
+    "likes": 361,
+    "views": 18143,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -339,8 +361,8 @@
     "created_at": "2026-12-24T15:01:01.000Z",
     "replies": 19,
     "reposts": 21,
-    "likes": 466,
-    "views": 31274,
+    "likes": 471,
+    "views": 31948,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -360,29 +382,8 @@
     "created_at": "2026-12-22T15:01:24.000Z",
     "replies": 18,
     "reposts": 10,
-    "likes": 125,
-    "views": 15240,
-    "monitored_by": [
-      {
-        "account_id": "1542707718",
-        "account_type": "official"
-      }
-    ]
-  },
-  {
-    "id": "2134695348350185902",
-    "author_id": "1542707718",
-    "text": "Nothing says Christmas like gifting your friends thousands of hours of chaos and permanent trust issues. 🎁☢️🫂\n\nRust and all Steam DLC are now discounted up to 50% off as part of the Steam Winter Sale!\n\nGet your copy here: https://t.co/23R2SVePPR https://t.co/fu2rED8yog",
-    "url": "https://x.com/playrust/status/2134695348350185902",
-    "expanded_urls": [
-      "https://store.steampowered.com/app/252490/Rust/",
-      "https://twitter.com/playrust/status/2134695348350185902/video/1"
-    ],
-    "created_at": "2026-12-20T17:00:06.000Z",
-    "replies": 11,
-    "reposts": 25,
-    "likes": 162,
-    "views": 23902,
+    "likes": 126,
+    "views": 15536,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -402,7 +403,7 @@
     "replies": 4,
     "reposts": 0,
     "likes": 28,
-    "views": 555,
+    "views": 578,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -420,7 +421,7 @@
     "replies": 6,
     "reposts": 0,
     "likes": 40,
-    "views": 1083,
+    "views": 1114,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -440,7 +441,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 7,
-    "views": 281,
+    "views": 293,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -460,7 +461,7 @@
     "replies": 4,
     "reposts": 0,
     "likes": 16,
-    "views": 724,
+    "views": 734,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -478,7 +479,7 @@
     "replies": 3,
     "reposts": 1,
     "likes": 48,
-    "views": 4040,
+    "views": 4055,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -496,7 +497,7 @@
     ],
     "created_at": "2026-12-25T02:53:18.000Z",
     "replies": 0,
-    "reposts": 7079,
+    "reposts": 7077,
     "likes": 0,
     "views": 1,
     "monitored_by": [
@@ -516,7 +517,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 22,
-    "views": 488,
+    "views": 494,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -534,7 +535,7 @@
     ],
     "created_at": "2026-12-22T12:24:36.000Z",
     "replies": 0,
-    "reposts": 83398,
+    "reposts": 83413,
     "likes": 0,
     "views": 0,
     "monitored_by": [
@@ -583,6 +584,26 @@
     ]
   },
   {
+    "id": "2136875419806941577",
+    "author_id": "736974333424369664",
+    "text": "ESTAMOS ON 🔴\n\nPues arrancamos directito de vicio ....\n\nhttps://t.co/6f3pAsoWWB",
+    "url": "https://x.com/Agustabell212/status/2136875419806941577",
+    "expanded_urls": [
+      "https://kick.com/agustabell212"
+    ],
+    "created_at": "2026-12-26T17:22:55.000Z",
+    "replies": 0,
+    "reposts": 1,
+    "likes": 24,
+    "views": 1697,
+    "monitored_by": [
+      {
+        "account_id": "736974333424369664",
+        "account_type": "streamer"
+      }
+    ]
+  },
+  {
     "id": "2135784474688225697",
     "author_id": "736974333424369664",
     "text": "ESTAMOS ON 🔴\n\nPues le damos de chill al vicio ...\n\nhttps://t.co/6f3pAsop73",
@@ -594,7 +615,7 @@
     "replies": 1,
     "reposts": 2,
     "likes": 29,
-    "views": 2313,
+    "views": 2368,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -614,7 +635,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 36,
-    "views": 2608,
+    "views": 2638,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -634,7 +655,7 @@
     "replies": 1,
     "reposts": 2,
     "likes": 30,
-    "views": 2790,
+    "views": 2807,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -654,7 +675,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 31,
-    "views": 3122,
+    "views": 3133,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -663,19 +684,21 @@
     ]
   },
   {
-    "id": "2131499536098947241",
-    "author_id": "736974333424369664",
-    "text": "Prometo que hace mucho tiempo que no entro a twitch o kick a la categoria de Rust.\nHoy Viernes he dicho voy a mirar como está la cosa con el tema de Rust.\nLlamadme lo que queráis pero es muy loco a mi parecer los viwers que se mueven en un momento con estas condiciones, Viernes, Rivals, Hora etc ...\nYo al principio me reía un poco de los comentarios respecto al estado de Rust pero creo que algo está ocurriendo ...",
-    "url": "https://x.com/Agustabell212/status/2131499536098947241",
-    "expanded_urls": [],
-    "created_at": "2026-12-11T21:21:05.000Z",
-    "replies": 68,
-    "reposts": 8,
-    "likes": 396,
-    "views": 78802,
+    "id": "2136923678449263087",
+    "author_id": "792712514429673472",
+    "text": "https://t.co/Z0lu8DX092 EL DIOS DEL RUST YA ESTA EN DIRECTO, PASATE A SALUDAR!",
+    "url": "https://x.com/nazegamingtv/status/2136923678449263087",
+    "expanded_urls": [
+      "https://kick.com/naze"
+    ],
+    "created_at": "2026-12-26T20:34:41.000Z",
+    "replies": 1,
+    "reposts": 0,
+    "likes": 1,
+    "views": 147,
     "monitored_by": [
       {
-        "account_id": "736974333424369664",
+        "account_id": "792712514429673472",
         "account_type": "streamer"
       }
     ]
@@ -690,9 +713,9 @@
     ],
     "created_at": "2026-12-25T20:24:49.000Z",
     "replies": 1,
-    "reposts": 0,
+    "reposts": 1,
     "likes": 6,
-    "views": 392,
+    "views": 415,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -710,7 +733,7 @@
     "replies": 2,
     "reposts": 0,
     "likes": 19,
-    "views": 419,
+    "views": 451,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -730,7 +753,7 @@
     "replies": 2,
     "reposts": 0,
     "likes": 6,
-    "views": 415,
+    "views": 416,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -750,27 +773,7 @@
     "replies": 3,
     "reposts": 6,
     "likes": 166,
-    "views": 5121,
-    "monitored_by": [
-      {
-        "account_id": "792712514429673472",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
-    "id": "2134690444260889071",
-    "author_id": "792712514429673472",
-    "text": "https://t.co/Z0lu8DX092 DROPS ON!!! RETO NAVIDEÑO!!! VENI A VERME YA EN DIRECTO",
-    "url": "https://x.com/nazegamingtv/status/2134690444260889071",
-    "expanded_urls": [
-      "https://kick.com/naze"
-    ],
-    "created_at": "2026-12-20T16:40:37.000Z",
-    "replies": 1,
-    "reposts": 0,
-    "likes": 5,
-    "views": 214,
+    "views": 5128,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
