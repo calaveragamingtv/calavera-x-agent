@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T18:15:07.604815+00:00",
-  "total": 272,
+  "updated_at": "2026-12-28T06:09:36.254972+00:00",
+  "total": 273,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1905,6 +1905,13 @@
       "score": 80,
       "category": "rust",
       "reason": "La publicación aporta información útil sobre un benchmark de rendimiento para comparar configuraciones de PC entre versiones del juego en RustSpain_com."
+    },
+    "2137367491554717775": {
+      "post_id": "2137367491554717775",
+      "should_like": true,
+      "score": 80,
+      "category": "rust",
+      "reason": "La publicación propone una temática relevante sobre el juego Rust (un Monday Wipe solo) generando una oportunidad de interacción con la comunidad y el creador."
     }
   }
 }

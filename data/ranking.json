@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-27T18:15:02.700472+00:00",
+  "analyzed_at": "2026-12-28T06:09:03.412808+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 40,
   "ranking": [
@@ -157,6 +157,14 @@
       "reason": "Contenido de un creador sobre una base temática de Navidad en solitario en Rust, ideal para interactuar y comentar sobre estrategias de construcción."
     },
     {
+      "post_id": "2137367491554717775",
+      "score": 65,
+      "category": "community",
+      "priority": "medium",
+      "recommended_action": "reply",
+      "reason": "Es una pregunta directa sobre un Monday Wipe en servidores solo, un tema muy relevante para la comunidad activa de Rust que permite iniciar una conversación o debate sobre este formato de juego."
+    },
+    {
       "post_id": "2135876732251165004",
       "score": 65,
       "category": "gameplay",
@@ -195,14 +203,6 @@
       "priority": "medium",
       "recommended_action": "ignore",
       "reason": "Creación ingeniosa dentro del juego por parte de un creador."
-    },
-    {
-      "post_id": "2135812213440938180",
-      "score": 35,
-      "category": "community",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Menciona a Rust pero es una frase muy general y coloquial sin información relevante, novedad ni potencial claro de conversación profunda."
     },
     {
       "post_id": "2135025677392810064",
