@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-27",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "totals": {
+    "like": 3,
+    "reply": 1,
+    "repost": 3,
+    "analyzed": 9,
+    "failed": 0,
+    "drafted": 0,
+    "interactions": 7
+  },
+  "actions": {
+    "like": [
+      {
+        "post_id": "2136839392845037830",
+        "author": "playrust",
+        "text": "Don't miss out on the exclusive Rustmas Drops, only on Twitch! 🎅☢️☃️\n\nAvailable until 7th Jan.\n\nView the full collection and sync your accounts here: https://t.co/Dazxq5qVAv\n\nBeware of scams. Facepunch will never DM you about Drops. https://t.co/tMZUx2cocW",
+        "post_url": "https://x.com/playrust/status/2136839392845037830",
+        "action_url": "https://x.com/playrust/status/2136839392845037830",
+        "completed_at": "03:11:23",
+        "reply_text": null
+      },
+      {
+        "post_id": "2136875419806941577",
+        "author": "Agustabell212",
+        "text": "ESTAMOS ON 🔴\n\nPues arrancamos directito de vicio ....\n\nhttps://t.co/6f3pAsoWWB",
+        "post_url": "https://x.com/Agustabell212/status/2136875419806941577",
+        "action_url": "https://x.com/Agustabell212/status/2136875419806941577",
+        "completed_at": "03:11:21",
+        "reply_text": null
+      },
+      {
+        "post_id": "2136923678449263087",
+        "author": "nazegamingtv",
+        "text": "https://t.co/Z0lu8DX092 EL DIOS DEL RUST YA ESTA EN DIRECTO, PASATE A SALUDAR!",
+        "post_url": "https://x.com/nazegamingtv/status/2136923678449263087",
+        "action_url": "https://x.com/nazegamingtv/status/2136923678449263087",
+        "completed_at": "03:11:22",
+        "reply_text": null
+      }
+    ],
+    "reply": [
+      {
+        "post_id": "2137056314841051631",
+        "author": "RustSpain_com",
+        "text": "En el nuevo server AIMPLAY existe un Benchmark para que puedas ejecutarlo y comparar tu PC entre la versión de Unity y Ferrite. https://t.co/q4aunoUAGV",
+        "post_url": "https://x.com/RustSpain_com/status/2137056314841051631",
+        "action_url": "https://x.com/i/status/2137068791997796491",
+        "completed_at": "03:11:19",
+        "reply_text": "Tremendo dato, hay que ver qué tanto rinde Ferrite comparado con Unity en los monumentos con más carga. Voy a probarlo a ver qué tal va."
+      }
+    ],
+    "repost": [
+      {
+        "post_id": "2137056318200672408",
+        "author": "RustSpain_com",
+        "text": "Comparativa con Ferrite (primer vídeo) y Unity (segundo vídeo) usando el mismo Hardware. \n\nDe paso, también podemos ver las diferencias visuales (actuales) entre un motor y otro. https://t.co/YBMpjcXFeP",
+        "post_url": "https://x.com/RustSpain_com/status/2137056318200672408",
+        "action_url": "https://x.com/RustSpain_com/status/2137056318200672408",
+        "completed_at": "03:11:20",
+        "reply_text": null
+      },
+      {
+        "post_id": "2136839392845037830",
+        "author": "playrust",
+        "text": "Don't miss out on the exclusive Rustmas Drops, only on Twitch! 🎅☢️☃️\n\nAvailable until 7th Jan.\n\nView the full collection and sync your accounts here: https://t.co/Dazxq5qVAv\n\nBeware of scams. Facepunch will never DM you about Drops. https://t.co/tMZUx2cocW",
+        "post_url": "https://x.com/playrust/status/2136839392845037830",
+        "action_url": "https://x.com/playrust/status/2136839392845037830",
+        "completed_at": "03:11:20",
+        "reply_text": null
+      },
+      {
+        "post_id": "2137232058707538192",
+        "author": "playrust",
+        "text": "Tune into Rust on KICK to claim these exclusive Rustmas festive Drops! ☃️☢️🎄\n\nView the full collection and sync your accounts here: https://t.co/KrcergJnaK\n\nBeware of scams. Facepunch will never DM you about Drops. https://t.co/NBVxXVZciq",
+        "post_url": "https://x.com/playrust/status/2137232058707538192",
+        "action_url": "https://x.com/playrust/status/2137232058707538192",
+        "completed_at": "15:15:08",
+        "reply_text": null
+      }
+    ]
+  }
+}
