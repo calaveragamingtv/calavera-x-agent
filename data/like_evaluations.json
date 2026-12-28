@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T06:09:36.254972+00:00",
-  "total": 273,
+  "updated_at": "2026-12-28T14:13:48.547171+00:00",
+  "total": 274,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1912,6 +1912,13 @@
       "score": 80,
       "category": "rust",
       "reason": "La publicación propone una temática relevante sobre el juego Rust (un Monday Wipe solo) generando una oportunidad de interacción con la comunidad y el creador."
+    },
+    "2137549244420763720": {
+      "post_id": "2137549244420763720",
+      "should_like": true,
+      "score": 95,
+      "category": "kick",
+      "reason": "La publicación incluye un enlace válido a la plataforma Kick, aplicando la prioridad de enlaces a plataformas de contenido."
     }
   }
 }

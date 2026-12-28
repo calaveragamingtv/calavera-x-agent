@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "updated_at": "2026-12-28T06:09:01.395647+00:00",
+  "updated_at": "2026-12-28T14:13:42.465479+00:00",
   "total": 40,
   "posts": [
     {
@@ -15,7 +15,7 @@
       "replies": 75,
       "reposts": 123,
       "likes": 1238,
-      "views": 391163,
+      "views": 391223,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -35,7 +35,7 @@
       "replies": 1,
       "reposts": 4,
       "likes": 55,
-      "views": 7789,
+      "views": 7827,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -55,7 +55,7 @@
       "replies": 31,
       "reposts": 18,
       "likes": 231,
-      "views": 31273,
+      "views": 31320,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -75,7 +75,7 @@
       "replies": 5,
       "reposts": 8,
       "likes": 120,
-      "views": 24280,
+      "views": 24282,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -111,7 +111,7 @@
       "replies": 2,
       "reposts": 0,
       "likes": 7,
-      "views": 2325,
+      "views": 2328,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -129,7 +129,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 6,
-      "views": 2394,
+      "views": 2397,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -150,7 +150,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 3,
-      "views": 1768,
+      "views": 1771,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -171,7 +171,7 @@
       "replies": 0,
       "reposts": 2,
       "likes": 34,
-      "views": 7936,
+      "views": 7938,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -209,7 +209,7 @@
       "replies": 2,
       "reposts": 2,
       "likes": 7,
-      "views": 886,
+      "views": 888,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -244,10 +244,10 @@
         "https://twitter.com/RustSpain_com/status/2137056314841051631/photo/1"
       ],
       "created_at": "2026-12-27T05:21:44.000Z",
-      "replies": 2,
+      "replies": 3,
       "reposts": 1,
-      "likes": 5,
-      "views": 1141,
+      "likes": 6,
+      "views": 1176,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -267,7 +267,7 @@
       "replies": 1,
       "reposts": 1,
       "likes": 1,
-      "views": 301,
+      "views": 316,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -287,7 +287,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 1,
-      "views": 161,
+      "views": 168,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -306,9 +306,9 @@
       ],
       "created_at": "2026-12-27T17:00:05.000Z",
       "replies": 7,
-      "reposts": 4,
-      "likes": 90,
-      "views": 13664,
+      "reposts": 6,
+      "likes": 108,
+      "views": 16859,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -328,8 +328,8 @@
       "created_at": "2026-12-26T14:59:46.000Z",
       "replies": 6,
       "reposts": 7,
-      "likes": 111,
-      "views": 16690,
+      "likes": 118,
+      "views": 17531,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -347,7 +347,7 @@
       "replies": 0,
       "reposts": 4,
       "likes": 0,
-      "views": 3181,
+      "views": 3211,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -366,8 +366,8 @@
       "created_at": "2026-12-25T15:00:20.000Z",
       "replies": 33,
       "reposts": 18,
-      "likes": 372,
-      "views": 19646,
+      "likes": 373,
+      "views": 19936,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -387,7 +387,7 @@
       "replies": 19,
       "reposts": 21,
       "likes": 473,
-      "views": 32476,
+      "views": 32631,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -402,10 +402,10 @@
       "url": "https://x.com/deowasd/status/2137367491554717775",
       "expanded_urls": [],
       "created_at": "2026-12-28T01:58:15.000Z",
-      "replies": 2,
+      "replies": 3,
       "reposts": 0,
-      "likes": 7,
-      "views": 296,
+      "likes": 15,
+      "views": 510,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -425,7 +425,7 @@
       "replies": 4,
       "reposts": 0,
       "likes": 29,
-      "views": 590,
+      "views": 591,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -443,7 +443,7 @@
       "replies": 6,
       "reposts": 0,
       "likes": 40,
-      "views": 1129,
+      "views": 1130,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -463,7 +463,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 7,
-      "views": 303,
+      "views": 304,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -483,7 +483,7 @@
       "replies": 4,
       "reposts": 0,
       "likes": 16,
-      "views": 744,
+      "views": 746,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -501,7 +501,7 @@
       ],
       "created_at": "2026-12-25T02:53:18.000Z",
       "replies": 0,
-      "reposts": 7073,
+      "reposts": 7074,
       "likes": 0,
       "views": 1,
       "monitored_by": [
@@ -521,7 +521,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 22,
-      "views": 494,
+      "views": 496,
       "monitored_by": [
         {
           "account_id": "3085086228",
@@ -539,7 +539,7 @@
       ],
       "created_at": "2026-12-22T12:24:36.000Z",
       "replies": 0,
-      "reposts": 83456,
+      "reposts": 83498,
       "likes": 0,
       "views": 0,
       "monitored_by": [
@@ -599,7 +599,7 @@
       "replies": 0,
       "reposts": 1,
       "likes": 28,
-      "views": 2125,
+      "views": 2175,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -619,7 +619,7 @@
       "replies": 1,
       "reposts": 2,
       "likes": 29,
-      "views": 2432,
+      "views": 2444,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -639,7 +639,7 @@
       "replies": 0,
       "reposts": 1,
       "likes": 36,
-      "views": 2662,
+      "views": 2667,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -659,7 +659,7 @@
       "replies": 1,
       "reposts": 2,
       "likes": 30,
-      "views": 2824,
+      "views": 2828,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -679,10 +679,30 @@
       "replies": 0,
       "reposts": 0,
       "likes": 31,
-      "views": 3144,
+      "views": 3145,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
+          "account_type": "streamer"
+        }
+      ]
+    },
+    {
+      "id": "2137549244420763720",
+      "author_id": "792712514429673472",
+      "text": "https://t.co/Z0lu8DXxYA EL ULTIMO CODE RAID DE MI CANAL! YA EN DIRECTO",
+      "url": "https://x.com/nazegamingtv/status/2137549244420763720",
+      "expanded_urls": [
+        "https://kick.com/naze"
+      ],
+      "created_at": "2026-12-28T14:00:28.000Z",
+      "replies": 0,
+      "reposts": 0,
+      "likes": 0,
+      "views": 16,
+      "monitored_by": [
+        {
+          "account_id": "792712514429673472",
           "account_type": "streamer"
         }
       ]
@@ -699,7 +719,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 3,
-      "views": 205,
+      "views": 207,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -719,7 +739,7 @@
       "replies": 1,
       "reposts": 1,
       "likes": 6,
-      "views": 427,
+      "views": 428,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -758,26 +778,6 @@
       "reposts": 0,
       "likes": 6,
       "views": 418,
-      "monitored_by": [
-        {
-          "account_id": "792712514429673472",
-          "account_type": "streamer"
-        }
-      ]
-    },
-    {
-      "id": "2135025677392810064",
-      "author_id": "792712514429673472",
-      "text": "estaba caminando y me encontre el auto de @ivankodcerro amigo esto tiene que parar ya… https://t.co/J4AdKpj0yW",
-      "url": "https://x.com/nazegamingtv/status/2135025677392810064",
-      "expanded_urls": [
-        "https://twitter.com/nazegamingtv/status/2135025677392810064/photo/1"
-      ],
-      "created_at": "2026-12-21T14:52:43.000Z",
-      "replies": 3,
-      "reposts": 6,
-      "likes": 165,
-      "views": 5134,
       "monitored_by": [
         {
           "account_id": "792712514429673472",

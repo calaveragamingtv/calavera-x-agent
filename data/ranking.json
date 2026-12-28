@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-28T06:09:03.412808+00:00",
+  "analyzed_at": "2026-12-28T14:13:45.872824+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 40,
   "ranking": [
@@ -197,20 +197,20 @@
       "reason": "Mensaje festivo general vinculado a Rust, con poca sustancia técnica o de interacción profunda."
     },
     {
+      "post_id": "2137549244420763720",
+      "score": 45,
+      "category": "creator",
+      "priority": "medium",
+      "recommended_action": "ignore",
+      "reason": "Es un tweet promocional de un creador sobre su directo de code raid en Rust. Aunque trata sobre Rust, es autopromoción simple y no ofrece una oportunidad clara de interacción sustancial o debate para CalaveraGaming."
+    },
+    {
       "post_id": "2107596052765299159",
       "score": 40,
       "category": "creator",
       "priority": "medium",
       "recommended_action": "ignore",
       "reason": "Creación ingeniosa dentro del juego por parte de un creador."
-    },
-    {
-      "post_id": "2135025677392810064",
-      "score": 35,
-      "category": "community",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Interacción entre creadores y jugadores sobre una situación cotidiana que menciona a un colega, pero con poca sustancia general sobre Rust."
     },
     {
       "post_id": "2102836402421387646",
