@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T10:04:50.064569+00:00",
-  "total": 277,
+  "updated_at": "2026-12-29T18:08:21.213229+00:00",
+  "total": 279,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1940,6 +1940,20 @@
       "score": 60,
       "category": "gaming",
       "reason": "La publicación de un streamer comentando un inconveniente cotidiano personal tiene un valor limitado para generar una interacción o contenido relevante."
+    },
+    "2137945185782841473": {
+      "post_id": "2137945185782841473",
+      "should_like": true,
+      "score": 90,
+      "category": "youtube",
+      "reason": "La publicación incluye un enlace válido a YouTube en las URLs expandidas, cumpliendo con la prioridad de plataformas de contenido."
+    },
+    "2137926723450642602": {
+      "post_id": "2137926723450642602",
+      "should_like": true,
+      "score": 85,
+      "category": "rust",
+      "reason": "La publicación aporta un valor genuino e informativo muy interesante para la comunidad al anunciar el lanzamiento oficial de la banda sonora de Rust en formato de vinilo."
     }
   }
 }

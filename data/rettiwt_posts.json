@@ -11,7 +11,7 @@
     "replies": 75,
     "reposts": 123,
     "likes": 1238,
-    "views": 391384,
+    "views": 391436,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -31,7 +31,7 @@
     "replies": 1,
     "reposts": 4,
     "likes": 55,
-    "views": 7891,
+    "views": 7911,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -50,8 +50,8 @@
     "created_at": "2026-12-22T16:55:14.000Z",
     "replies": 31,
     "reposts": 18,
-    "likes": 231,
-    "views": 31396,
+    "likes": 232,
+    "views": 31417,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -71,7 +71,7 @@
     "replies": 5,
     "reposts": 8,
     "likes": 120,
-    "views": 24283,
+    "views": 24285,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -107,7 +107,7 @@
     "replies": 3,
     "reposts": 0,
     "likes": 7,
-    "views": 2344,
+    "views": 2348,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -125,7 +125,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 6,
-    "views": 2412,
+    "views": 2416,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -146,7 +146,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 3,
-    "views": 1784,
+    "views": 1788,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -167,7 +167,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 34,
-    "views": 7950,
+    "views": 7953,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -205,7 +205,27 @@
     "replies": 2,
     "reposts": 2,
     "likes": 7,
-    "views": 891,
+    "views": 892,
+    "monitored_by": [
+      {
+        "account_id": "779120759000137728",
+        "account_type": "server"
+      }
+    ]
+  },
+  {
+    "id": "2137945185782841473",
+    "author_id": "779120759000137728",
+    "text": "Nuevo editor de personajes de Rust | Probamos las 13 caras en Staging\nhttps://t.co/4agjVJp8pp",
+    "url": "https://x.com/RustSpain_com/status/2137945185782841473",
+    "expanded_urls": [
+      "https://www.youtube.com/watch?v=DJf9xMyJnhI"
+    ],
+    "created_at": "2026-12-29T16:13:48.000Z",
+    "replies": 0,
+    "reposts": 1,
+    "likes": 2,
+    "views": 179,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -243,7 +263,7 @@
     "replies": 3,
     "reposts": 1,
     "likes": 6,
-    "views": 1207,
+    "views": 1223,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -262,8 +282,8 @@
     "created_at": "2026-12-27T05:21:45.000Z",
     "replies": 1,
     "reposts": 1,
-    "likes": 1,
-    "views": 330,
+    "likes": 2,
+    "views": 337,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -272,22 +292,23 @@
     ]
   },
   {
-    "id": "2137056320973058286",
-    "author_id": "779120759000137728",
-    "text": "Este es el nuevo servidor de entrenamiento que incluye, entre otras cosas, esta función. https://t.co/BSfjIUMZ9q",
-    "url": "https://x.com/RustSpain_com/status/2137056320973058286",
+    "id": "2137926723450642602",
+    "author_id": "1542707718",
+    "text": "The Rust Original Soundtrack is coming to vinyl!🎶☢️🎧\n\nSecure your copy of Alex Rehberg's acclaimed, atmospheric score, beautifully pressed onto a deluxe triple LP.\n\nPre-order yours here: https://t.co/AYVAb4PCvV https://t.co/fF5GxLFxvp",
+    "url": "https://x.com/playrust/status/2137926723450642602",
     "expanded_urls": [
-      "https://twitter.com/RustSpain_com/status/2137056320973058286/photo/1"
+      "https://lnk.to/rust-vinyl",
+      "https://twitter.com/playrust/status/2137926723450642602/video/1"
     ],
-    "created_at": "2026-12-27T05:21:46.000Z",
-    "replies": 0,
+    "created_at": "2026-12-29T15:00:26.000Z",
+    "replies": 4,
     "reposts": 0,
-    "likes": 1,
-    "views": 175,
+    "likes": 47,
+    "views": 5468,
     "monitored_by": [
       {
-        "account_id": "779120759000137728",
-        "account_type": "server"
+        "account_id": "1542707718",
+        "account_type": "official"
       }
     ]
   },
@@ -301,9 +322,9 @@
     ],
     "created_at": "2026-12-28T15:00:51.000Z",
     "replies": 14,
-    "reposts": 16,
-    "likes": 470,
-    "views": 30520,
+    "reposts": 21,
+    "likes": 524,
+    "views": 34264,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -322,9 +343,9 @@
     ],
     "created_at": "2026-12-27T17:00:05.000Z",
     "replies": 9,
-    "reposts": 6,
-    "likes": 127,
-    "views": 20560,
+    "reposts": 7,
+    "likes": 131,
+    "views": 21338,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -343,9 +364,9 @@
     ],
     "created_at": "2026-12-26T14:59:46.000Z",
     "replies": 6,
-    "reposts": 7,
-    "likes": 120,
-    "views": 18479,
+    "reposts": 8,
+    "likes": 121,
+    "views": 18763,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -363,27 +384,7 @@
     "replies": 0,
     "reposts": 4,
     "likes": 0,
-    "views": 3256,
-    "monitored_by": [
-      {
-        "account_id": "1542707718",
-        "account_type": "official"
-      }
-    ]
-  },
-  {
-    "id": "2136477149779431707",
-    "author_id": "1542707718",
-    "text": "Happy Holidays from Rust! 🎄☢️☃️ https://t.co/9jIRRcOaZE",
-    "url": "https://x.com/playrust/status/2136477149779431707",
-    "expanded_urls": [
-      "https://twitter.com/playrust/status/2136477149779431707/video/1"
-    ],
-    "created_at": "2026-12-25T15:00:20.000Z",
-    "replies": 32,
-    "reposts": 18,
-    "likes": 373,
-    "views": 20461,
+    "views": 3271,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -398,10 +399,10 @@
     "url": "https://x.com/deowasd/status/2137638731138085265",
     "expanded_urls": [],
     "created_at": "2026-12-28T19:56:03.000Z",
-    "replies": 1,
+    "replies": 2,
     "reposts": 0,
-    "likes": 6,
-    "views": 507,
+    "likes": 7,
+    "views": 583,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -419,7 +420,7 @@
     "replies": 4,
     "reposts": 0,
     "likes": 16,
-    "views": 684,
+    "views": 711,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -439,7 +440,7 @@
     "replies": 4,
     "reposts": 0,
     "likes": 29,
-    "views": 604,
+    "views": 609,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -457,7 +458,7 @@
     "replies": 6,
     "reposts": 0,
     "likes": 40,
-    "views": 1141,
+    "views": 1148,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -477,7 +478,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 7,
-    "views": 313,
+    "views": 317,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -495,7 +496,7 @@
     ],
     "created_at": "2026-12-25T02:53:18.000Z",
     "replies": 0,
-    "reposts": 7075,
+    "reposts": 7074,
     "likes": 0,
     "views": 1,
     "monitored_by": [
@@ -515,7 +516,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 22,
-    "views": 499,
+    "views": 500,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -533,7 +534,7 @@
     ],
     "created_at": "2026-12-22T12:24:36.000Z",
     "replies": 0,
-    "reposts": 84331,
+    "reposts": 84355,
     "likes": 0,
     "views": 0,
     "monitored_by": [
@@ -592,8 +593,8 @@
     "created_at": "2026-12-28T18:33:52.000Z",
     "replies": 0,
     "reposts": 1,
-    "likes": 28,
-    "views": 1696,
+    "likes": 30,
+    "views": 1891,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -613,7 +614,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 28,
-    "views": 2280,
+    "views": 2303,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -633,7 +634,7 @@
     "replies": 1,
     "reposts": 2,
     "likes": 29,
-    "views": 2476,
+    "views": 2488,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -653,7 +654,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 36,
-    "views": 2682,
+    "views": 2686,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -673,7 +674,7 @@
     "replies": 1,
     "reposts": 2,
     "likes": 30,
-    "views": 2841,
+    "views": 2843,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -692,8 +693,8 @@
     "created_at": "2026-12-28T14:00:28.000Z",
     "replies": 0,
     "reposts": 1,
-    "likes": 4,
-    "views": 167,
+    "likes": 5,
+    "views": 171,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -733,7 +734,7 @@
     "replies": 1,
     "reposts": 1,
     "likes": 6,
-    "views": 429,
+    "views": 430,
     "monitored_by": [
       {
         "account_id": "792712514429673472",

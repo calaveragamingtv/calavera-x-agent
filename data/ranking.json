@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-29T10:04:39.780103+00:00",
+  "analyzed_at": "2026-12-29T18:08:14.922730+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 40,
   "ranking": [
@@ -61,6 +61,14 @@
       "reason": "Anuncio de una actualización masiva en los servidores de entrenamiento de Rustoria (RTG) justo antes del wipe, muy relevante para la comunidad competitiva de Rust."
     },
     {
+      "post_id": "2137945185782841473",
+      "score": 85,
+      "category": "update",
+      "priority": "high",
+      "recommended_action": "repost",
+      "reason": "Trata sobre el nuevo editor de personajes de Rust probado en Staging, un tema muy relevante y de gran interés para la comunidad de jugadores que impacta directamente en la experiencia de juego."
+    },
+    {
       "post_id": "2137056314841051631",
       "score": 85,
       "category": "update",
@@ -75,14 +83,6 @@
       "priority": "high",
       "recommended_action": "repost",
       "reason": "Es una publicación oficial de la cuenta principal de Rust (PlayRust), ideal para compartir novedades y mantener a la comunidad informada sobre teasers o contenido oficial."
-    },
-    {
-      "post_id": "2136477149779431707",
-      "score": 85,
-      "category": "official_news",
-      "priority": "high",
-      "recommended_action": "repost",
-      "reason": "Es un saludo oficial navideño de la cuenta de Rust. Excelente oportunidad para interactuar con la comunidad deseando felices fiestas alineado con la temática del juego."
     },
     {
       "post_id": "2133291706195816892",
@@ -117,12 +117,12 @@
       "reason": "Publicación de RustSpain sobre un benchmark para comparar rendimiento entre Unity y la nueva versión en un servidor. Es altamente relevante para la comunidad hispanohablante de Rust y permite aportar experiencia u opinión sobre optimización."
     },
     {
-      "post_id": "2137056320973058286",
+      "post_id": "2137926723450642602",
       "score": 75,
-      "category": "gameplay",
+      "category": "official_news",
       "priority": "high",
-      "recommended_action": "reply",
-      "reason": "Presenta un nuevo servidor de entrenamiento con funciones específicas, lo que permite aportar experiencia propia o comentar sobre herramientas de práctica."
+      "recommended_action": "repost",
+      "reason": "Anuncio oficial de Facepunch sobre el lanzamiento de la banda sonora original de Rust en vinilo, lo cual es una noticia importante y atractiva para los seguidores del juego."
     },
     {
       "post_id": "2136484754057056569",
