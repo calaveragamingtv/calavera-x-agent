@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T14:13:48.547171+00:00",
-  "total": 274,
+  "updated_at": "2026-12-29T10:04:50.064569+00:00",
+  "total": 277,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1919,6 +1919,27 @@
       "score": 95,
       "category": "kick",
       "reason": "La publicación incluye un enlace válido a la plataforma Kick, aplicando la prioridad de enlaces a plataformas de contenido."
+    },
+    "2137618050333786316": {
+      "post_id": "2137618050333786316",
+      "should_like": true,
+      "score": 95,
+      "category": "kick",
+      "reason": "La publicación contiene un enlace válido a la plataforma Kick, cumpliendo con la prioridad establecida para oportunidades de relación con creadores."
+    },
+    "2137564441549906069": {
+      "post_id": "2137564441549906069",
+      "should_like": true,
+      "score": 85,
+      "category": "rust",
+      "reason": "Es una publicación oficial del juego Rust acompañada de contenido multimedia atractivo que genera interés en la comunidad."
+    },
+    "2137638731138085265": {
+      "post_id": "2137638731138085265",
+      "should_like": false,
+      "score": 60,
+      "category": "gaming",
+      "reason": "La publicación de un streamer comentando un inconveniente cotidiano personal tiene un valor limitado para generar una interacción o contenido relevante."
     }
   }
 }

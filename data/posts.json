@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "updated_at": "2026-12-28T14:13:42.465479+00:00",
+  "updated_at": "2026-12-29T10:04:38.399867+00:00",
   "total": 40,
   "posts": [
     {
@@ -15,7 +15,7 @@
       "replies": 75,
       "reposts": 123,
       "likes": 1238,
-      "views": 391223,
+      "views": 391384,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -35,7 +35,7 @@
       "replies": 1,
       "reposts": 4,
       "likes": 55,
-      "views": 7827,
+      "views": 7891,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -55,7 +55,7 @@
       "replies": 31,
       "reposts": 18,
       "likes": 231,
-      "views": 31320,
+      "views": 31396,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -75,7 +75,7 @@
       "replies": 5,
       "reposts": 8,
       "likes": 120,
-      "views": 24282,
+      "views": 24283,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -108,10 +108,10 @@
       "url": "https://x.com/Rustafied/status/2128561393993457668",
       "expanded_urls": [],
       "created_at": "2026-12-03T18:45:57.000Z",
-      "replies": 2,
+      "replies": 3,
       "reposts": 0,
       "likes": 7,
-      "views": 2328,
+      "views": 2344,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -129,7 +129,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 6,
-      "views": 2397,
+      "views": 2412,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -150,7 +150,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 3,
-      "views": 1771,
+      "views": 1784,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -171,7 +171,7 @@
       "replies": 0,
       "reposts": 2,
       "likes": 34,
-      "views": 7938,
+      "views": 7950,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -209,7 +209,7 @@
       "replies": 2,
       "reposts": 2,
       "likes": 7,
-      "views": 888,
+      "views": 891,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -247,7 +247,7 @@
       "replies": 3,
       "reposts": 1,
       "likes": 6,
-      "views": 1176,
+      "views": 1207,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -267,7 +267,7 @@
       "replies": 1,
       "reposts": 1,
       "likes": 1,
-      "views": 316,
+      "views": 330,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -287,11 +287,31 @@
       "replies": 0,
       "reposts": 0,
       "likes": 1,
-      "views": 168,
+      "views": 175,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
           "account_type": "server"
+        }
+      ]
+    },
+    {
+      "id": "2137564441549906069",
+      "author_id": "1542707718",
+      "text": "Trust no one. 🎶☢️💣 https://t.co/7GV2vfiQLq",
+      "url": "https://x.com/playrust/status/2137564441549906069",
+      "expanded_urls": [
+        "https://twitter.com/playrust/status/2137564441549906069/video/1"
+      ],
+      "created_at": "2026-12-28T15:00:51.000Z",
+      "replies": 14,
+      "reposts": 16,
+      "likes": 470,
+      "views": 30520,
+      "monitored_by": [
+        {
+          "account_id": "1542707718",
+          "account_type": "official"
         }
       ]
     },
@@ -305,10 +325,10 @@
         "https://twitter.com/playrust/status/2137232058707538192/photo/1"
       ],
       "created_at": "2026-12-27T17:00:05.000Z",
-      "replies": 7,
+      "replies": 9,
       "reposts": 6,
-      "likes": 108,
-      "views": 16859,
+      "likes": 127,
+      "views": 20560,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -328,8 +348,8 @@
       "created_at": "2026-12-26T14:59:46.000Z",
       "replies": 6,
       "reposts": 7,
-      "likes": 118,
-      "views": 17531,
+      "likes": 120,
+      "views": 18479,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -347,7 +367,7 @@
       "replies": 0,
       "reposts": 4,
       "likes": 0,
-      "views": 3211,
+      "views": 3256,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -364,10 +384,10 @@
         "https://twitter.com/playrust/status/2136477149779431707/video/1"
       ],
       "created_at": "2026-12-25T15:00:20.000Z",
-      "replies": 33,
+      "replies": 32,
       "reposts": 18,
       "likes": 373,
-      "views": 19936,
+      "views": 20461,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -376,22 +396,20 @@
       ]
     },
     {
-      "id": "2136114933884506389",
-      "author_id": "1542707718",
-      "text": "Come to the coast, take Oil Rig, have a few laughs… 🕯️☢️💥 https://t.co/cTIOjmgSOu",
-      "url": "https://x.com/playrust/status/2136114933884506389",
-      "expanded_urls": [
-        "https://twitter.com/playrust/status/2136114933884506389/video/1"
-      ],
-      "created_at": "2026-12-24T15:01:01.000Z",
-      "replies": 19,
-      "reposts": 21,
-      "likes": 473,
-      "views": 32631,
+      "id": "2137638731138085265",
+      "author_id": "1262844103814983688",
+      "text": "Bueno amigos momento LATAM, me cortaron la luz nose cuando vuelve... me pierdo el inicio del wipe",
+      "url": "https://x.com/deowasd/status/2137638731138085265",
+      "expanded_urls": [],
+      "created_at": "2026-12-28T19:56:03.000Z",
+      "replies": 1,
+      "reposts": 0,
+      "likes": 6,
+      "views": 507,
       "monitored_by": [
         {
-          "account_id": "1542707718",
-          "account_type": "official"
+          "account_id": "1262844103814983688",
+          "account_type": "streamer"
         }
       ]
     },
@@ -402,10 +420,10 @@
       "url": "https://x.com/deowasd/status/2137367491554717775",
       "expanded_urls": [],
       "created_at": "2026-12-28T01:58:15.000Z",
-      "replies": 3,
+      "replies": 4,
       "reposts": 0,
-      "likes": 15,
-      "views": 510,
+      "likes": 16,
+      "views": 684,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -425,7 +443,7 @@
       "replies": 4,
       "reposts": 0,
       "likes": 29,
-      "views": 591,
+      "views": 604,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -443,7 +461,7 @@
       "replies": 6,
       "reposts": 0,
       "likes": 40,
-      "views": 1130,
+      "views": 1141,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -463,27 +481,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 7,
-      "views": 304,
-      "monitored_by": [
-        {
-          "account_id": "1262844103814983688",
-          "account_type": "streamer"
-        }
-      ]
-    },
-    {
-      "id": "2135876732251165004",
-      "author_id": "1262844103814983688",
-      "text": "Solo wipe going ok @playrust https://t.co/P9S3u253bE",
-      "url": "https://x.com/deowasd/status/2135876732251165004",
-      "expanded_urls": [
-        "https://twitter.com/deowasd/status/2135876732251165004/photo/1"
-      ],
-      "created_at": "2026-12-23T23:14:30.000Z",
-      "replies": 4,
-      "reposts": 0,
-      "likes": 16,
-      "views": 746,
+      "views": 313,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -501,7 +499,7 @@
       ],
       "created_at": "2026-12-25T02:53:18.000Z",
       "replies": 0,
-      "reposts": 7074,
+      "reposts": 7075,
       "likes": 0,
       "views": 1,
       "monitored_by": [
@@ -521,7 +519,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 22,
-      "views": 496,
+      "views": 499,
       "monitored_by": [
         {
           "account_id": "3085086228",
@@ -539,7 +537,7 @@
       ],
       "created_at": "2026-12-22T12:24:36.000Z",
       "replies": 0,
-      "reposts": 83498,
+      "reposts": 84331,
       "likes": 0,
       "views": 0,
       "monitored_by": [
@@ -588,6 +586,26 @@
       ]
     },
     {
+      "id": "2137618050333786316",
+      "author_id": "736974333424369664",
+      "text": "ESTAMOS ON 🔴\n\nPues arrancamos directito de chill ...\n\nhttps://t.co/6f3pAsoWWB",
+      "url": "https://x.com/Agustabell212/status/2137618050333786316",
+      "expanded_urls": [
+        "https://kick.com/agustabell212"
+      ],
+      "created_at": "2026-12-28T18:33:52.000Z",
+      "replies": 0,
+      "reposts": 1,
+      "likes": 28,
+      "views": 1696,
+      "monitored_by": [
+        {
+          "account_id": "736974333424369664",
+          "account_type": "streamer"
+        }
+      ]
+    },
+    {
       "id": "2136875419806941577",
       "author_id": "736974333424369664",
       "text": "ESTAMOS ON 🔴\n\nPues arrancamos directito de vicio ....\n\nhttps://t.co/6f3pAsoWWB",
@@ -599,7 +617,7 @@
       "replies": 0,
       "reposts": 1,
       "likes": 28,
-      "views": 2175,
+      "views": 2280,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -619,7 +637,7 @@
       "replies": 1,
       "reposts": 2,
       "likes": 29,
-      "views": 2444,
+      "views": 2476,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -639,7 +657,7 @@
       "replies": 0,
       "reposts": 1,
       "likes": 36,
-      "views": 2667,
+      "views": 2682,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -659,27 +677,7 @@
       "replies": 1,
       "reposts": 2,
       "likes": 30,
-      "views": 2828,
-      "monitored_by": [
-        {
-          "account_id": "736974333424369664",
-          "account_type": "streamer"
-        }
-      ]
-    },
-    {
-      "id": "2132946822578499922",
-      "author_id": "736974333424369664",
-      "text": "ESTAMOS ON 🔴\n\nPues un poco de vicio de chill con la tropa mientras charlamos ...\n\nhttps://t.co/6f3pAsop73",
-      "url": "https://x.com/Agustabell212/status/2132946822578499922",
-      "expanded_urls": [
-        "https://kick.com/agustabell212"
-      ],
-      "created_at": "2026-12-15T21:12:05.000Z",
-      "replies": 0,
-      "reposts": 0,
-      "likes": 31,
-      "views": 3145,
+      "views": 2841,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -697,9 +695,9 @@
       ],
       "created_at": "2026-12-28T14:00:28.000Z",
       "replies": 0,
-      "reposts": 0,
-      "likes": 0,
-      "views": 16,
+      "reposts": 1,
+      "likes": 4,
+      "views": 167,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -719,7 +717,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 3,
-      "views": 207,
+      "views": 209,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -739,7 +737,7 @@
       "replies": 1,
       "reposts": 1,
       "likes": 6,
-      "views": 428,
+      "views": 429,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -757,7 +755,7 @@
       "replies": 2,
       "reposts": 0,
       "likes": 19,
-      "views": 465,
+      "views": 467,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -777,7 +775,7 @@
       "replies": 2,
       "reposts": 0,
       "likes": 6,
-      "views": 418,
+      "views": 420,
       "monitored_by": [
         {
           "account_id": "792712514429673472",

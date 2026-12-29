@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-28T14:13:45.872824+00:00",
+  "analyzed_at": "2026-12-29T10:04:39.780103+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 40,
   "ranking": [
@@ -69,6 +69,14 @@
       "reason": "Aporta información muy relevante sobre la comparativa de rendimiento entre Unity y Ferrite con un benchmark práctico, ideal para debatir sobre el futuro técnico del juego."
     },
     {
+      "post_id": "2137564441549906069",
+      "score": 85,
+      "category": "official_news",
+      "priority": "high",
+      "recommended_action": "repost",
+      "reason": "Es una publicación oficial de la cuenta principal de Rust (PlayRust), ideal para compartir novedades y mantener a la comunidad informada sobre teasers o contenido oficial."
+    },
+    {
       "post_id": "2136477149779431707",
       "score": 85,
       "category": "official_news",
@@ -125,14 +133,6 @@
       "reason": "Toca un tema clásico y picante de la jugabilidad de Rust: los raids en offline. Ideal para responder generando debate con la comunidad sobre esta práctica."
     },
     {
-      "post_id": "2136114933884506389",
-      "score": 75,
-      "category": "official_news",
-      "priority": "high",
-      "recommended_action": "reply",
-      "reason": "Publicación oficial de la cuenta de PlayRust haciendo referencia a la jugabilidad en Oil Rig, excelente oportunidad para interactuar desde el perfil de CalaveraGaming."
-    },
-    {
       "post_id": "2128555154915881020",
       "score": 72,
       "category": "update",
@@ -165,12 +165,12 @@
       "reason": "Es una pregunta directa sobre un Monday Wipe en servidores solo, un tema muy relevante para la comunidad activa de Rust que permite iniciar una conversación o debate sobre este formato de juego."
     },
     {
-      "post_id": "2135876732251165004",
-      "score": 65,
-      "category": "gameplay",
+      "post_id": "2137638731138085265",
+      "score": 60,
+      "category": "community",
       "priority": "medium",
       "recommended_action": "reply",
-      "reason": "Menciona directamente a @playrust y el estado de un wipe, lo cual es relevante para la comunidad y genera oportunidad de interactuar compartiendo experiencias de juego."
+      "reason": "Menciona una situación muy relatable para la comunidad de Rust en LATAM relacionada con perderse el inicio del wipe, lo que permite generar conversación y empatía."
     },
     {
       "post_id": "2136558806414827860",
@@ -245,20 +245,20 @@
       "reason": "Contenido multimedia navideño genérico de un creador, escasa relación directa con la jugabilidad de Rust."
     },
     {
+      "post_id": "2137618050333786316",
+      "score": 25,
+      "category": "creator",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "Es un aviso genérico de inicio de directo sin especificar si el contenido está relacionado con Rust, por lo que aporta poco valor estratégico."
+    },
+    {
       "post_id": "2136875419806941577",
       "score": 25,
       "category": "creator",
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Es un aviso genérico de inicio de directo de un creador, sin aportar contenido analítico, novedades o temas específicos para debatir."
-    },
-    {
-      "post_id": "2132946822578499922",
-      "score": 25,
-      "category": "creator",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Es un aviso genérico de directo sin especificar que el contenido sea de Rust ('vicio de chill con la tropa'), por lo que aporta poco valor estratégico para una cuenta enfocada exclusivamente en el juego."
     },
     {
       "post_id": "2136129888645959978",
