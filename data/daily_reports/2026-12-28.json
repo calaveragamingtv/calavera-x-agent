@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-28",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "totals": {
+    "like": 3,
+    "reply": 2,
+    "repost": 0,
+    "analyzed": 2,
+    "failed": 0,
+    "drafted": 0,
+    "interactions": 5
+  },
+  "actions": {
+    "like": [
+      {
+        "post_id": "2137056314841051631",
+        "author": "RustSpain_com",
+        "text": "En el nuevo server AIMPLAY existe un Benchmark para que puedas ejecutarlo y comparar tu PC entre la versión de Unity y Ferrite. https://t.co/q4aunoUAGV",
+        "post_url": "https://x.com/RustSpain_com/status/2137056314841051631",
+        "action_url": "https://x.com/RustSpain_com/status/2137056314841051631",
+        "completed_at": "03:09:40",
+        "reply_text": null
+      },
+      {
+        "post_id": "2137232058707538192",
+        "author": "playrust",
+        "text": "Tune into Rust on KICK to claim these exclusive Rustmas festive Drops! ☃️☢️🎄\n\nView the full collection and sync your accounts here: https://t.co/KrcergJnaK\n\nBeware of scams. Facepunch will never DM you about Drops. https://t.co/NBVxXVZciq",
+        "post_url": "https://x.com/playrust/status/2137232058707538192",
+        "action_url": "https://x.com/playrust/status/2137232058707538192",
+        "completed_at": "03:09:39",
+        "reply_text": null
+      },
+      {
+        "post_id": "2137367491554717775",
+        "author": "deowasd",
+        "text": "Mañana Monday Wipe solo. Bancan?",
+        "post_url": "https://x.com/deowasd/status/2137367491554717775",
+        "action_url": "https://x.com/deowasd/status/2137367491554717775",
+        "completed_at": "03:09:41",
+        "reply_text": null
+      }
+    ],
+    "reply": [
+      {
+        "post_id": "2137236006923370564",
+        "author": "RustSpain_com",
+        "text": "RT @RustSpain_com: En el nuevo server AIMPLAY existe un Benchmark para que puedas ejecutarlo y comparar tu PC entre la versión de Unity y F…",
+        "post_url": "https://x.com/RustSpain_com/status/2137236006923370564",
+        "action_url": "https://x.com/i/status/2137430750056141132",
+        "completed_at": "03:09:37",
+        "reply_text": "Tremendo dato, al fin vamos a poder medir cuántos FPS nos roban las bases grandes con números reales jajaja"
+      },
+      {
+        "post_id": "2137367491554717775",
+        "author": "deowasd",
+        "text": "Mañana Monday Wipe solo. Bancan?",
+        "post_url": "https://x.com/deowasd/status/2137367491554717775",
+        "action_url": "https://x.com/i/status/2137430753797378417",
+        "completed_at": "03:09:38",
+        "reply_text": "Se sufre el doble pero vicia igual, hay que estar loco para meterse un lunes solo jajaja"
+      }
+    ],
+    "repost": []
+  }
+}
