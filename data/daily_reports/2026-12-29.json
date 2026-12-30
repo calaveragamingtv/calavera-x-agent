@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-29",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "totals": {
+    "like": 3,
+    "reply": 2,
+    "repost": 3,
+    "analyzed": 5,
+    "failed": 0,
+    "drafted": 0,
+    "interactions": 8
+  },
+  "actions": {
+    "like": [
+      {
+        "post_id": "2137056318200672408",
+        "author": "RustSpain_com",
+        "text": "Comparativa con Ferrite (primer vídeo) y Unity (segundo vídeo) usando el mismo Hardware. \n\nDe paso, también podemos ver las diferencias visuales (actuales) entre un motor y otro. https://t.co/YBMpjcXFeP",
+        "post_url": "https://x.com/RustSpain_com/status/2137056318200672408",
+        "action_url": "https://x.com/RustSpain_com/status/2137056318200672408",
+        "completed_at": "07:04:56",
+        "reply_text": null
+      },
+      {
+        "post_id": "2137549244420763720",
+        "author": "nazegamingtv",
+        "text": "https://t.co/Z0lu8DXxYA EL ULTIMO CODE RAID DE MI CANAL! YA EN DIRECTO",
+        "post_url": "https://x.com/nazegamingtv/status/2137549244420763720",
+        "action_url": "https://x.com/nazegamingtv/status/2137549244420763720",
+        "completed_at": "07:04:55",
+        "reply_text": null
+      },
+      {
+        "post_id": "2137618050333786316",
+        "author": "Agustabell212",
+        "text": "ESTAMOS ON 🔴\n\nPues arrancamos directito de chill ...\n\nhttps://t.co/6f3pAsoWWB",
+        "post_url": "https://x.com/Agustabell212/status/2137618050333786316",
+        "action_url": "https://x.com/Agustabell212/status/2137618050333786316",
+        "completed_at": "07:04:53",
+        "reply_text": null
+      }
+    ],
+    "reply": [
+      {
+        "post_id": "2137056320973058286",
+        "author": "RustSpain_com",
+        "text": "Este es el nuevo servidor de entrenamiento que incluye, entre otras cosas, esta función. https://t.co/BSfjIUMZ9q",
+        "post_url": "https://x.com/RustSpain_com/status/2137056320973058286",
+        "action_url": "https://x.com/i/status/2137852335397155131",
+        "completed_at": "07:04:50",
+        "reply_text": "Buenísimo para entrar a calentar antes de arrancar en official y no manquear con el recoil jajaja"
+      },
+      {
+        "post_id": "2137638731138085265",
+        "author": "deowasd",
+        "text": "Bueno amigos momento LATAM, me cortaron la luz nose cuando vuelve... me pierdo el inicio del wipe",
+        "post_url": "https://x.com/deowasd/status/2137638731138085265",
+        "action_url": "https://x.com/i/status/2137852339058807133",
+        "completed_at": "07:04:51",
+        "reply_text": "No te lo puedo creer, arrancar el wipe sin luz es una tortura psicológica jajaja. Ojalá vuelva pronto para que no te agarren los zergs muy adelantados."
+      }
+    ],
+    "repost": [
+      {
+        "post_id": "2137564441549906069",
+        "author": "playrust",
+        "text": "Trust no one. 🎶☢️💣 https://t.co/7GV2vfiQLq",
+        "post_url": "https://x.com/playrust/status/2137564441549906069",
+        "action_url": "https://x.com/playrust/status/2137564441549906069",
+        "completed_at": "07:04:52",
+        "reply_text": null
+      },
+      {
+        "post_id": "2137945185782841473",
+        "author": "RustSpain_com",
+        "text": "Nuevo editor de personajes de Rust | Probamos las 13 caras en Staging\nhttps://t.co/4agjVJp8pp",
+        "post_url": "https://x.com/RustSpain_com/status/2137945185782841473",
+        "action_url": "https://x.com/RustSpain_com/status/2137945185782841473",
+        "completed_at": "15:08:21",
+        "reply_text": null
+      },
+      {
+        "post_id": "2137926723450642602",
+        "author": "playrust",
+        "text": "The Rust Original Soundtrack is coming to vinyl!🎶☢️🎧\n\nSecure your copy of Alex Rehberg's acclaimed, atmospheric score, beautifully pressed onto a deluxe triple LP.\n\nPre-order yours here: https://t.co/AYVAb4PCvV https://t.co/fF5GxLFxvp",
+        "post_url": "https://x.com/playrust/status/2137926723450642602",
+        "action_url": "https://x.com/playrust/status/2137926723450642602",
+        "completed_at": "15:08:22",
+        "reply_text": null
+      }
+    ]
+  }
+}
