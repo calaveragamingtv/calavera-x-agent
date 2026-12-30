@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-29T18:08:14.922730+00:00",
+  "analyzed_at": "2026-12-30T06:11:39.604714+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 40,
   "ranking": [
@@ -133,6 +133,14 @@
       "reason": "Toca un tema clásico y picante de la jugabilidad de Rust: los raids en offline. Ideal para responder generando debate con la comunidad sobre esta práctica."
     },
     {
+      "post_id": "2138111836952170753",
+      "score": 75,
+      "category": "creator",
+      "priority": "high",
+      "recommended_action": "repost",
+      "reason": "Es un contenido destacado de un creador sobre un code raid de fin de año en Rust, ideal para generar comunidad y apoyar a colegas del nicho."
+    },
+    {
       "post_id": "2128555154915881020",
       "score": 72,
       "category": "update",
@@ -147,14 +155,6 @@
       "priority": "medium",
       "recommended_action": "reply",
       "reason": "Anuncio de un nuevo servidor mensual sin wipes de RustSpain. Ofrece una excelente oportunidad para debatir sobre este formato de juego en la comunidad hispana."
-    },
-    {
-      "post_id": "2136124783750508918",
-      "score": 68,
-      "category": "creator",
-      "priority": "medium",
-      "recommended_action": "reply",
-      "reason": "Contenido de un creador sobre una base temática de Navidad en solitario en Rust, ideal para interactuar y comentar sobre estrategias de construcción."
     },
     {
       "post_id": "2137367491554717775",
@@ -173,6 +173,14 @@
       "reason": "Menciona una situación muy relatable para la comunidad de Rust en LATAM relacionada con perderse el inicio del wipe, lo que permite generar conversación y empatía."
     },
     {
+      "post_id": "2138101415138431438",
+      "score": 55,
+      "category": "discussion",
+      "priority": "medium",
+      "recommended_action": "reply",
+      "reason": "Genera debate y conecta con el sentimiento de la comunidad sobre la exclusividad y la experiencia única que ofrece Rust frente a otros juegos."
+    },
+    {
       "post_id": "2136558806414827860",
       "score": 52,
       "category": "creator",
@@ -181,20 +189,20 @@
       "reason": "Mensaje de otro creador enfocado en Rust sobre las expectativas para el nuevo año, útil para interactuar y mantener comunidad, aunque con menor profundidad técnica o de debate."
     },
     {
-      "post_id": "2136131692544815153",
-      "score": 50,
-      "category": "creator",
-      "priority": "medium",
-      "recommended_action": "ignore",
-      "reason": "Anuncio de stream navideño con contenido mixto de charla y gameplay, de menor relevancia directa para análisis técnico de Rust."
-    },
-    {
       "post_id": "2136137692413108720",
       "score": 45,
       "category": "community",
       "priority": "medium",
       "recommended_action": "ignore",
       "reason": "Mensaje festivo general vinculado a Rust, con poca sustancia técnica o de interacción profunda."
+    },
+    {
+      "post_id": "2138000837293248679",
+      "score": 45,
+      "category": "gameplay",
+      "priority": "medium",
+      "recommended_action": "ignore",
+      "reason": "Es una auto-promoción de directos de un usuario jugando en trío, con poca oportunidad de aporte sustancial para la cuenta de CalaveraGaming."
     },
     {
       "post_id": "2137549244420763720",
@@ -283,14 +291,6 @@
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Anuncio promocional de directo de otro creador sin contenido sustancial sobre Rust para analizar o comentar."
-    },
-    {
-      "post_id": "2133309369584345298",
-      "score": 15,
-      "category": "other",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Es un aviso genérico de directo sin mención explícita al juego Rust, por lo que no aporta valor directo al nicho de la cuenta."
     },
     {
       "post_id": "2135784474688225697",

@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T18:08:21.213229+00:00",
-  "total": 279,
+  "updated_at": "2026-12-30T06:11:45.493606+00:00",
+  "total": 282,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1954,6 +1954,27 @@
       "score": 85,
       "category": "rust",
       "reason": "La publicación aporta un valor genuino e informativo muy interesante para la comunidad al anunciar el lanzamiento oficial de la banda sonora de Rust en formato de vinilo."
+    },
+    "2138000837293248679": {
+      "post_id": "2138000837293248679",
+      "should_like": true,
+      "score": 95,
+      "category": "kick",
+      "reason": "La publicación contiene un enlace válido a Kick (kick.com), cumpliendo con la prioridad de plataformas de contenido."
+    },
+    "2138111836952170753": {
+      "post_id": "2138111836952170753",
+      "should_like": true,
+      "score": 95,
+      "category": "youtube",
+      "reason": "La publicación incluye un enlace válido a YouTube (youtube.com), cumpliendo con la prioridad establecida para plataformas de contenido."
+    },
+    "2138101415138431438": {
+      "post_id": "2138101415138431438",
+      "should_like": false,
+      "score": 60,
+      "category": "rust",
+      "reason": "La publicación expresa una opinión positiva sobre Rust mediante un retweet, pero es demasiado genérica y no aporta suficiente profundidad ni valor para alcanzar el umbral de aprobación."
     }
   }
 }

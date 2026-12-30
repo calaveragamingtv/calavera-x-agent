@@ -11,7 +11,7 @@
     "replies": 75,
     "reposts": 123,
     "likes": 1238,
-    "views": 391436,
+    "views": 391546,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -31,7 +31,7 @@
     "replies": 1,
     "reposts": 4,
     "likes": 55,
-    "views": 7911,
+    "views": 7944,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -51,7 +51,7 @@
     "replies": 31,
     "reposts": 18,
     "likes": 232,
-    "views": 31417,
+    "views": 31436,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -107,7 +107,7 @@
     "replies": 3,
     "reposts": 0,
     "likes": 7,
-    "views": 2348,
+    "views": 2354,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -125,7 +125,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 6,
-    "views": 2416,
+    "views": 2422,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -146,7 +146,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 3,
-    "views": 1788,
+    "views": 1794,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -167,7 +167,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 34,
-    "views": 7953,
+    "views": 7958,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -205,7 +205,7 @@
     "replies": 2,
     "reposts": 2,
     "likes": 7,
-    "views": 892,
+    "views": 896,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -223,9 +223,9 @@
     ],
     "created_at": "2026-12-29T16:13:48.000Z",
     "replies": 0,
-    "reposts": 1,
-    "likes": 2,
-    "views": 179,
+    "reposts": 2,
+    "likes": 3,
+    "views": 314,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -263,7 +263,7 @@
     "replies": 3,
     "reposts": 1,
     "likes": 6,
-    "views": 1223,
+    "views": 1234,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -283,7 +283,7 @@
     "replies": 1,
     "reposts": 1,
     "likes": 2,
-    "views": 337,
+    "views": 346,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -301,10 +301,10 @@
       "https://twitter.com/playrust/status/2137926723450642602/video/1"
     ],
     "created_at": "2026-12-29T15:00:26.000Z",
-    "replies": 4,
-    "reposts": 0,
-    "likes": 47,
-    "views": 5468,
+    "replies": 10,
+    "reposts": 4,
+    "likes": 85,
+    "views": 9537,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -322,9 +322,9 @@
     ],
     "created_at": "2026-12-28T15:00:51.000Z",
     "replies": 14,
-    "reposts": 21,
-    "likes": 524,
-    "views": 34264,
+    "reposts": 23,
+    "likes": 546,
+    "views": 36369,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -344,8 +344,8 @@
     "created_at": "2026-12-27T17:00:05.000Z",
     "replies": 9,
     "reposts": 7,
-    "likes": 131,
-    "views": 21338,
+    "likes": 133,
+    "views": 21775,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -365,8 +365,8 @@
     "created_at": "2026-12-26T14:59:46.000Z",
     "replies": 6,
     "reposts": 8,
-    "likes": 121,
-    "views": 18763,
+    "likes": 122,
+    "views": 19075,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -384,11 +384,29 @@
     "replies": 0,
     "reposts": 4,
     "likes": 0,
-    "views": 3271,
+    "views": 3287,
     "monitored_by": [
       {
         "account_id": "1542707718",
         "account_type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2138101415138431438",
+    "author_id": "1262844103814983688",
+    "text": "RT @NewtRC_: Ningun juego nunca va a ser como el RUST.",
+    "url": "https://x.com/deowasd/status/2138101415138431438",
+    "expanded_urls": [],
+    "created_at": "2026-12-30T02:34:36.000Z",
+    "replies": 0,
+    "reposts": 6,
+    "likes": 0,
+    "views": 19,
+    "monitored_by": [
+      {
+        "account_id": "1262844103814983688",
+        "account_type": "streamer"
       }
     ]
   },
@@ -402,7 +420,7 @@
     "replies": 2,
     "reposts": 0,
     "likes": 7,
-    "views": 583,
+    "views": 616,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -420,7 +438,7 @@
     "replies": 4,
     "reposts": 0,
     "likes": 16,
-    "views": 711,
+    "views": 731,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -440,7 +458,7 @@
     "replies": 4,
     "reposts": 0,
     "likes": 29,
-    "views": 609,
+    "views": 611,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -458,27 +476,7 @@
     "replies": 6,
     "reposts": 0,
     "likes": 40,
-    "views": 1148,
-    "monitored_by": [
-      {
-        "account_id": "1262844103814983688",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
-    "id": "2136131692544815153",
-    "author_id": "1262844103814983688",
-    "text": "Stream especial de Navidad! Elegimos el mejor arbol de la comunidad, charlamos de las fiestas y jugamos un ratito. https://t.co/pcHbgAf3WU",
-    "url": "https://x.com/deowasd/status/2136131692544815153",
-    "expanded_urls": [
-      "https://kick.com/DEOWASD"
-    ],
-    "created_at": "2026-12-24T16:07:37.000Z",
-    "replies": 0,
-    "reposts": 0,
-    "likes": 7,
-    "views": 317,
+    "views": 1150,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -496,7 +494,7 @@
     ],
     "created_at": "2026-12-25T02:53:18.000Z",
     "replies": 0,
-    "reposts": 7074,
+    "reposts": 7072,
     "likes": 0,
     "views": 1,
     "monitored_by": [
@@ -534,7 +532,7 @@
     ],
     "created_at": "2026-12-22T12:24:36.000Z",
     "replies": 0,
-    "reposts": 84355,
+    "reposts": 84371,
     "likes": 0,
     "views": 0,
     "monitored_by": [
@@ -583,6 +581,26 @@
     ]
   },
   {
+    "id": "2138000837293248679",
+    "author_id": "736974333424369664",
+    "text": "ESTAMOS ON 🔴\n\nDirectito nocturno de trio full vicio ...\n\nhttps://t.co/6f3pAsoWWB",
+    "url": "https://x.com/Agustabell212/status/2138000837293248679",
+    "expanded_urls": [
+      "https://kick.com/agustabell212"
+    ],
+    "created_at": "2026-12-29T19:54:56.000Z",
+    "replies": 0,
+    "reposts": 1,
+    "likes": 23,
+    "views": 1927,
+    "monitored_by": [
+      {
+        "account_id": "736974333424369664",
+        "account_type": "streamer"
+      }
+    ]
+  },
+  {
     "id": "2137618050333786316",
     "author_id": "736974333424369664",
     "text": "ESTAMOS ON 🔴\n\nPues arrancamos directito de chill ...\n\nhttps://t.co/6f3pAsoWWB",
@@ -594,7 +612,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 30,
-    "views": 1891,
+    "views": 2022,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -614,7 +632,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 28,
-    "views": 2303,
+    "views": 2340,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -634,7 +652,7 @@
     "replies": 1,
     "reposts": 2,
     "likes": 29,
-    "views": 2488,
+    "views": 2508,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -654,7 +672,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 36,
-    "views": 2686,
+    "views": 2701,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -663,21 +681,22 @@
     ]
   },
   {
-    "id": "2133309369584345298",
-    "author_id": "736974333424369664",
-    "text": "ESTAMOS ON 🔴\n\nPues directito de chill nocturno con la tropa ...\n\nhttps://t.co/6f3pAsop73",
-    "url": "https://x.com/Agustabell212/status/2133309369584345298",
+    "id": "2138111836952170753",
+    "author_id": "792712514429673472",
+    "text": "🚨MAÑANA SUBO MI ULTIMO VIDEO DEL AÑO🚨\n Y ES... MI ULTIMO CODE RAID EN RUST.\nhttps://t.co/5bLjw7hBfE\n\nactiven la campanita que tiene un final emotivo de la serie :,D https://t.co/4uSnZLUb7e",
+    "url": "https://x.com/nazegamingtv/status/2138111836952170753",
     "expanded_urls": [
-      "https://kick.com/agustabell212"
+      "https://www.youtube.com/@NazEGamingTV",
+      "https://twitter.com/nazegamingtv/status/2138111836952170753/photo/1"
     ],
-    "created_at": "2026-12-16T21:12:43.000Z",
-    "replies": 1,
-    "reposts": 2,
-    "likes": 30,
-    "views": 2843,
+    "created_at": "2026-12-30T03:16:00.000Z",
+    "replies": 0,
+    "reposts": 1,
+    "likes": 3,
+    "views": 160,
     "monitored_by": [
       {
-        "account_id": "736974333424369664",
+        "account_id": "792712514429673472",
         "account_type": "streamer"
       }
     ]
@@ -694,7 +713,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 5,
-    "views": 171,
+    "views": 178,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -714,7 +733,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 3,
-    "views": 209,
+    "views": 212,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -734,7 +753,7 @@
     "replies": 1,
     "reposts": 1,
     "likes": 6,
-    "views": 430,
+    "views": 433,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -752,27 +771,7 @@
     "replies": 2,
     "reposts": 0,
     "likes": 19,
-    "views": 467,
-    "monitored_by": [
-      {
-        "account_id": "792712514429673472",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
-    "id": "2136124783750508918",
-    "author_id": "792712514429673472",
-    "text": "CONSTRUI UNA BASE ARBOL DE NAVIDAD EN SOLITARIO 😱\nhttps://t.co/0Dp7ZR49LF",
-    "url": "https://x.com/nazegamingtv/status/2136124783750508918",
-    "expanded_urls": [
-      "https://www.youtube.com/watch?v=Wxq5NzrllfM&feature=youtu.be"
-    ],
-    "created_at": "2026-12-24T15:40:10.000Z",
-    "replies": 2,
-    "reposts": 0,
-    "likes": 6,
-    "views": 420,
+    "views": 468,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
