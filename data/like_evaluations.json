@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T06:11:45.493606+00:00",
-  "total": 282,
+  "updated_at": "2026-12-31T14:06:19.738664+00:00",
+  "total": 285,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1975,6 +1975,27 @@
       "score": 60,
       "category": "rust",
       "reason": "La publicación expresa una opinión positiva sobre Rust mediante un retweet, pero es demasiado genérica y no aporta suficiente profundidad ni valor para alcanzar el umbral de aprobación."
+    },
+    "2138414250628648972": {
+      "post_id": "2138414250628648972",
+      "should_like": true,
+      "score": 95,
+      "category": "youtube",
+      "reason": "La publicación incluye un enlace válido a YouTube que aporta información útil para la comunidad de Rust."
+    },
+    "2138295547543032255": {
+      "post_id": "2138295547543032255",
+      "should_like": true,
+      "score": 95,
+      "category": "youtube",
+      "reason": "La publicación contiene un enlace válido a YouTube con contenido de entretenimiento de gaming."
+    },
+    "2138363822775623991": {
+      "post_id": "2138363822775623991",
+      "should_like": true,
+      "score": 90,
+      "category": "kick",
+      "reason": "La publicación contiene un enlace válido a Kick que representa una oportunidad de relación con un streamer."
     }
   }
 }

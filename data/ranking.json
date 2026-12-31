@@ -1,7 +1,7 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-30T14:07:29.381910+00:00",
-  "model": null,
+  "analyzed_at": "2026-12-31T14:06:15.663195+00:00",
+  "model": "gemini-3.5-flash-lite",
   "total": 40,
   "ranking": [
     {
@@ -93,12 +93,12 @@
       "reason": "Anuncia un evento importante de Rust (NaviRust 2026) con premios en efectivo y transmisión en Kick, lo cual es altamente relevante para la comunidad hispanohablante del juego."
     },
     {
-      "post_id": "2137056318200672408",
+      "post_id": "2138414250628648972",
       "score": 82,
-      "category": "update",
+      "category": "community",
       "priority": "high",
       "recommended_action": "repost",
-      "reason": "Muestra visualmente la comparativa entre los motores Ferrite y Unity con el mismo hardware, un tema técnico de máxima actualidad e interés para los jugadores de Rust."
+      "reason": "Aporta información útil y práctica sobre el juego (filtros de conveyors), muy valiosa para la comunidad de Rust y afín al perfil de CalaveraGaming."
     },
     {
       "post_id": "2128561393993457668",
@@ -163,6 +163,14 @@
       "priority": "medium",
       "recommended_action": "reply",
       "reason": "Es una pregunta directa sobre un Monday Wipe en servidores solo, un tema muy relevante para la comunidad activa de Rust que permite iniciar una conversación o debate sobre este formato de juego."
+    },
+    {
+      "post_id": "2138295547543032255",
+      "score": 65,
+      "category": "creator",
+      "priority": "medium",
+      "recommended_action": "reply",
+      "reason": "Contenido de entretenimiento de otro creador sobre Rust con una temática llamativa, ideal para generar conversación o dejar un comentario estratégico."
     },
     {
       "post_id": "2137638731138085265",
@@ -285,6 +293,14 @@
       "reason": "Es un retweet sobre fan arts y proyectos de creadores que no está directamente enfocado en el contenido o la jugabilidad de Rust."
     },
     {
+      "post_id": "2138363822775623991",
+      "score": 20,
+      "category": "other",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "Es un aviso de directo personal sin mención explícita al juego Rust ni contenido relevante para aportar al nicho."
+    },
+    {
       "post_id": "2136923678449263087",
       "score": 20,
       "category": "creator",
@@ -299,22 +315,6 @@
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Es un aviso genérico de directo (\"ESTAMOS ON\"), sin mención al juego Rust ni contenido que permita aportar valor o generar interacción temática."
-    },
-    {
-      "post_id": "2134360975168164103",
-      "score": 10,
-      "category": "creator",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Anuncio de directo genérico sin mención explícita al juego Rust en el texto."
-    },
-    {
-      "post_id": "2136470623148732614",
-      "score": 10,
-      "category": "other",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "A pesar de ser de una cuenta con 'gaming' en el nombre, el contenido es una felicitación navideña genérica dirigida a un equipo de básquet juvenil y no tiene ninguna relación con Rust."
     },
     {
       "post_id": "2135350793691705403",

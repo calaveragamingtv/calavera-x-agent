@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "updated_at": "2026-12-30T14:07:29.348279+00:00",
+  "updated_at": "2026-12-31T14:06:13.988151+00:00",
   "total": 40,
   "posts": [
     {
@@ -15,7 +15,7 @@
       "replies": 75,
       "reposts": 123,
       "likes": 1238,
-      "views": 391633,
+      "views": 392644,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -35,7 +35,7 @@
       "replies": 1,
       "reposts": 4,
       "likes": 55,
-      "views": 7957,
+      "views": 8008,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -55,7 +55,7 @@
       "replies": 31,
       "reposts": 18,
       "likes": 232,
-      "views": 31446,
+      "views": 31472,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -75,7 +75,7 @@
       "replies": 5,
       "reposts": 8,
       "likes": 120,
-      "views": 24289,
+      "views": 24297,
       "monitored_by": [
         {
           "account_id": "742290493292285952",
@@ -111,7 +111,7 @@
       "replies": 3,
       "reposts": 0,
       "likes": 7,
-      "views": 2360,
+      "views": 2379,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -129,7 +129,7 @@
       "replies": 0,
       "reposts": 0,
       "likes": 6,
-      "views": 2428,
+      "views": 2445,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -150,7 +150,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 3,
-      "views": 1799,
+      "views": 1815,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -171,7 +171,7 @@
       "replies": 0,
       "reposts": 2,
       "likes": 34,
-      "views": 7963,
+      "views": 7975,
       "monitored_by": [
         {
           "account_id": "2508236846",
@@ -209,7 +209,27 @@
       "replies": 2,
       "reposts": 2,
       "likes": 7,
-      "views": 899,
+      "views": 903,
+      "monitored_by": [
+        {
+          "account_id": "779120759000137728",
+          "account_type": "server"
+        }
+      ]
+    },
+    {
+      "id": "2138414250628648972",
+      "author_id": "779120759000137728",
+      "text": "Cómo copiar y pegar filtros de conveyors en Rust\nhttps://t.co/VvWF8XHnSE",
+      "url": "https://x.com/RustSpain_com/status/2138414250628648972",
+      "expanded_urls": [
+        "https://www.youtube.com/watch?v=Egv_ZQumoRM"
+      ],
+      "created_at": "2026-12-30T23:17:41.000Z",
+      "replies": 0,
+      "reposts": 0,
+      "likes": 1,
+      "views": 282,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -228,8 +248,8 @@
       "created_at": "2026-12-29T16:13:48.000Z",
       "replies": 0,
       "reposts": 2,
-      "likes": 4,
-      "views": 356,
+      "likes": 5,
+      "views": 423,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -267,27 +287,7 @@
       "replies": 3,
       "reposts": 1,
       "likes": 6,
-      "views": 1240,
-      "monitored_by": [
-        {
-          "account_id": "779120759000137728",
-          "account_type": "server"
-        }
-      ]
-    },
-    {
-      "id": "2137056318200672408",
-      "author_id": "779120759000137728",
-      "text": "Comparativa con Ferrite (primer vídeo) y Unity (segundo vídeo) usando el mismo Hardware. \n\nDe paso, también podemos ver las diferencias visuales (actuales) entre un motor y otro. https://t.co/YBMpjcXFeP",
-      "url": "https://x.com/RustSpain_com/status/2137056318200672408",
-      "expanded_urls": [
-        "https://twitter.com/RustSpain_com/status/2137056318200672408/video/1"
-      ],
-      "created_at": "2026-12-27T05:21:45.000Z",
-      "replies": 1,
-      "reposts": 1,
-      "likes": 2,
-      "views": 351,
+      "views": 1253,
       "monitored_by": [
         {
           "account_id": "779120759000137728",
@@ -307,8 +307,8 @@
       "created_at": "2026-12-29T15:00:26.000Z",
       "replies": 11,
       "reposts": 5,
-      "likes": 95,
-      "views": 11375,
+      "likes": 101,
+      "views": 13308,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -325,10 +325,10 @@
         "https://twitter.com/playrust/status/2137564441549906069/video/1"
       ],
       "created_at": "2026-12-28T15:00:51.000Z",
-      "replies": 14,
+      "replies": 13,
       "reposts": 24,
-      "likes": 559,
-      "views": 37620,
+      "likes": 564,
+      "views": 38741,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -348,8 +348,8 @@
       "created_at": "2026-12-27T17:00:05.000Z",
       "replies": 9,
       "reposts": 7,
-      "likes": 133,
-      "views": 22022,
+      "likes": 132,
+      "views": 22629,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -369,8 +369,8 @@
       "created_at": "2026-12-26T14:59:46.000Z",
       "replies": 6,
       "reposts": 8,
-      "likes": 122,
-      "views": 19274,
+      "likes": 123,
+      "views": 19746,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -388,7 +388,7 @@
       "replies": 0,
       "reposts": 4,
       "likes": 0,
-      "views": 3298,
+      "views": 3330,
       "monitored_by": [
         {
           "account_id": "1542707718",
@@ -404,9 +404,9 @@
       "expanded_urls": [],
       "created_at": "2026-12-30T02:34:36.000Z",
       "replies": 0,
-      "reposts": 7,
+      "reposts": 11,
       "likes": 0,
-      "views": 22,
+      "views": 24,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -423,8 +423,8 @@
       "created_at": "2026-12-28T19:56:03.000Z",
       "replies": 2,
       "reposts": 0,
-      "likes": 7,
-      "views": 632,
+      "likes": 8,
+      "views": 661,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -442,7 +442,7 @@
       "replies": 4,
       "reposts": 0,
       "likes": 16,
-      "views": 738,
+      "views": 748,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -462,7 +462,7 @@
       "replies": 4,
       "reposts": 0,
       "likes": 29,
-      "views": 611,
+      "views": 614,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -480,7 +480,7 @@
       "replies": 6,
       "reposts": 0,
       "likes": 40,
-      "views": 1151,
+      "views": 1155,
       "monitored_by": [
         {
           "account_id": "1262844103814983688",
@@ -498,7 +498,7 @@
       ],
       "created_at": "2026-12-25T02:53:18.000Z",
       "replies": 0,
-      "reposts": 7072,
+      "reposts": 7070,
       "likes": 0,
       "views": 1,
       "monitored_by": [
@@ -518,7 +518,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 22,
-      "views": 500,
+      "views": 503,
       "monitored_by": [
         {
           "account_id": "3085086228",
@@ -536,7 +536,7 @@
       ],
       "created_at": "2026-12-22T12:24:36.000Z",
       "replies": 0,
-      "reposts": 84379,
+      "reposts": 84451,
       "likes": 0,
       "views": 0,
       "monitored_by": [
@@ -585,6 +585,26 @@
       ]
     },
     {
+      "id": "2138363822775623991",
+      "author_id": "736974333424369664",
+      "text": "ESTAMOS ON 🔴\n\nStream cortito de vicio nocturno ....\n\nhttps://t.co/6f3pAsop73",
+      "url": "https://x.com/Agustabell212/status/2138363822775623991",
+      "expanded_urls": [
+        "https://kick.com/agustabell212"
+      ],
+      "created_at": "2026-12-30T19:57:18.000Z",
+      "replies": 0,
+      "reposts": 2,
+      "likes": 27,
+      "views": 1732,
+      "monitored_by": [
+        {
+          "account_id": "736974333424369664",
+          "account_type": "streamer"
+        }
+      ]
+    },
+    {
       "id": "2138000837293248679",
       "author_id": "736974333424369664",
       "text": "ESTAMOS ON 🔴\n\nDirectito nocturno de trio full vicio ...\n\nhttps://t.co/6f3pAsoWWB",
@@ -595,8 +615,8 @@
       "created_at": "2026-12-29T19:54:56.000Z",
       "replies": 0,
       "reposts": 1,
-      "likes": 26,
-      "views": 2088,
+      "likes": 27,
+      "views": 2340,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -616,7 +636,7 @@
       "replies": 0,
       "reposts": 1,
       "likes": 30,
-      "views": 2056,
+      "views": 2164,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -636,7 +656,7 @@
       "replies": 0,
       "reposts": 1,
       "likes": 28,
-      "views": 2348,
+      "views": 2378,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -656,7 +676,7 @@
       "replies": 1,
       "reposts": 2,
       "likes": 29,
-      "views": 2510,
+      "views": 2524,
       "monitored_by": [
         {
           "account_id": "736974333424369664",
@@ -665,21 +685,21 @@
       ]
     },
     {
-      "id": "2134360975168164103",
-      "author_id": "736974333424369664",
-      "text": "ESTAMOS ON 🔴\n\nPues vamos al vicio de Sábado y el cuerpo lo sabe ....\n\nhttps://t.co/6f3pAsoWWB",
-      "url": "https://x.com/Agustabell212/status/2134360975168164103",
+      "id": "2138295547543032255",
+      "author_id": "792712514429673472",
+      "text": "ADIVINE EL CODIGO DE UN CLAN Y VIVÍ DENTRO SIN QUE LO SEPAN 🤫 https://t.co/fD92uV5psH vía @YouTube",
+      "url": "https://x.com/nazegamingtv/status/2138295547543032255",
       "expanded_urls": [
-        "https://kick.com/agustabell212"
+        "https://www.youtube.com/watch?si=U7BMfTiTfhs1aOz8&v=9-vaDE_W2os&feature=youtu.be"
       ],
-      "created_at": "2026-12-19T18:51:25.000Z",
+      "created_at": "2026-12-30T15:26:00.000Z",
       "replies": 0,
-      "reposts": 1,
-      "likes": 36,
-      "views": 2702,
+      "reposts": 0,
+      "likes": 4,
+      "views": 234,
       "monitored_by": [
         {
-          "account_id": "736974333424369664",
+          "account_id": "792712514429673472",
           "account_type": "streamer"
         }
       ]
@@ -694,10 +714,10 @@
         "https://twitter.com/nazegamingtv/status/2138111836952170753/photo/1"
       ],
       "created_at": "2026-12-30T03:16:00.000Z",
-      "replies": 0,
+      "replies": 1,
       "reposts": 2,
-      "likes": 6,
-      "views": 201,
+      "likes": 8,
+      "views": 245,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -717,7 +737,7 @@
       "replies": 0,
       "reposts": 1,
       "likes": 5,
-      "views": 180,
+      "views": 187,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -737,7 +757,7 @@
       "replies": 1,
       "reposts": 0,
       "likes": 3,
-      "views": 212,
+      "views": 218,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
@@ -757,25 +777,7 @@
       "replies": 1,
       "reposts": 1,
       "likes": 6,
-      "views": 433,
-      "monitored_by": [
-        {
-          "account_id": "792712514429673472",
-          "account_type": "streamer"
-        }
-      ]
-    },
-    {
-      "id": "2136470623148732614",
-      "author_id": "792712514429673472",
-      "text": "Feliz Navidad a todos! Se los digo de corazón, no como esos mensajes de cadena que solo se copia y pega sin ver qué se está enviando. Son el mejor equipo de basquet juvenil de todo Guadalajara. Un fuerte abrazo. Feliz Navidad y Feliz 2017🌲♥️",
-      "url": "https://x.com/nazegamingtv/status/2136470623148732614",
-      "expanded_urls": [],
-      "created_at": "2026-12-25T14:34:24.000Z",
-      "replies": 2,
-      "reposts": 0,
-      "likes": 19,
-      "views": 468,
+      "views": 437,
       "monitored_by": [
         {
           "account_id": "792712514429673472",
