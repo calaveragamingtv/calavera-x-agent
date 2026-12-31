@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-30",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "totals": {
+    "like": 3,
+    "reply": 1,
+    "repost": 1,
+    "analyzed": 3,
+    "failed": 0,
+    "drafted": 0,
+    "interactions": 5
+  },
+  "actions": {
+    "like": [
+      {
+        "post_id": "2137945185782841473",
+        "author": "RustSpain_com",
+        "text": "Nuevo editor de personajes de Rust | Probamos las 13 caras en Staging\nhttps://t.co/4agjVJp8pp",
+        "post_url": "https://x.com/RustSpain_com/status/2137945185782841473",
+        "action_url": "https://x.com/RustSpain_com/status/2137945185782841473",
+        "completed_at": "03:11:50",
+        "reply_text": null
+      },
+      {
+        "post_id": "2138000837293248679",
+        "author": "Agustabell212",
+        "text": "ESTAMOS ON 🔴\n\nDirectito nocturno de trio full vicio ...\n\nhttps://t.co/6f3pAsoWWB",
+        "post_url": "https://x.com/Agustabell212/status/2138000837293248679",
+        "action_url": "https://x.com/Agustabell212/status/2138000837293248679",
+        "completed_at": "03:11:47",
+        "reply_text": null
+      },
+      {
+        "post_id": "2138111836952170753",
+        "author": "nazegamingtv",
+        "text": "🚨MAÑANA SUBO MI ULTIMO VIDEO DEL AÑO🚨\n Y ES... MI ULTIMO CODE RAID EN RUST.\nhttps://t.co/5bLjw7hBfE\n\nactiven la campanita que tiene un final emotivo de la serie :,D https://t.co/4uSnZLUb7e",
+        "post_url": "https://x.com/nazegamingtv/status/2138111836952170753",
+        "action_url": "https://x.com/nazegamingtv/status/2138111836952170753",
+        "completed_at": "03:11:48",
+        "reply_text": null
+      }
+    ],
+    "reply": [
+      {
+        "post_id": "2138101415138431438",
+        "author": "deowasd",
+        "text": "RT @NewtRC_: Ningun juego nunca va a ser como el RUST.",
+        "post_url": "https://x.com/deowasd/status/2138101415138431438",
+        "action_url": "https://x.com/i/status/2138156067108655318",
+        "completed_at": "03:11:46",
+        "reply_text": "Mal, ningún otro juego te hace pasar de la gloria absoluta a perder todo en un segundo y seguir queriendo jugar jajaja"
+      }
+    ],
+    "repost": [
+      {
+        "post_id": "2138111836952170753",
+        "author": "nazegamingtv",
+        "text": "🚨MAÑANA SUBO MI ULTIMO VIDEO DEL AÑO🚨\n Y ES... MI ULTIMO CODE RAID EN RUST.\nhttps://t.co/5bLjw7hBfE\n\nactiven la campanita que tiene un final emotivo de la serie :,D https://t.co/4uSnZLUb7e",
+        "post_url": "https://x.com/nazegamingtv/status/2138111836952170753",
+        "action_url": "https://x.com/nazegamingtv/status/2138111836952170753",
+        "completed_at": "03:11:46",
+        "reply_text": null
+      }
+    ]
+  }
+}
