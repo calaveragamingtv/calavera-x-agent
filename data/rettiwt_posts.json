@@ -11,7 +11,7 @@
     "replies": 75,
     "reposts": 123,
     "likes": 1238,
-    "views": 392644,
+    "views": 392739,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -31,7 +31,7 @@
     "replies": 1,
     "reposts": 4,
     "likes": 55,
-    "views": 8008,
+    "views": 8012,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -51,7 +51,7 @@
     "replies": 31,
     "reposts": 18,
     "likes": 232,
-    "views": 31472,
+    "views": 31477,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -107,7 +107,7 @@
     "replies": 3,
     "reposts": 0,
     "likes": 7,
-    "views": 2379,
+    "views": 2381,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -125,7 +125,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 6,
-    "views": 2445,
+    "views": 2447,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -146,7 +146,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 3,
-    "views": 1815,
+    "views": 1818,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -167,7 +167,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 34,
-    "views": 7975,
+    "views": 7977,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -205,7 +205,25 @@
     "replies": 2,
     "reposts": 2,
     "likes": 7,
-    "views": 903,
+    "views": 904,
+    "monitored_by": [
+      {
+        "account_id": "779120759000137728",
+        "account_type": "server"
+      }
+    ]
+  },
+  {
+    "id": "2138653314099122638",
+    "author_id": "779120759000137728",
+    "text": "SERVIDORES WIPEADOS Y ONLINE EN RUSTSPAIN\nLos siguientes servidores ya están wipeados y online:\n- Vanilla Main y Vanilla Solo Only — Solo Mapa\n- Modded x5 — Full Wipe (Blueprints + Mapa)\n\n¡Último wipe del año! ¡Te esperamos!",
+    "url": "https://x.com/RustSpain_com/status/2138653314099122638",
+    "expanded_urls": [],
+    "created_at": "2026-12-31T15:07:38.000Z",
+    "replies": 0,
+    "reposts": 1,
+    "likes": 4,
+    "views": 254,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -223,9 +241,9 @@
     ],
     "created_at": "2026-12-30T23:17:41.000Z",
     "replies": 0,
-    "reposts": 0,
-    "likes": 1,
-    "views": 282,
+    "reposts": 1,
+    "likes": 2,
+    "views": 317,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -245,7 +263,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 5,
-    "views": 423,
+    "views": 431,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -272,22 +290,22 @@
     ]
   },
   {
-    "id": "2137056314841051631",
-    "author_id": "779120759000137728",
-    "text": "En el nuevo server AIMPLAY existe un Benchmark para que puedas ejecutarlo y comparar tu PC entre la versión de Unity y Ferrite. https://t.co/q4aunoUAGV",
-    "url": "https://x.com/RustSpain_com/status/2137056314841051631",
+    "id": "2138666858152620229",
+    "author_id": "1542707718",
+    "text": "Happy New Year from Rust! 🎆☢️🥳\n\nHere's to another year of flimsy alliances, questionable decisions and permanent trust issues.\n\nThanks for all the chaos, creativity and unforgettable moments throughout 2026.\n\nSee you in 2027. https://t.co/hbFLasE0kX",
+    "url": "https://x.com/playrust/status/2138666858152620229",
     "expanded_urls": [
-      "https://twitter.com/RustSpain_com/status/2137056314841051631/photo/1"
+      "https://twitter.com/playrust/status/2138666858152620229/video/1"
     ],
-    "created_at": "2026-12-27T05:21:44.000Z",
-    "replies": 3,
-    "reposts": 1,
-    "likes": 6,
-    "views": 1253,
+    "created_at": "2026-12-31T16:01:28.000Z",
+    "replies": 8,
+    "reposts": 19,
+    "likes": 238,
+    "views": 7116,
     "monitored_by": [
       {
-        "account_id": "779120759000137728",
-        "account_type": "server"
+        "account_id": "1542707718",
+        "account_type": "official"
       }
     ]
   },
@@ -304,7 +322,7 @@
     "replies": 11,
     "reposts": 5,
     "likes": 101,
-    "views": 13308,
+    "views": 13571,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -324,7 +342,7 @@
     "replies": 13,
     "reposts": 24,
     "likes": 564,
-    "views": 38741,
+    "views": 38946,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -345,7 +363,7 @@
     "replies": 9,
     "reposts": 7,
     "likes": 132,
-    "views": 22629,
+    "views": 22785,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -366,25 +384,7 @@
     "replies": 6,
     "reposts": 8,
     "likes": 123,
-    "views": 19746,
-    "monitored_by": [
-      {
-        "account_id": "1542707718",
-        "account_type": "official"
-      }
-    ]
-  },
-  {
-    "id": "2136484754057056569",
-    "author_id": "1542707718",
-    "text": "RT @Oblivion_OnX: Realistically now is the best time to offline raid anyone",
-    "url": "https://x.com/playrust/status/2136484754057056569",
-    "expanded_urls": [],
-    "created_at": "2026-12-25T15:30:33.000Z",
-    "replies": 0,
-    "reposts": 4,
-    "likes": 0,
-    "views": 3330,
+    "views": 19855,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -420,7 +420,7 @@
     "replies": 2,
     "reposts": 0,
     "likes": 8,
-    "views": 661,
+    "views": 665,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -438,7 +438,7 @@
     "replies": 4,
     "reposts": 0,
     "likes": 16,
-    "views": 748,
+    "views": 750,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -458,7 +458,7 @@
     "replies": 4,
     "reposts": 0,
     "likes": 29,
-    "views": 614,
+    "views": 615,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -476,7 +476,7 @@
     "replies": 6,
     "reposts": 0,
     "likes": 40,
-    "views": 1155,
+    "views": 1157,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -494,7 +494,7 @@
     ],
     "created_at": "2026-12-25T02:53:18.000Z",
     "replies": 0,
-    "reposts": 7070,
+    "reposts": 7069,
     "likes": 0,
     "views": 1,
     "monitored_by": [
@@ -532,7 +532,7 @@
     ],
     "created_at": "2026-12-22T12:24:36.000Z",
     "replies": 0,
-    "reposts": 84451,
+    "reposts": 84498,
     "likes": 0,
     "views": 0,
     "monitored_by": [
@@ -591,8 +591,8 @@
     "created_at": "2026-12-30T19:57:18.000Z",
     "replies": 0,
     "reposts": 2,
-    "likes": 27,
-    "views": 1732,
+    "likes": 28,
+    "views": 1794,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -612,7 +612,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 27,
-    "views": 2340,
+    "views": 2362,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -632,7 +632,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 30,
-    "views": 2164,
+    "views": 2172,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -652,7 +652,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 28,
-    "views": 2378,
+    "views": 2382,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -672,7 +672,7 @@
     "replies": 1,
     "reposts": 2,
     "likes": 29,
-    "views": 2524,
+    "views": 2525,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -689,10 +689,10 @@
       "https://www.youtube.com/watch?si=U7BMfTiTfhs1aOz8&v=9-vaDE_W2os&feature=youtu.be"
     ],
     "created_at": "2026-12-30T15:26:00.000Z",
-    "replies": 0,
+    "replies": 1,
     "reposts": 0,
-    "likes": 4,
-    "views": 234,
+    "likes": 5,
+    "views": 250,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -713,7 +713,7 @@
     "replies": 1,
     "reposts": 2,
     "likes": 8,
-    "views": 245,
+    "views": 251,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -733,7 +733,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 5,
-    "views": 187,
+    "views": 192,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -753,7 +753,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 3,
-    "views": 218,
+    "views": 220,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -773,7 +773,7 @@
     "replies": 1,
     "reposts": 1,
     "likes": 6,
-    "views": 437,
+    "views": 442,
     "monitored_by": [
       {
         "account_id": "792712514429673472",

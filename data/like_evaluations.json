@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T14:06:19.738664+00:00",
-  "total": 285,
+  "updated_at": "2026-12-31T18:09:14.231261+00:00",
+  "total": 287,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -1996,6 +1996,20 @@
       "score": 90,
       "category": "kick",
       "reason": "La publicación contiene un enlace válido a Kick que representa una oportunidad de relación con un streamer."
+    },
+    "2138666858152620229": {
+      "post_id": "2138666858152620229",
+      "should_like": true,
+      "score": 90,
+      "category": "rust",
+      "reason": "La publicación oficial del juego celebra el año nuevo con un tono entretenido y festivo, conectando de forma genuina con la comunidad y los momentos compartidos en Rust."
+    },
+    "2138653314099122638": {
+      "post_id": "2138653314099122638",
+      "should_like": true,
+      "score": 85,
+      "category": "rust",
+      "reason": "La publicación aporta información relevante y útil sobre el último wipe del año en los servidores de RustSpain, generando valor directo para la comunidad de jugadores."
     }
   }
 }

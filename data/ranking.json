@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-31T14:06:15.663195+00:00",
+  "analyzed_at": "2026-12-31T18:09:10.113993+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 40,
   "ranking": [
@@ -27,6 +27,14 @@
       "priority": "high",
       "recommended_action": "reply",
       "reason": "Presentación de la nueva arma Uzi con una mecánica única de culata. Excelente oportunidad para opinar sobre el meta de armas en Rust."
+    },
+    {
+      "post_id": "2138666858152620229",
+      "score": 92,
+      "category": "official_news",
+      "priority": "high",
+      "recommended_action": "repost",
+      "reason": "Es el comunicado oficial de fin de año de Facepunch Studios (PlayRust), ideal para generar interacción con la comunidad y celebrar el cierre de año del juego."
     },
     {
       "post_id": "2136839392845037830",
@@ -69,14 +77,6 @@
       "reason": "Trata sobre el nuevo editor de personajes de Rust probado en Staging, un tema muy relevante y de gran interés para la comunidad de jugadores que impacta directamente en la experiencia de juego."
     },
     {
-      "post_id": "2137056314841051631",
-      "score": 85,
-      "category": "update",
-      "priority": "high",
-      "recommended_action": "reply",
-      "reason": "Aporta información muy relevante sobre la comparativa de rendimiento entre Unity y Ferrite con un benchmark práctico, ideal para debatir sobre el futuro técnico del juego."
-    },
-    {
       "post_id": "2137564441549906069",
       "score": 85,
       "category": "official_news",
@@ -109,6 +109,14 @@
       "reason": "Aviso directo de Rustafied sobre el lanzamiento del cliente y el inicio del wipe. Alta relevancia temporal pero menor capacidad de interacción original."
     },
     {
+      "post_id": "2138653314099122638",
+      "score": 75,
+      "category": "event",
+      "priority": "high",
+      "recommended_action": "reply",
+      "reason": "Anuncia el último wipe del año en los servidores de RustSpain, información clave y de gran utilidad para los jugadores que buscan dónde jugar en esa fecha."
+    },
+    {
       "post_id": "2137236006923370564",
       "score": 75,
       "category": "community",
@@ -123,14 +131,6 @@
       "priority": "high",
       "recommended_action": "repost",
       "reason": "Anuncio oficial de Facepunch sobre el lanzamiento de la banda sonora original de Rust en vinilo, lo cual es una noticia importante y atractiva para los seguidores del juego."
-    },
-    {
-      "post_id": "2136484754057056569",
-      "score": 75,
-      "category": "discussion",
-      "priority": "high",
-      "recommended_action": "reply",
-      "reason": "Toca un tema clásico y picante de la jugabilidad de Rust: los raids en offline. Ideal para responder generando debate con la comunidad sobre esta práctica."
     },
     {
       "post_id": "2138111836952170753",
