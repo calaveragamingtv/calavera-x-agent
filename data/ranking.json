@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2027-01-01T06:12:15.354013+00:00",
+  "analyzed_at": "2027-01-01T18:05:38.049041+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 40,
   "ranking": [
@@ -189,14 +189,6 @@
       "reason": "Genera debate y conecta con el sentimiento de la comunidad sobre la exclusividad y la experiencia única que ofrece Rust frente a otros juegos."
     },
     {
-      "post_id": "2136558806414827860",
-      "score": 52,
-      "category": "creator",
-      "priority": "medium",
-      "recommended_action": "repost",
-      "reason": "Mensaje de otro creador enfocado en Rust sobre las expectativas para el nuevo año, útil para interactuar y mantener comunidad, aunque con menor profundidad técnica o de debate."
-    },
-    {
       "post_id": "2138000837293248679",
       "score": 45,
       "category": "gameplay",
@@ -323,6 +315,14 @@
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "La publicación es un RT sin contexto claro, sin texto explícito relacionado con Rust y con un enlace multimedia que no demuestra relevancia para la comunidad de CalaveraGaming."
+    },
+    {
+      "post_id": "2139038744560734688",
+      "score": 5,
+      "category": "other",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "Es un mensaje de Año Nuevo de carácter personal sin ninguna mención a Rust, actualizaciones, eventos o contenido relacionado con el juego."
     }
   ]
 }

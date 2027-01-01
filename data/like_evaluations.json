@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T06:12:16.897349+00:00",
-  "total": 289,
+  "updated_at": "2027-01-01T18:05:38.758670+00:00",
+  "total": 290,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -2024,6 +2024,13 @@
       "score": 78,
       "category": "community",
       "reason": "Mensaje personal de agradecimiento y cierre de año dirigido a la comunidad, permitiendo fortalecer vínculos y relaciones con creadores y seguidores."
+    },
+    "2139038744560734688": {
+      "post_id": "2139038744560734688",
+      "should_like": true,
+      "score": 85,
+      "category": "community",
+      "reason": "Es una publicación genuina de agradecimiento y buenos deseos de año nuevo por parte de un creador, fomentando la conexión y relación con su comunidad."
     }
   }
 }
