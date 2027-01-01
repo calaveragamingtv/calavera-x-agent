@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-31",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "totals": {
+    "like": 3,
+    "reply": 2,
+    "repost": 2,
+    "analyzed": 5,
+    "failed": 0,
+    "drafted": 0,
+    "interactions": 7
+  },
+  "actions": {
+    "like": [
+      {
+        "post_id": "2138414250628648972",
+        "author": "RustSpain_com",
+        "text": "Cómo copiar y pegar filtros de conveyors en Rust\nhttps://t.co/VvWF8XHnSE",
+        "post_url": "https://x.com/RustSpain_com/status/2138414250628648972",
+        "action_url": "https://x.com/RustSpain_com/status/2138414250628648972",
+        "completed_at": "11:06:23",
+        "reply_text": null
+      },
+      {
+        "post_id": "2138363822775623991",
+        "author": "Agustabell212",
+        "text": "ESTAMOS ON 🔴\n\nStream cortito de vicio nocturno ....\n\nhttps://t.co/6f3pAsop73",
+        "post_url": "https://x.com/Agustabell212/status/2138363822775623991",
+        "action_url": "https://x.com/Agustabell212/status/2138363822775623991",
+        "completed_at": "11:06:22",
+        "reply_text": null
+      },
+      {
+        "post_id": "2138295547543032255",
+        "author": "nazegamingtv",
+        "text": "ADIVINE EL CODIGO DE UN CLAN Y VIVÍ DENTRO SIN QUE LO SEPAN 🤫 https://t.co/fD92uV5psH vía @YouTube",
+        "post_url": "https://x.com/nazegamingtv/status/2138295547543032255",
+        "action_url": "https://x.com/nazegamingtv/status/2138295547543032255",
+        "completed_at": "11:06:24",
+        "reply_text": null
+      }
+    ],
+    "reply": [
+      {
+        "post_id": "2138295547543032255",
+        "author": "nazegamingtv",
+        "text": "ADIVINE EL CODIGO DE UN CLAN Y VIVÍ DENTRO SIN QUE LO SEPAN 🤫 https://t.co/fD92uV5psH vía @YouTube",
+        "post_url": "https://x.com/nazegamingtv/status/2138295547543032255",
+        "action_url": "https://x.com/i/status/2138637886048313473",
+        "completed_at": "11:06:20",
+        "reply_text": "No hay nada más tenso que vivir en base ajena esperando el momento justo para afanarles todo jajaja"
+      },
+      {
+        "post_id": "2138653314099122638",
+        "author": "RustSpain_com",
+        "text": "SERVIDORES WIPEADOS Y ONLINE EN RUSTSPAIN\nLos siguientes servidores ya están wipeados y online:\n- Vanilla Main y Vanilla Solo Only — Solo Mapa\n- Modded x5 — Full Wipe (Blueprints + Mapa)\n\n¡Último wipe del año! ¡Te esperamos!",
+        "post_url": "https://x.com/RustSpain_com/status/2138653314099122638",
+        "action_url": "https://x.com/i/status/2138699014514335897",
+        "completed_at": "15:09:14",
+        "reply_text": "Se viene tremenda birtiza para cerrar el año, a quemar cartuchos antes de las 12"
+      }
+    ],
+    "repost": [
+      {
+        "post_id": "2138414250628648972",
+        "author": "RustSpain_com",
+        "text": "Cómo copiar y pegar filtros de conveyors en Rust\nhttps://t.co/VvWF8XHnSE",
+        "post_url": "https://x.com/RustSpain_com/status/2138414250628648972",
+        "action_url": "https://x.com/RustSpain_com/status/2138414250628648972",
+        "completed_at": "11:06:21",
+        "reply_text": null
+      },
+      {
+        "post_id": "2138666858152620229",
+        "author": "playrust",
+        "text": "Happy New Year from Rust! 🎆☢️🥳\n\nHere's to another year of flimsy alliances, questionable decisions and permanent trust issues.\n\nThanks for all the chaos, creativity and unforgettable moments throughout 2026.\n\nSee you in 2027. https://t.co/hbFLasE0kX",
+        "post_url": "https://x.com/playrust/status/2138666858152620229",
+        "action_url": "https://x.com/playrust/status/2138666858152620229",
+        "completed_at": "15:09:15",
+        "reply_text": null
+      }
+    ]
+  }
+}
