@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T18:09:14.231261+00:00",
-  "total": 287,
+  "updated_at": "2027-01-01T06:12:16.897349+00:00",
+  "total": 289,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -2010,6 +2010,20 @@
       "score": 85,
       "category": "rust",
       "reason": "La publicación aporta información relevante y útil sobre el último wipe del año en los servidores de RustSpain, generando valor directo para la comunidad de jugadores."
+    },
+    "2138753716354503046": {
+      "post_id": "2138753716354503046",
+      "should_like": true,
+      "score": 85,
+      "category": "rust",
+      "reason": "Publicación de un creador orientada a la comunidad que saluda por el año nuevo y anuncia su regreso con contenido de Rust, generando una excelente oportunidad de interacción."
+    },
+    "2138802551399092508": {
+      "post_id": "2138802551399092508",
+      "should_like": true,
+      "score": 78,
+      "category": "community",
+      "reason": "Mensaje personal de agradecimiento y cierre de año dirigido a la comunidad, permitiendo fortalecer vínculos y relaciones con creadores y seguidores."
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2026-12-31T18:09:10.113993+00:00",
+  "analyzed_at": "2027-01-01T06:12:15.354013+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 40,
   "ranking": [
@@ -85,14 +85,6 @@
       "reason": "Es una publicación oficial de la cuenta principal de Rust (PlayRust), ideal para compartir novedades y mantener a la comunidad informada sobre teasers o contenido oficial."
     },
     {
-      "post_id": "2133291706195816892",
-      "score": 85,
-      "category": "event",
-      "priority": "high",
-      "recommended_action": "repost",
-      "reason": "Anuncia un evento importante de Rust (NaviRust 2026) con premios en efectivo y transmisión en Kick, lo cual es altamente relevante para la comunidad hispanohablante del juego."
-    },
-    {
       "post_id": "2138414250628648972",
       "score": 82,
       "category": "community",
@@ -157,6 +149,14 @@
       "reason": "Anuncio de un nuevo servidor mensual sin wipes de RustSpain. Ofrece una excelente oportunidad para debatir sobre este formato de juego en la comunidad hispana."
     },
     {
+      "post_id": "2138753716354503046",
+      "score": 65,
+      "category": "creator",
+      "priority": "medium",
+      "recommended_action": "reply",
+      "reason": "Es una publicación de un creador anunciando su regreso a Rust el 8 de enero, lo que permite a CalaveraGaming interactuar y desear un buen año o discutir el retorno."
+    },
+    {
       "post_id": "2137367491554717775",
       "score": 65,
       "category": "community",
@@ -195,14 +195,6 @@
       "priority": "medium",
       "recommended_action": "repost",
       "reason": "Mensaje de otro creador enfocado en Rust sobre las expectativas para el nuevo año, útil para interactuar y mantener comunidad, aunque con menor profundidad técnica o de debate."
-    },
-    {
-      "post_id": "2136137692413108720",
-      "score": 45,
-      "category": "community",
-      "priority": "medium",
-      "recommended_action": "ignore",
-      "reason": "Mensaje festivo general vinculado a Rust, con poca sustancia técnica o de interacción profunda."
     },
     {
       "post_id": "2138000837293248679",
@@ -307,6 +299,14 @@
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Anuncio promocional de directo de otro creador sin contenido sustancial sobre Rust para analizar o comentar."
+    },
+    {
+      "post_id": "2138802551399092508",
+      "score": 10,
+      "category": "other",
+      "priority": "low",
+      "recommended_action": "ignore",
+      "reason": "Es un mensaje personal de fin de año sin ninguna mención ni relación con el juego Rust o la comunidad gaming específica."
     },
     {
       "post_id": "2135784474688225697",

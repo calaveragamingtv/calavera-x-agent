@@ -10,8 +10,8 @@
     "created_at": "2026-09-23T19:04:01.000Z",
     "replies": 75,
     "reposts": 123,
-    "likes": 1238,
-    "views": 392739,
+    "likes": 1237,
+    "views": 392965,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -31,7 +31,7 @@
     "replies": 1,
     "reposts": 4,
     "likes": 55,
-    "views": 8012,
+    "views": 8023,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -50,8 +50,8 @@
     "created_at": "2026-12-22T16:55:14.000Z",
     "replies": 31,
     "reposts": 18,
-    "likes": 232,
-    "views": 31477,
+    "likes": 231,
+    "views": 31487,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -71,7 +71,7 @@
     "replies": 5,
     "reposts": 8,
     "likes": 120,
-    "views": 24297,
+    "views": 24300,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -107,7 +107,7 @@
     "replies": 3,
     "reposts": 0,
     "likes": 7,
-    "views": 2381,
+    "views": 2387,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -125,7 +125,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 6,
-    "views": 2447,
+    "views": 2453,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -146,7 +146,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 3,
-    "views": 1818,
+    "views": 1824,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -167,7 +167,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 34,
-    "views": 7977,
+    "views": 7984,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -220,10 +220,10 @@
     "url": "https://x.com/RustSpain_com/status/2138653314099122638",
     "expanded_urls": [],
     "created_at": "2026-12-31T15:07:38.000Z",
-    "replies": 0,
+    "replies": 1,
     "reposts": 1,
     "likes": 4,
-    "views": 254,
+    "views": 429,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -243,7 +243,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 2,
-    "views": 317,
+    "views": 340,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -263,7 +263,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 5,
-    "views": 431,
+    "views": 439,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -298,10 +298,10 @@
       "https://twitter.com/playrust/status/2138666858152620229/video/1"
     ],
     "created_at": "2026-12-31T16:01:28.000Z",
-    "replies": 8,
-    "reposts": 19,
-    "likes": 238,
-    "views": 7116,
+    "replies": 12,
+    "reposts": 40,
+    "likes": 446,
+    "views": 14780,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -321,8 +321,8 @@
     "created_at": "2026-12-29T15:00:26.000Z",
     "replies": 11,
     "reposts": 5,
-    "likes": 101,
-    "views": 13571,
+    "likes": 102,
+    "views": 13894,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -341,8 +341,8 @@
     "created_at": "2026-12-28T15:00:51.000Z",
     "replies": 13,
     "reposts": 24,
-    "likes": 564,
-    "views": 38946,
+    "likes": 565,
+    "views": 39294,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -361,9 +361,9 @@
     ],
     "created_at": "2026-12-27T17:00:05.000Z",
     "replies": 9,
-    "reposts": 7,
-    "likes": 132,
-    "views": 22785,
+    "reposts": 8,
+    "likes": 134,
+    "views": 23015,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -384,11 +384,31 @@
     "replies": 6,
     "reposts": 8,
     "likes": 123,
-    "views": 19855,
+    "views": 20040,
     "monitored_by": [
       {
         "account_id": "1542707718",
         "account_type": "official"
+      }
+    ]
+  },
+  {
+    "id": "2138753716354503046",
+    "author_id": "1262844103814983688",
+    "text": "Feliz Año para todo el mundo! disfruten y espero que tengan un 2027 increible lleno de gaming y buenos momentos. Nos volvemos a ver el 8 de Enero para mas RUST ❤️ https://t.co/TKBV654Axl",
+    "url": "https://x.com/deowasd/status/2138753716354503046",
+    "expanded_urls": [
+      "https://twitter.com/deowasd/status/2138753716354503046/photo/1"
+    ],
+    "created_at": "2026-12-31T21:46:36.000Z",
+    "replies": 3,
+    "reposts": 1,
+    "likes": 30,
+    "views": 551,
+    "monitored_by": [
+      {
+        "account_id": "1262844103814983688",
+        "account_type": "streamer"
       }
     ]
   },
@@ -420,7 +440,7 @@
     "replies": 2,
     "reposts": 0,
     "likes": 8,
-    "views": 665,
+    "views": 681,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -438,7 +458,7 @@
     "replies": 4,
     "reposts": 0,
     "likes": 16,
-    "views": 750,
+    "views": 759,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -458,7 +478,7 @@
     "replies": 4,
     "reposts": 0,
     "likes": 29,
-    "views": 615,
+    "views": 623,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -467,19 +487,19 @@
     ]
   },
   {
-    "id": "2136137692413108720",
-    "author_id": "1262844103814983688",
-    "text": "🎄FELIZ NAVIDAD🎄 DISFRUTEN LA VIDA 🎄 CELEBREN CON AMIGOS Y FAMILIA 🎄 CELEBREN CON RUST 🎄",
-    "url": "https://x.com/deowasd/status/2136137692413108720",
+    "id": "2138802551399092508",
+    "author_id": "3085086228",
+    "text": "Entre idas y vueltas este año fue una locura de mi parte, hubo momentos en los que senti que toque el cielo y momentos de bajon enorme, pero siempre para adelante acompañado de muchas personas lindas, muchas gracias a todos por este gran año y espero que el que viene sea mejor aun ❤️‍🩹🥰  abrazo",
+    "url": "https://x.com/Karinios0/status/2138802551399092508",
     "expanded_urls": [],
-    "created_at": "2026-12-24T16:31:28.000Z",
-    "replies": 6,
+    "created_at": "2027-01-01T01:00:39.000Z",
+    "replies": 4,
     "reposts": 0,
-    "likes": 40,
-    "views": 1157,
+    "likes": 15,
+    "views": 417,
     "monitored_by": [
       {
-        "account_id": "1262844103814983688",
+        "account_id": "3085086228",
         "account_type": "streamer"
       }
     ]
@@ -494,7 +514,7 @@
     ],
     "created_at": "2026-12-25T02:53:18.000Z",
     "replies": 0,
-    "reposts": 7069,
+    "reposts": 7080,
     "likes": 0,
     "views": 1,
     "monitored_by": [
@@ -514,7 +534,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 22,
-    "views": 503,
+    "views": 506,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -532,7 +552,7 @@
     ],
     "created_at": "2026-12-22T12:24:36.000Z",
     "replies": 0,
-    "reposts": 84498,
+    "reposts": 84572,
     "likes": 0,
     "views": 0,
     "monitored_by": [
@@ -561,26 +581,6 @@
     ]
   },
   {
-    "id": "2133291706195816892",
-    "author_id": "3085086228",
-    "text": "RT @latampower: Trailer NaviRust 2026 🎄\n\n2k usd en premios!\n\n17/12 x kick\n\n@kickespanol @kick https://t.co/1ITrohgdIl",
-    "url": "https://x.com/Karinios0/status/2133291706195816892",
-    "expanded_urls": [
-      "https://twitter.com/latampower/status/2133234464478360044/video/1"
-    ],
-    "created_at": "2026-12-16T20:02:32.000Z",
-    "replies": 0,
-    "reposts": 36,
-    "likes": 0,
-    "views": 0,
-    "monitored_by": [
-      {
-        "account_id": "3085086228",
-        "account_type": "streamer"
-      }
-    ]
-  },
-  {
     "id": "2138363822775623991",
     "author_id": "736974333424369664",
     "text": "ESTAMOS ON 🔴\n\nStream cortito de vicio nocturno ....\n\nhttps://t.co/6f3pAsop73",
@@ -591,8 +591,8 @@
     "created_at": "2026-12-30T19:57:18.000Z",
     "replies": 0,
     "reposts": 2,
-    "likes": 28,
-    "views": 1794,
+    "likes": 29,
+    "views": 1931,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -612,7 +612,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 27,
-    "views": 2362,
+    "views": 2412,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -632,7 +632,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 30,
-    "views": 2172,
+    "views": 2206,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -652,7 +652,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 28,
-    "views": 2382,
+    "views": 2398,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -672,7 +672,7 @@
     "replies": 1,
     "reposts": 2,
     "likes": 29,
-    "views": 2525,
+    "views": 2536,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -692,7 +692,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 5,
-    "views": 250,
+    "views": 299,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -712,8 +712,8 @@
     "created_at": "2026-12-30T03:16:00.000Z",
     "replies": 1,
     "reposts": 2,
-    "likes": 8,
-    "views": 251,
+    "likes": 9,
+    "views": 276,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -733,7 +733,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 5,
-    "views": 192,
+    "views": 209,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -753,7 +753,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 3,
-    "views": 220,
+    "views": 232,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -773,7 +773,7 @@
     "replies": 1,
     "reposts": 1,
     "likes": 6,
-    "views": 442,
+    "views": 451,
     "monitored_by": [
       {
         "account_id": "792712514429673472",

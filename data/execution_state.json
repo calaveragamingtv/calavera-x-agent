@@ -1,52 +1,23 @@
 {
-  "date": "2026-12-31",
-  "calls": 4,
+  "date": "2027-01-01",
+  "calls": 1,
   "runs": [
     {
-      "run_id": "52977810390",
+      "run_id": "53097835822",
       "status": "completed",
-      "reserved_at": "2026-12-31T11:05:41.136483-03:00",
-      "call_date": "2026-12-31",
-      "started_at": "2026-12-31T11:06:13.521607-03:00",
-      "completed_at": "2026-12-31T11:06:24.827666-03:00"
-    },
-    {
-      "run_id": "53013156920",
-      "status": "completed",
-      "reserved_at": "2026-12-31T15:08:36.291909-03:00",
-      "call_date": "2026-12-31",
-      "started_at": "2026-12-31T15:09:05.616984-03:00",
-      "completed_at": "2026-12-31T15:09:15.748589-03:00"
+      "reserved_at": "2027-01-01T03:11:49.433195-03:00",
+      "call_date": "2027-01-01",
+      "started_at": "2027-01-01T03:12:13.696459-03:00",
+      "completed_at": "2027-01-01T03:12:20.433539-03:00"
     }
   ],
   "call_log": [
     {
-      "run_id": "52912632601",
+      "run_id": "53097835822",
       "call": 1,
-      "status": "skipped",
-      "reason": "random_skip",
-      "timestamp": "2026-12-31T03:01:38.177631-03:00"
-    },
-    {
-      "run_id": "52944294248",
-      "call": 2,
-      "status": "skipped",
-      "reason": "random_skip",
-      "timestamp": "2026-12-31T07:01:25.006629-03:00"
-    },
-    {
-      "run_id": "52977810390",
-      "call": 3,
       "status": "selected",
-      "reason": "mandatory_execution",
-      "timestamp": "2026-12-31T11:01:24.119356-03:00"
-    },
-    {
-      "run_id": "53013156920",
-      "call": 4,
-      "status": "selected",
-      "reason": "mandatory_execution",
-      "timestamp": "2026-12-31T15:01:24.272912-03:00"
+      "reason": "random_selection",
+      "timestamp": "2027-01-01T03:01:31.431138-03:00"
     }
   ]
 }
