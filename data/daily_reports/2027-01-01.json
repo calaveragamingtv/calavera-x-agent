@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-01",
+  "timezone": "America/Argentina/Buenos_Aires",
+  "totals": {
+    "like": 3,
+    "reply": 1,
+    "repost": 0,
+    "analyzed": 3,
+    "failed": 0,
+    "drafted": 0,
+    "interactions": 4
+  },
+  "actions": {
+    "like": [
+      {
+        "post_id": "2138653314099122638",
+        "author": "RustSpain_com",
+        "text": "SERVIDORES WIPEADOS Y ONLINE EN RUSTSPAIN\nLos siguientes servidores ya están wipeados y online:\n- Vanilla Main y Vanilla Solo Only — Solo Mapa\n- Modded x5 — Full Wipe (Blueprints + Mapa)\n\n¡Último wipe del año! ¡Te esperamos!",
+        "post_url": "https://x.com/RustSpain_com/status/2138653314099122638",
+        "action_url": "https://x.com/RustSpain_com/status/2138653314099122638",
+        "completed_at": "03:12:19",
+        "reply_text": null
+      },
+      {
+        "post_id": "2138666858152620229",
+        "author": "playrust",
+        "text": "Happy New Year from Rust! 🎆☢️🥳\n\nHere's to another year of flimsy alliances, questionable decisions and permanent trust issues.\n\nThanks for all the chaos, creativity and unforgettable moments throughout 2026.\n\nSee you in 2027. https://t.co/hbFLasE0kX",
+        "post_url": "https://x.com/playrust/status/2138666858152620229",
+        "action_url": "https://x.com/playrust/status/2138666858152620229",
+        "completed_at": "03:12:18",
+        "reply_text": null
+      },
+      {
+        "post_id": "2138753716354503046",
+        "author": "deowasd",
+        "text": "Feliz Año para todo el mundo! disfruten y espero que tengan un 2027 increible lleno de gaming y buenos momentos. Nos volvemos a ver el 8 de Enero para mas RUST ❤️ https://t.co/TKBV654Axl",
+        "post_url": "https://x.com/deowasd/status/2138753716354503046",
+        "action_url": "https://x.com/deowasd/status/2138753716354503046",
+        "completed_at": "03:12:20",
+        "reply_text": null
+      }
+    ],
+    "reply": [
+      {
+        "post_id": "2138753716354503046",
+        "author": "deowasd",
+        "text": "Feliz Año para todo el mundo! disfruten y espero que tengan un 2027 increible lleno de gaming y buenos momentos. Nos volvemos a ver el 8 de Enero para mas RUST ❤️ https://t.co/TKBV654Axl",
+        "post_url": "https://x.com/deowasd/status/2138753716354503046",
+        "action_url": "https://x.com/i/status/2138880974444269716",
+        "completed_at": "03:12:17",
+        "reply_text": "¡Feliz año che! Que arranque con todo ese wipe del 8. Abrazo grande y a descansar estos días."
+      }
+    ],
+    "repost": []
+  }
+}
