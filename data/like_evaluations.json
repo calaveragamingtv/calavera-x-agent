@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T18:05:38.758670+00:00",
-  "total": 290,
+  "updated_at": "2027-01-02T06:13:10.267497+00:00",
+  "total": 291,
   "evaluations": {
     "2118402970886836645": {
       "post_id": "2118402970886836645",
@@ -2031,6 +2031,13 @@
       "score": 85,
       "category": "community",
       "reason": "Es una publicación genuina de agradecimiento y buenos deseos de año nuevo por parte de un creador, fomentando la conexión y relación con su comunidad."
+    },
+    "2139066753405866165": {
+      "post_id": "2139066753405866165",
+      "should_like": true,
+      "score": 90,
+      "category": "rust",
+      "reason": "La publicación aporta un resumen anual oficial muy relevante de Rustafied, ofreciendo información valiosa sobre actualizaciones y proyectos futuros para la comunidad de Rust."
     }
   }
 }

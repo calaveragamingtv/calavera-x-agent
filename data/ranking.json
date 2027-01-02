@@ -1,6 +1,6 @@
 {
   "account": "monitored_accounts",
-  "analyzed_at": "2027-01-01T18:05:38.049041+00:00",
+  "analyzed_at": "2027-01-02T06:13:09.510877+00:00",
   "model": "gemini-3.5-flash-lite",
   "total": 40,
   "ranking": [
@@ -43,6 +43,14 @@
       "priority": "high",
       "recommended_action": "repost",
       "reason": "Noticia oficial de Facepunch sobre los Rustmas Drops en Twitch. Es información de gran impacto para toda la comunidad que busca maximizar recompensas."
+    },
+    {
+      "post_id": "2139066753405866165",
+      "score": 90,
+      "category": "creator",
+      "priority": "high",
+      "recommended_action": "repost",
+      "reason": "Publicación de Rustafied sobre el balance del año y planes para 2027, incluyendo menciones al nuevo motor de Rust. Es altamente relevante para la comunidad y para un creador de contenido de Rust como CalaveraGaming, ideal para repostear y comentar las expectativas del nuevo año."
     },
     {
       "post_id": "2128549837696102767",
@@ -227,14 +235,6 @@
       "priority": "low",
       "recommended_action": "ignore",
       "reason": "Retweet de contenido festivo sin información sustancial sobre Rust."
-    },
-    {
-      "post_id": "2119206284591591697",
-      "score": 28,
-      "category": "other",
-      "priority": "low",
-      "recommended_action": "ignore",
-      "reason": "Retweet genérico sin contexto claro en el texto."
     },
     {
       "post_id": "2136145980852498688",

@@ -11,7 +11,7 @@
     "replies": 75,
     "reposts": 123,
     "likes": 1237,
-    "views": 393076,
+    "views": 393372,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -31,7 +31,7 @@
     "replies": 1,
     "reposts": 4,
     "likes": 55,
-    "views": 8030,
+    "views": 8037,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -50,8 +50,8 @@
     "created_at": "2026-12-22T16:55:14.000Z",
     "replies": 31,
     "reposts": 18,
-    "likes": 231,
-    "views": 31496,
+    "likes": 232,
+    "views": 31518,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -71,7 +71,7 @@
     "replies": 5,
     "reposts": 8,
     "likes": 120,
-    "views": 24302,
+    "views": 24304,
     "monitored_by": [
       {
         "account_id": "742290493292285952",
@@ -98,6 +98,24 @@
     ]
   },
   {
+    "id": "2139066753405866165",
+    "author_id": "2508236846",
+    "text": "Rustafied Wrapped 2026!!!\nWhat a year it's been! We've put together a little recap of 2026, and some of these numbers are absolutely wild.\n\nWith Rust’s new engine opening up a world of possibilities on both the client's end and the server side, we can't wait to show you what we have planned for 2027. To start the year off strong, we'll release a first updated iteration to the My Rustafied portal once all Friday wipes are over with where we've added a couple things we hope you'll like.\n\nI want to thank each and every single one of you for making Rustafied what it is today.\nWishing you and your loved ones all the best for the new year. \n\nSee you next wipe!",
+    "url": "https://x.com/Rustafied/status/2139066753405866165",
+    "expanded_urls": [],
+    "created_at": "2027-01-01T18:30:30.000Z",
+    "replies": 0,
+    "reposts": 1,
+    "likes": 13,
+    "views": 1389,
+    "monitored_by": [
+      {
+        "account_id": "2508236846",
+        "account_type": "server"
+      }
+    ]
+  },
+  {
     "id": "2128561393993457668",
     "author_id": "2508236846",
     "text": "Client update just hit! Have a great wipe all!",
@@ -107,7 +125,7 @@
     "replies": 3,
     "reposts": 0,
     "likes": 7,
-    "views": 2390,
+    "views": 2398,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -125,7 +143,7 @@
     "replies": 0,
     "reposts": 0,
     "likes": 6,
-    "views": 2456,
+    "views": 2464,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -146,7 +164,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 3,
-    "views": 1827,
+    "views": 1833,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -167,27 +185,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 34,
-    "views": 7985,
-    "monitored_by": [
-      {
-        "account_id": "2508236846",
-        "account_type": "server"
-      }
-    ]
-  },
-  {
-    "id": "2119206284591591697",
-    "author_id": "2508236846",
-    "text": "RT @TheNotoriousRIN: Results are in and it's looking very good! https://t.co/2OTxHP9dAV",
-    "url": "https://x.com/Rustafied/status/2119206284591591697",
-    "expanded_urls": [
-      "https://twitter.com/TheNotoriousRIN/status/2119089371261657188/photo/1"
-    ],
-    "created_at": "2026-11-07T23:12:05.000Z",
-    "replies": 0,
-    "reposts": 3,
-    "likes": 0,
-    "views": 310,
+    "views": 7989,
     "monitored_by": [
       {
         "account_id": "2508236846",
@@ -205,7 +203,7 @@
     "replies": 2,
     "reposts": 2,
     "likes": 7,
-    "views": 904,
+    "views": 908,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -223,7 +221,7 @@
     "replies": 1,
     "reposts": 1,
     "likes": 5,
-    "views": 503,
+    "views": 533,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -243,7 +241,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 2,
-    "views": 373,
+    "views": 383,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -263,7 +261,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 5,
-    "views": 445,
+    "views": 448,
     "monitored_by": [
       {
         "account_id": "779120759000137728",
@@ -298,10 +296,10 @@
       "https://twitter.com/playrust/status/2138666858152620229/video/1"
     ],
     "created_at": "2026-12-31T16:01:28.000Z",
-    "replies": 14,
-    "reposts": 45,
-    "likes": 495,
-    "views": 17873,
+    "replies": 20,
+    "reposts": 47,
+    "likes": 511,
+    "views": 19584,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -322,7 +320,7 @@
     "replies": 11,
     "reposts": 5,
     "likes": 102,
-    "views": 14069,
+    "views": 14311,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -341,8 +339,8 @@
     "created_at": "2026-12-28T15:00:51.000Z",
     "replies": 13,
     "reposts": 24,
-    "likes": 566,
-    "views": 39530,
+    "likes": 567,
+    "views": 39822,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -363,7 +361,7 @@
     "replies": 9,
     "reposts": 8,
     "likes": 135,
-    "views": 23173,
+    "views": 23370,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -384,7 +382,7 @@
     "replies": 6,
     "reposts": 8,
     "likes": 124,
-    "views": 20172,
+    "views": 20321,
     "monitored_by": [
       {
         "account_id": "1542707718",
@@ -403,8 +401,8 @@
     "created_at": "2026-12-31T21:46:36.000Z",
     "replies": 4,
     "reposts": 1,
-    "likes": 36,
-    "views": 628,
+    "likes": 37,
+    "views": 688,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -440,7 +438,7 @@
     "replies": 2,
     "reposts": 0,
     "likes": 8,
-    "views": 694,
+    "views": 700,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -458,7 +456,7 @@
     "replies": 4,
     "reposts": 0,
     "likes": 16,
-    "views": 770,
+    "views": 775,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -478,7 +476,7 @@
     "replies": 4,
     "reposts": 0,
     "likes": 29,
-    "views": 629,
+    "views": 633,
     "monitored_by": [
       {
         "account_id": "1262844103814983688",
@@ -496,7 +494,7 @@
     "replies": 6,
     "reposts": 0,
     "likes": 23,
-    "views": 561,
+    "views": 603,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -514,7 +512,7 @@
     ],
     "created_at": "2026-12-25T02:53:18.000Z",
     "replies": 0,
-    "reposts": 7079,
+    "reposts": 7075,
     "likes": 0,
     "views": 1,
     "monitored_by": [
@@ -534,7 +532,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 22,
-    "views": 507,
+    "views": 509,
     "monitored_by": [
       {
         "account_id": "3085086228",
@@ -592,7 +590,7 @@
     "replies": 0,
     "reposts": 2,
     "likes": 30,
-    "views": 2013,
+    "views": 2068,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -612,7 +610,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 27,
-    "views": 2438,
+    "views": 2468,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -632,7 +630,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 31,
-    "views": 2226,
+    "views": 2245,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -652,7 +650,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 28,
-    "views": 2415,
+    "views": 2426,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -672,7 +670,7 @@
     "replies": 1,
     "reposts": 2,
     "likes": 29,
-    "views": 2546,
+    "views": 2550,
     "monitored_by": [
       {
         "account_id": "736974333424369664",
@@ -689,10 +687,10 @@
       "https://twitter.com/nazegamingtv/status/2139038744560734688/photo/1"
     ],
     "created_at": "2027-01-01T16:39:12.000Z",
-    "replies": 1,
+    "replies": 2,
     "reposts": 0,
-    "likes": 18,
-    "views": 421,
+    "likes": 33,
+    "views": 948,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -711,8 +709,8 @@
     "created_at": "2026-12-30T15:26:00.000Z",
     "replies": 1,
     "reposts": 0,
-    "likes": 5,
-    "views": 317,
+    "likes": 6,
+    "views": 329,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -733,7 +731,7 @@
     "replies": 1,
     "reposts": 2,
     "likes": 9,
-    "views": 289,
+    "views": 297,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -753,7 +751,7 @@
     "replies": 0,
     "reposts": 1,
     "likes": 5,
-    "views": 215,
+    "views": 219,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
@@ -773,7 +771,7 @@
     "replies": 1,
     "reposts": 0,
     "likes": 3,
-    "views": 236,
+    "views": 239,
     "monitored_by": [
       {
         "account_id": "792712514429673472",
